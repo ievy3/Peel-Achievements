@@ -1,4 +1,4 @@
-// Peel 3DS achievement engine.
+// Peel achievement engine.
 //
 // Evaluates the achievement set of one title against the memory of the running game. The
 // engine only ever reads memory, through a callback supplied by the emulator, so a set can

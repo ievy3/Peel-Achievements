@@ -36,7 +36,7 @@ I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xX000038e8>=100000
 ```
 
 `0x33xxxxxx` is the linear heap as newer games see it (it starts at `0x30000000`), and
-`0x0066F3DC` is in the program's own data. Peel 3DS reads both.
+`0x0066F3DC` is in the program's own data. Peel reads both.
 
 ### The object is not a copy of the save file
 

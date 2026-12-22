@@ -10,7 +10,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 TOOLS = Path(__file__).resolve().parent.parent
-REPO = "https://github.com/ievy3/Peel-3DS-Achievements"
+REPO = "https://github.com/ievy3/Peel-Achievements"
 HOSTILE = {
     "format": 1,
     "title_id": "00040000000BAD00",

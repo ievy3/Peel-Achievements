@@ -1,4 +1,4 @@
-/* C interface of the Peel 3DS achievement engine, for a frontend that runs one game at a time.
+/* C interface of the Peel achievement engine, for a frontend that runs one game at a time.
  *
  * Every function is to be called on the thread that runs the emulator, between frames. None of
  * them throws. Typical use:

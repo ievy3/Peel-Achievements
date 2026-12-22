@@ -1,8 +1,8 @@
 <p align="center"><strong>English</strong> · <a href="README.ko.md">한국어</a></p>
 
-# Peel 3DS Achievements
+# Peel Achievements
 
-Achievement sets for [Peel 3DS](https://github.com/ievy3/Peel-3DS), and the engine that
+Achievement sets for [Peel](https://github.com/ievy3/Peel-3DS), and the engine that
 evaluates them.
 
 RetroAchievements does not support the Nintendo 3DS, so this project provides achievements
@@ -10,17 +10,17 @@ that work entirely on the device: no account, no server. Triggers use the same s
 RetroAchievements (through its [rcheevos](https://github.com/RetroAchievements/rcheevos)
 library), which keeps the door open to moving sets over if 3DS support arrives there.
 
-**Status: early work.** The engine builds and passes its tests. Peel 3DS uses it on its
+**Status: early work.** The engine builds and passes its tests. Peel uses it on its
 `achievements` branch (a notice on unlock and an Achievements tab in the pause menu), which is
 not in a release yet, and there are no sets for real games. The sets are listed at
-<https://ievy3.github.io/Peel-3DS-Achievements/>.
+<https://ievy3.github.io/Peel-Achievements/>.
 
 ## Getting a set onto the device
 
 Download the set from the site and copy it into `/data/peel/achievements/sets` on the device
-(make the folder if it is missing). The development build of Peel 3DS can also fetch the set
+(make the folder if it is missing). The development build of Peel can also fetch the set
 of one game when you ask for it, from the game's tools in the library; this is not in a
-released Peel 3DS. It reads the list of sets and the set file from the site and sends nothing
+released Peel. It reads the list of sets and the set file from the site and sends nothing
 about you or the device. Progress stays on the device either way.
 
 ## What is here
@@ -73,7 +73,7 @@ The engine never writes to game memory.
 
 ## Not here yet
 
-- A released Peel 3DS with achievements: the hook, the screens and fetching a set from the
+- A released Peel with achievements: the hook, the screens and fetching a set from the
   library are in the development build only
 - Leaderboards, accounts or any online comparison
 

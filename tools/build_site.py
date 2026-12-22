@@ -23,7 +23,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import validate  # noqa: E402
 
 SET_DIR = "/data/peel/achievements/sets"
-REPO = "https://github.com/ievy3/Peel-3DS-Achievements"   # the only address outside the site that a page links to
+REPO = "https://github.com/ievy3/Peel-Achievements"   # the only address outside the site that a page links to
 ASSETS = Path(__file__).resolve().parent.parent / "site-assets"  # pictures that are not drawn here
 
 STYLE = """
@@ -339,7 +339,7 @@ def page(title, body, home="index.html"):
 <meta name="referrer" content="no-referrer">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0b0c10">
-<meta name="description" content="Achievement sets for 3DS games on Peel 3DS.">
+<meta name="description" content="Achievement sets for 3DS games on Peel.">
 <title>{esc(title)}</title>
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <style>{STYLE}</style>
@@ -347,7 +347,7 @@ def page(title, body, home="index.html"):
 <body>
 {sprite()}
 <header class="top"><div class="wrap bar">
-<a class="brand" href="index.html">{LOGO.replace("<svg ", '<svg aria-hidden="true" ', 1)}<span>Peel 3DS <span class="more">{both("업적", "Achievements")}</span></span></a>
+<a class="brand" href="index.html">{LOGO.replace("<svg ", '<svg aria-hidden="true" ', 1)}<span>Peel <span class="more">{both("업적", "Achievements")}</span></span></a>
 <nav class="nav"><a class="txt" href="{home}#sets">{both("세트", "Sets")}</a><a class="txt" href="{home}#how">{both("사용법", "How it works")}</a>{out_link("", "", ICON["github"] + '<span class="sprite">GitHub</span>')}</nav>
 <div class="lang" role="group" aria-label="Language"><button type="button" value="en" aria-pressed="true">English</button><button type="button" value="ko" aria-pressed="false">한국어</button></div>
 </div></header>
@@ -369,7 +369,7 @@ def hero(sets):
         '<section class="hero"><div class="wrap"><div>'
         f'<span class="badge"><i></i>{both("개발 중인 기능", "In development")}</span>'
         f'<h1>{both("3DS 게임에 <em>업적</em>을", "<em>Achievements</em> for your 3DS games")}</h1>\n'
-        f'<p class="lead">{both("Peel 3DS에서 쓰는 게임별 업적 세트입니다. 세트를 받아 기기에 넣고 플레이하면 업적이 열립니다. 모든 기록은 기기에만 남습니다.", "Achievement sets for Peel 3DS. Download a set, copy it to your device and unlock as you play. Everything stays on your device.")}</p>\n'
+        f'<p class="lead">{both("Peel에서 쓰는 게임별 업적 세트입니다. 세트를 받아 기기에 넣고 플레이하면 업적이 열립니다. 모든 기록은 기기에만 남습니다.", "Achievement sets for Peel. Download a set, copy it to your device and unlock as you play. Everything stays on your device.")}</p>\n'
         f'<div class="cta"><a class="button main" href="#sets">{both("세트 둘러보기", "Browse sets")}{ICON["right"]}</a>'
         f'{out_link("/blob/main/docs/authoring.md", "button ghost", ICON["pen"] + both("세트 만들기", "Make a set"))}</div>\n'
         f'<ul class="stats"><li><b>{len(sets):,}</b>{both("게임", "Games")}</li>'
@@ -397,7 +397,7 @@ def how(sets):
     )
     rows = "".join(f'<li><span class="ico">{ICON[name]}</span><b>{title}</b><p>{text}</p></li>' for name, title, text in steps)
     return (f'<section class="block wrap" id="how"><h2>{both("사용법", "How it works")}</h2>'
-            f'<p class="sub">{both("계정도, 로그인도 필요 없고, 플레이할 때는 온라인 연결도 필요 없습니다. 아직 Peel 3DS 정식 릴리스에는 들어 있지 않은 기능입니다.", "No account, no sign-in, and nothing online while you play. Not in a released Peel 3DS yet.")}</p>'
+            f'<p class="sub">{both("계정도, 로그인도 필요 없고, 플레이할 때는 온라인 연결도 필요 없습니다. 아직 Peel 정식 릴리스에는 들어 있지 않은 기능입니다.", "No account, no sign-in, and nothing online while you play. Not in a released Peel yet.")}</p>'
             f'<ol class="steps">{rows}</ol></section>\n')
 
 
@@ -441,7 +441,7 @@ def index_page(sets):
         f'<div class="cta">{out_link("/blob/main/docs/authoring.md", "button main", both("작성 안내", "Authoring guide") + ICON["right"])}'
         f'{out_link("/blob/main/docs/format.md", "button ghost", both("파일 형식", "File format"))}</div></div></section>'
     )
-    return page("Peel 3DS achievement sets", body, home="")
+    return page("Peel achievement sets", body, home="")
 
 
 def set_page(data):
@@ -469,11 +469,11 @@ def set_page(data):
         f'<div class="game" style="--h:{hue(data)}">{tile(data, big=True)}<div class="grow"><h1>{esc(data["title"])}</h1>'
         f'<div class="id">{title_id}</div><div class="meta">{"".join(chips)}</div></div></div>\n'
         f'<div class="get"><a class="button main" href="sets/{title_id}.json" download>{ICON["down"]}{both("세트 받기", "Download set")}</a>'
-        f'<p>{both(f"받은 파일을 기기의 <code>{SET_DIR}</code> 폴더에 넣으세요. 게임을 시작할 때 읽습니다. 개발 빌드에서는 게임 목록의 관리 → 업적 세트에서 바로 받을 수도 있습니다. 아직 Peel 3DS 정식 릴리스에는 들어 있지 않은 기능입니다.", f"Put the file in <code>{SET_DIR}</code> on the device. It is read when the game starts. The development build can also fetch it from the game's tools in the library. Not in a released Peel 3DS yet.")}</p></div>\n'
+        f'<p>{both(f"받은 파일을 기기의 <code>{SET_DIR}</code> 폴더에 넣으세요. 게임을 시작할 때 읽습니다. 개발 빌드에서는 게임 목록의 관리 → 업적 세트에서 바로 받을 수도 있습니다. 아직 Peel 정식 릴리스에는 들어 있지 않은 기능입니다.", f"Put the file in <code>{SET_DIR}</code> on the device. It is read when the game starts. The development build can also fetch it from the game's tools in the library. Not in a released Peel yet.")}</p></div>\n'
         f'<div class="listhead"><h2>{both("업적", "Achievements")}</h2>{tiers()}</div>\n'
         f'<ul class="items">\n{chr(10).join(rows)}\n</ul></div>'
     )
-    return page(f'{data["title"]} · Peel 3DS achievements', body)
+    return page(f'{data["title"]} · Peel achievements', body)
 
 
 def index_json(sets):

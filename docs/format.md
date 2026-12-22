@@ -90,7 +90,7 @@ Both run on every push and pull request.
 ## The list of sets (`index.json`)
 
 `tools/build_site.py` writes `index.json` at the root of the site, from the files in `sets/`
-only. The development build of Peel 3DS reads it to find the set of a game; nothing in this
+only. The development build of Peel reads it to find the set of a game; nothing in this
 repository reads it.
 
 ```json

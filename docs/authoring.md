@@ -54,7 +54,7 @@ python3 tools/validate.py
 
 Check each achievement both ways: that it unlocks when it should, and that it stays locked
 when you get close without meeting the condition. The development build of
-Peel 3DS (branch `achievements`, not in a release) reads
+Peel (branch `achievements`, not in a release) reads
 `/data/peel/achievements/sets/<TITLE_ID>.json` when the game starts. Copy your file there
 yourself: that build can fetch a set from the game's tools in the library, but only one that
 is already in `sets/` and on the site. Without that build, the only automated check is the
