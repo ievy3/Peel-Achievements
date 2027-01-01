@@ -38,20 +38,37 @@ its own file.
 
 ## Achievement fields
 
-All five are required.
+The first five are required.
 
 | Field | Meaning |
 | --- | --- |
 | `id` | Whole number of 1 or more, unique within the set. |
-| `title` | Up to 64 characters. |
-| `description` | What the player has to do, up to 255 characters. |
+| `title` | Up to 64 characters, and 127 bytes of UTF-8. |
+| `description` | What the player has to do, up to 255 characters, and 255 bytes of UTF-8. |
 | `points` | 0 to 100. |
 | `trigger` | The condition that unlocks it. See below. |
+| `missable` | `true` if the game stops offering it at some point. The player sees a mark while it is locked. |
+| `translations` | The same two texts in other languages. See below. |
 
 **An ID is permanent.** Players' unlocks are stored by ID, so never reuse the ID of a deleted
 achievement for a different one, and keep the ID when you only reword or fix an achievement.
 
 No other fields are allowed.
+
+### Translations
+
+`title` and `description` are in English. `translations` has both again for each language, under
+the names Peel gives its menu languages: `ko`, `zh-cn` (simplified) and `zh-hant` (traditional).
+
+```json
+"translations": {
+  "ko": { "title": "첫걸음", "description": "튜토리얼 마치기" }
+}
+```
+
+The limits are the same. A Korean or Chinese character takes three bytes, so a description has
+room for about 85 of them. An app shows the English text where a language is missing, and an
+app that is older than these two fields does so for the whole set.
 
 ## Triggers
 

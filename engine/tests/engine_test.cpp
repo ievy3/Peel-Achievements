@@ -264,6 +264,33 @@ void TestInvalidSets() {
     CHECK(engine.achievements().size() == 1);
 }
 
+void TestLanguages() {
+    using peel::achievements::ValidateSet;
+    const std::string set =
+        R"({"format":1,"title_id":"0004000000FFFF01","title":"T","achievements":[)"
+        R"({"id":1,"title":"Plain","description":"Plain text.","points":1,"trigger":"0xH10=1","missable":true,)"
+        R"("translations":{"ko":{"title":"제목","description":"설명"},"zh-cn":{"title":"标题"},"xx":7}},)"
+        R"({"id":2,"title":"Other","description":"Only here.","points":1,"trigger":"0xH10=1","missable":"no"}]})";
+    const auto text = [&set](const char* language, std::size_t index) {
+        Engine engine;
+        CHECK(engine.LoadSet(set, nullptr, language));
+        const Achievement& achievement = engine.achievements()[index];
+        return achievement.title + "|" + achievement.description;
+    };
+    CHECK(ValidateSet(set).empty());
+    CHECK(text("", 0) == "Plain|Plain text.");
+    CHECK(text("ko", 0) == "제목|설명");
+    CHECK(text("zh-cn", 0) == "标题|Plain text."); // what is not translated stays readable
+    CHECK(text("zh-hant", 0) == "Plain|Plain text.");
+    CHECK(text("xx", 0) == "Plain|Plain text.");
+    CHECK(text("ko", 1) == "Other|Only here.");
+
+    Engine engine;
+    CHECK(engine.LoadSet(set));
+    CHECK(engine.achievements()[0].missable);
+    CHECK(!engine.achievements()[1].missable);
+}
+
 } // Anonymous namespace
 
 int main(int argc, char** argv) {
@@ -282,6 +309,7 @@ int main(int argc, char** argv) {
     TestProgressRejected(set_text);
     TestReset(set_text);
     TestInvalidSets();
+    TestLanguages();
 
     if (failures != 0) {
         std::cerr << failures << " check(s) failed\n";

@@ -23,6 +23,8 @@ struct Achievement {
     std::string title;
     std::string description;
     std::uint32_t points = 0;
+    /// The game stops offering it at some point, so a player should hear of it in time.
+    bool missable = false;
 
     bool unlocked = false;
     /// Seconds since the Unix epoch at which it was unlocked, or 0.
@@ -47,8 +49,10 @@ public:
     Engine& operator=(const Engine&) = delete;
 
     /// Loads a set, replacing any set already loaded. On failure nothing is loaded and
-    /// `error` (if given) says why.
-    bool LoadSet(std::string_view json_text, std::string* error = nullptr);
+    /// `error` (if given) says why. Titles and descriptions are those of `language` ("ko",
+    /// "zh-cn", ...) where the set has them, and the plain ones everywhere else.
+    bool LoadSet(std::string_view json_text, std::string* error = nullptr,
+                 std::string_view language = {});
     void Unload();
     [[nodiscard]] bool IsLoaded() const;
 

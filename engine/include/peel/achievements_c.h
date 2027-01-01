@@ -3,6 +3,7 @@
  * Every function is to be called on the thread that runs the emulator, between frames. None of
  * them throws. Typical use:
  *
+ *     peel_ach_language("ko");
  *     peel_ach_open("sets/0004000000030800.json", "save/0004000000030800.json", read_memory);
  *     for each frame {
  *         run the emulator for one frame;
@@ -45,6 +46,11 @@ struct peel_ach_unlock {
     char description[256];
 };
 
+/* The language of titles and descriptions from the next peel_ach_open on: "ko", "zh-cn",
+ * "zh-hant", or NULL or "" for the plain texts, which are also used where a set has no
+ * translation. */
+void peel_ach_language(const char* language);
+
 /* Loads the set at `set_path` and what the player already unlocked from `progress_path`, which
  * does not have to exist yet. Closes whatever was open. A progress file that is not a progress
  * file is renamed to "<progress_path>.damaged" and the title starts with nothing unlocked. One
@@ -71,6 +77,7 @@ struct peel_ach_item {
     uint32_t progress_target; /* 0: this achievement does not measure progress */
     char title[128];
     char description[256];
+    uint32_t missable;        /* 1: the game stops offering it at some point */
 };
 
 /* The number of achievements in the open set, 0 if none is open. */

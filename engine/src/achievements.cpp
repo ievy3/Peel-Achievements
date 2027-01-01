@@ -46,9 +46,29 @@ bool IsText(const Json& object, const char* key) {
     return it != object.end() && it->is_string() && !it->get_ref<const std::string&>().empty();
 }
 
+/// Puts the texts of `language` in place of the plain ones. Whatever is missing or is not text
+/// stays as it is: a player rather reads English than nothing at all.
+void Translate(const Json& entry, const std::string& language, Achievement& achievement) {
+    const auto translations = entry.find("translations");
+    if (language.empty() || translations == entry.end() || !translations->is_object()) {
+        return;
+    }
+    const auto texts = translations->find(language);
+    if (texts == translations->end() || !texts->is_object()) {
+        return;
+    }
+    if (IsText(*texts, "title")) {
+        achievement.title = (*texts)["title"].get<std::string>();
+    }
+    if (IsText(*texts, "description")) {
+        achievement.description = (*texts)["description"].get<std::string>();
+    }
+}
+
 /// Reads a set into `out`, appending one message to `problems` for each thing wrong with it.
 /// `out` is only meaningful if no problems were added.
-void ParseSet(std::string_view json_text, SetData& out, std::vector<std::string>& problems) {
+void ParseSet(std::string_view json_text, const std::string& language, SetData& out,
+              std::vector<std::string>& problems) {
     const Json root = Json::parse(json_text, nullptr, /*allow_exceptions=*/false);
     if (root.is_discarded() || !root.is_object()) {
         problems.emplace_back("not a JSON object");
@@ -115,6 +135,11 @@ void ParseSet(std::string_view json_text, SetData& out, std::vector<std::string>
         } else {
             problems.emplace_back(where + "\"description\" must be a non-empty string");
         }
+        Translate(entry, language, achievement);
+
+        const auto missable = entry.find("missable");
+        achievement.missable =
+            missable != entry.end() && missable->is_boolean() && missable->get<bool>();
 
         const auto points = entry.find("points");
         if (points == entry.end() || !points->is_number_integer() ||
@@ -237,10 +262,10 @@ Engine::Engine() : impl_{std::make_unique<Impl>()} {}
 
 Engine::~Engine() = default;
 
-bool Engine::LoadSet(std::string_view json_text, std::string* error) {
+bool Engine::LoadSet(std::string_view json_text, std::string* error, std::string_view language) {
     SetData data;
     std::vector<std::string> problems;
-    ParseSet(json_text, data, problems);
+    ParseSet(json_text, std::string{language}, data, problems);
     if (!problems.empty()) {
         SetError(error, JoinProblems(problems));
         return false;
@@ -456,7 +481,7 @@ std::uint32_t Engine::UnlockedPoints() const {
 std::vector<std::string> ValidateSet(std::string_view json_text) {
     SetData data;
     std::vector<std::string> problems;
-    ParseSet(json_text, data, problems);
+    ParseSet(json_text, {}, data, problems);
     return problems;
 }
 

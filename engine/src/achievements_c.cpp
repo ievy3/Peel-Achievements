@@ -1,6 +1,7 @@
 #include "peel/achievements_c.h"
 
 #include <cerrno>
+#include <cstddef>
 #include <cstdio>
 #include <cstring>
 #include <deque>
@@ -42,6 +43,12 @@ struct Session {
 
 std::unique_ptr<Session> session;
 std::string last_error;
+std::string language;
+
+/// What peel_ach_item was before it got more fields. A caller built then still gets those.
+/// The name for the struct alone is for MSVC, whose offsetof finds the function of that name.
+using Item = struct ::peel_ach_item;
+constexpr std::size_t kFirstItemSize = offsetof(Item, missable);
 
 enum class Read { Ok, Missing, Failed };
 
@@ -134,6 +141,14 @@ void SaveProgress(Session& current, bool now) {
 
 extern "C" {
 
+void peel_ach_language(const char* name) {
+    try {
+        language = name ? name : "";
+    } catch (...) {
+        language.clear();
+    }
+}
+
 int peel_ach_open(const char* set_path, const char* progress_path, peel_ach_read_fn read) {
     try {
         peel_ach_close();
@@ -154,7 +169,7 @@ int peel_ach_open(const char* set_path, const char* progress_path, peel_ach_read
         }
 
         auto opened = std::make_unique<Session>();
-        if (!opened->engine.LoadSet(set_text, &last_error)) {
+        if (!opened->engine.LoadSet(set_text, &last_error, language)) {
             return PEEL_ACH_BAD_SET;
         }
         opened->progress_path = progress_path;
@@ -258,23 +273,26 @@ uint32_t peel_ach_count(void) {
 }
 
 int peel_ach_item(uint32_t index, struct peel_ach_item* out) {
-    if (!session || !out || out->size < sizeof(struct peel_ach_item) ||
+    if (!session || !out || out->size < kFirstItemSize ||
         index >= session->engine.achievements().size()) {
         return 0;
     }
     try {
         const Achievement& achievement = session->engine.achievements()[index];
         const std::uint32_t size = out->size;
-        std::memset(out, 0, sizeof(*out));
-        out->size = size;
-        out->id = achievement.id;
-        out->points = achievement.points;
-        out->unlocked = achievement.unlocked ? 1 : 0;
-        out->unlock_time = achievement.unlocked ? achievement.unlock_time : 0;
-        out->progress_value = achievement.progress_value;
-        out->progress_target = achievement.progress_target;
-        CopyText(out->title, sizeof(out->title), achievement.title);
-        CopyText(out->description, sizeof(out->description), achievement.description);
+        struct peel_ach_item item;
+        std::memset(&item, 0, sizeof(item));
+        item.size = size;
+        item.id = achievement.id;
+        item.points = achievement.points;
+        item.unlocked = achievement.unlocked ? 1 : 0;
+        item.unlock_time = achievement.unlocked ? achievement.unlock_time : 0;
+        item.progress_value = achievement.progress_value;
+        item.progress_target = achievement.progress_target;
+        item.missable = achievement.missable ? 1 : 0;
+        CopyText(item.title, sizeof(item.title), achievement.title);
+        CopyText(item.description, sizeof(item.description), achievement.description);
+        std::memcpy(out, &item, size < sizeof(item) ? size : sizeof(item));
         return 1;
     } catch (...) {
         return 0;
