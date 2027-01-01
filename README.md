@@ -28,13 +28,16 @@ about you or the device. Progress stays on the device either way.
 | Path | Contents |
 | --- | --- |
 | `sets/` | One achievement set per title |
-| `drafts/` | Sets that have not been tried in the game yet |
+| `drafts/` | Sets that have not been tried in the game to the end yet |
 | `examples/` | A made-up set used by the tests and as a template |
 | `engine/` | C++17 library that loads a set and checks it against game memory each frame |
 | `tools/validate.py` | Checks the structure of set files |
 | `tools/build_site.py` | Builds the site and its `index.json`, the list of sets the app reads |
+| `tools/bench/` | The test bench: judges a set against a running game and helps to find addresses |
 | `docs/format.md` | The set file format |
 | `docs/authoring.md` | How to make a set (draft) |
+| `docs/set-design.md` | What goes into a set, and for how many points |
+| `docs/bench.md` | How to try a set against a game in desktop Azahar |
 
 ## Building the engine
 

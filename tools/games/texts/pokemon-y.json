@@ -1,0 +1,482 @@
+{
+  "1": {
+    "en": ["Page One", "Receive the Pokédex."],
+    "ko": ["첫 페이지", "포켓몬 도감 받기"],
+    "zh-cn": ["第一页", "获得宝可梦图鉴。"],
+    "zh-hant": ["第一頁", "獲得寶可夢圖鑑。"]
+  },
+  "23": {
+    "en": ["Opening Match", "Finish your first Trainer battle, against Shauna in Aquacorde Town."],
+    "ko": ["개막전", "수미마을에서 사나를 상대로 첫 트레이너 배틀 마치기"],
+    "zh-cn": ["揭幕战", "在美川镇与莎娜打完第一场训练家对战。"],
+    "zh-hant": ["揭幕戰", "在美川鎮與莎娜打完第一場訓練家對戰。"]
+  },
+  "2": {
+    "en": ["On the House", "Take the Potion from the man in the apron who walks about outside the shop in Aquacorde Town."],
+    "ko": ["공짜라서 더 좋은", "수미마을의 가게 밖을 돌아다니는 앞치마 차림의 남자에게 상처약 받기"],
+    "zh-cn": ["本店请客", "从美川镇商店外来回走动的围裙男子那里拿到伤药。"],
+    "zh-hant": ["本店招待", "從美川鎮商店外來回走動的圍裙男子那裡拿到傷藥。"]
+  },
+  "3": {
+    "en": ["Lesson Learned", "See the lesson on catching Pokémon on Route 2 to its end."],
+    "ko": ["수업 끝!", "2번도로에서 포켓몬 잡는 법 설명을 끝까지 보기"],
+    "zh-cn": ["受教了", "在2号道路把捕捉宝可梦的教学看到最后。"],
+    "zh-hant": ["受教了", "在2號道路把捕捉寶可夢的教學看到最後。"]
+  },
+  "4": {
+    "en": ["One to Spare", "Catch up with your neighbor at the far end of Santalune Forest and take the free Poké Ball, before you leave for Route 3."],
+    "ko": ["하나 더 챙겨 둬", "3번도로로 나가기 전에, 백단숲의 반대편 끝에서 이웃을 따라잡아 몬스터볼을 공짜로 받기"],
+    "zh-cn": ["多出来的一颗", "在离开白檀森林前往3号道路之前，在森林尽头追上邻居，收下免费的精灵球。"],
+    "zh-hant": ["多出來的一顆", "在離開白檀森林前往3號道路之前，在森林盡頭追上鄰居，收下免費的精靈球。"]
+  },
+  "5": {
+    "en": ["Wheels on Your Feet", "Get the Roller Skates in Santalune City."],
+    "ko": ["발에 달린 바퀴", "백단시티에서 롤러스케이트 받기"],
+    "zh-cn": ["脚下生轮", "在白檀市获得轮滑鞋。"],
+    "zh-hant": ["腳下生輪", "在白檀市獲得溜冰鞋。"]
+  },
+  "6": {
+    "en": ["Bird in the Hand", "Trade a Bunnelby for a Farfetch'd in Santalune City."],
+    "ko": ["손안의 새 한 마리", "백단시티에서 파르빗을 파오리와 교환"],
+    "zh-cn": ["一鸟在手", "在白檀市用掘掘兔换来大葱鸭。"],
+    "zh-hant": ["一鳥在手", "在白檀市用掘掘兔換來大蔥鴨。"]
+  },
+  "24": {
+    "en": ["Window Shopping", "Walk into a clothes shop for the first time."],
+    "ko": ["아이쇼핑", "처음으로 부티크에 들어가기"],
+    "zh-cn": ["只看不买", "第一次走进服装店。"],
+    "zh-hant": ["只逛不買", "第一次走進服飾店。"]
+  },
+  "25": {
+    "en": ["Fresh Grass, Fresh Faces", "Beat every Trainer waiting on Routes 2, 3 and 22 and in Santalune Forest: 14 battles. The two below the waterfall on Route 22 do not count."],
+    "ko": ["새 풀숲, 새 얼굴", "2번도로, 3번도로, 22번도로, 백단숲에서 기다리는 모든 트레이너에게 승리: 배틀 14회. 22번도로 폭포 아래의 두 명은 포함되지 않습니다."],
+    "zh-cn": ["青草地，新面孔", "击败在2号、3号、22号道路和白檀森林等候的所有训练家，共14场对战。22号道路瀑布下方的2人不计入。"],
+    "zh-hant": ["青草地，新面孔", "擊敗在2號、3號、22號道路和白檀森林等候的所有訓練家，共14場對戰。22號道路瀑布下方的2人不計入。"]
+  },
+  "7": {
+    "en": ["First Badge", "Earn your first Gym Badge."],
+    "ko": ["첫 번째 배지", "첫 번째 체육관 배지 획득"],
+    "zh-cn": ["第一枚徽章", "获得第1枚道馆徽章。"],
+    "zh-hant": ["第一枚徽章", "獲得第1枚道館徽章。"]
+  },
+  "18": {
+    "en": ["Good Start", "Catch your 10th Pokémon."],
+    "ko": ["순조로운 출발", "10번째 포켓몬 잡기"],
+    "zh-cn": ["好的开始", "捕捉到第10只宝可梦。"],
+    "zh-hant": ["好的開始", "捕捉到第10隻寶可夢。"]
+  },
+  "27": {
+    "en": ["Bright Lights", "Reach Lumiose City for the first time."],
+    "ko": ["눈부신 대도시", "처음으로 미르시티에 도착"],
+    "zh-cn": ["华灯璀璨", "第一次到达密阿雷市。"],
+    "zh-hant": ["華燈璀璨", "第一次到達密阿雷市。"]
+  },
+  "16": {
+    "en": ["One More Partner", "Choose a second partner Pokémon from Professor Sycamore in Lumiose City."],
+    "ko": ["또 하나의 파트너", "미르시티에서 플라타느박사에게 두 번째 파트너 포켓몬을 골라 받기"],
+    "zh-cn": ["再添一位伙伴", "在密阿雷市从布拉塔诺博士那里选择第二只伙伴宝可梦。"],
+    "zh-hant": ["再添一位夥伴", "在密阿雷市從布拉塔諾博士那裡選擇第二隻夥伴寶可夢。"]
+  },
+  "28": {
+    "en": ["On Camera", "Make your first PR video at the studio on South Boulevard in Lumiose City."],
+    "ko": ["카메라 앞에서", "미르시티 사우스사이드 스트리트의 스튜디오에서 첫 트레이너 프로모션 비디오 만들기"],
+    "zh-cn": ["镜头之前", "在密阿雷市南侧大道的摄影棚制作第一支训练家宣传片。"],
+    "zh-hant": ["鏡頭之前", "在密阿雷市南側大道的攝影棚製作第一支訓練家宣傳片。"]
+  },
+  "29": {
+    "en": ["Shake on It", "Meet Mr. Bonding at the gate to Route 5 and get your first O-Powers."],
+    "ko": ["악수로 맺은 유대", "5번도로로 가는 게이트에서 유대아저씨를 만나 첫 O파워 받기"],
+    "zh-cn": ["握手为盟", "在通往5号道路的闸口遇见牵绊大叔，获得最初的O能量。"],
+    "zh-hant": ["握手為盟", "在通往5號道路的入口遇見牽絆大叔，獲得最初的O能量。"]
+  },
+  "31": {
+    "en": ["The Man Behind the Boxes", "Meet the man who looks after everybody's Pokémon boxes, in Camphrier Town."],
+    "ko": ["박스 뒤의 그 사람", "고목내마을에서 모두의 포켓몬 박스를 관리하는 남자 만나기"],
+    "zh-cn": ["盒子背后的男人", "在古木镇遇见管理大家宝可梦盒子的男子。"],
+    "zh-hant": ["盒子背後的男人", "在古木鎮遇見管理大家寶可夢盒子的男子。"]
+  },
+  "32": {
+    "en": ["Lost in the Hedges", "Corner the runaway Furfrou in the gardens of Parfum Palace."],
+    "ko": ["미로 정원의 술래잡기", "파르팽 궁전의 정원에서 도망친 트리미앙을 막다른 곳으로 몰아넣기"],
+    "zh-cn": ["迷失树篱间", "在巴尔法姆香殿的庭园里堵住逃跑的多丽米亚。"],
+    "zh-hant": ["迷失樹籬間", "在香水宮殿的庭園裡堵住逃跑的多麗米亞。"]
+  },
+  "75": {
+    "en": ["Royal Leftovers", "Pick up all 7 item balls in Parfum Palace and its gardens."],
+    "ko": ["왕실의 분실물", "파르팽 궁전과 그 정원에 있는 아이템볼 7개 모두 줍기"],
+    "zh-cn": ["王室遗珠", "捡起巴尔法姆香殿及其庭园里的全部7个道具球。"],
+    "zh-hant": ["王室遺珠", "撿起香水宮殿及其庭園裡的全部7個道具球。"]
+  },
+  "30": {
+    "en": ["Mind the Skaters", "Beat every Trainer waiting on Routes 4 and 5: 17 battles."],
+    "ko": ["스케이터 주의", "4번도로와 5번도로에서 기다리는 모든 트레이너에게 승리: 배틀 17회"],
+    "zh-cn": ["小心轮滑客", "击败在4号和5号道路等候的所有训练家，共17场对战。"],
+    "zh-hant": ["小心溜冰客", "擊敗在4號和5號道路等候的所有訓練家，共17場對戰。"]
+  },
+  "33": {
+    "en": ["Smile, Please", "Read the sign at a photo spot, for example at Parfum Palace, once you have your first Gym Badge."],
+    "ko": ["자, 웃으세요", "첫 체육관 배지를 얻은 뒤, 파르팽 궁전 등에 있는 사진 간판 읽기"],
+    "zh-cn": ["来，笑一个", "获得第1枚道馆徽章后，查看拍照点的牌子，例如巴尔法姆香殿的拍照点。"],
+    "zh-hant": ["來，笑一個", "獲得第1枚道館徽章後，查看拍照點的牌子，例如香水宮殿的拍照點。"]
+  },
+  "34": {
+    "en": ["Off the Path", "Pick up all 21 item balls on Routes 4, 5 and 6."],
+    "ko": ["길을 벗어나면", "4번도로, 5번도로, 6번도로에 있는 아이템볼 21개 모두 줍기"],
+    "zh-cn": ["另辟蹊径", "捡起4号、5号和6号道路上的全部21个道具球。"],
+    "zh-hant": ["另闢蹊徑", "撿起4號、5號和6號道路上的全部21個道具球。"]
+  },
+  "35": {
+    "en": ["A Handle to Your Name", "Receive your first title at the Battle Chateau on Route 7."],
+    "ko": ["이름에 붙은 품격", "7번도로의 배틀샤토에서 첫 작위 받기"],
+    "zh-cn": ["有头有脸", "在7号道路的对战城塞获得第一个爵位。"],
+    "zh-hant": ["有頭有臉", "在7號道路的對戰古堡獲得第一個爵位。"]
+  },
+  "17": {
+    "en": ["Heavy Sleeper", "Catch the Snorlax on Route 7."],
+    "ko": ["누가 업어 가도 몰라", "7번도로의 잠만보 잡기"],
+    "zh-cn": ["雷打不醒", "捕捉7号道路上的卡比兽。"],
+    "zh-hant": ["雷打不醒", "捕捉7號道路上的卡比獸。"]
+  },
+  "36": {
+    "en": ["Tourist Season", "Beat every Trainer waiting on Routes 6 and 7 and in Connecting Cave: 14 battles."],
+    "ko": ["관광 시즌", "6번도로, 7번도로, 땅이음의 동굴에서 기다리는 모든 트레이너에게 승리: 배틀 14회"],
+    "zh-cn": ["旅游旺季", "击败在6号、7号道路和串连地洞等候的所有训练家，共14场对战。"],
+    "zh-hant": ["旅遊旺季", "擊敗在6號、7號道路和連地洞穴等候的所有訓練家，共14場對戰。"]
+  },
+  "37": {
+    "en": ["Pick Your Past", "Choose a fossil in Glittering Cave."],
+    "ko": ["과거를 골라 봐", "반짝임의 동굴에서 화석 하나 고르기"],
+    "zh-cn": ["选择你的过去", "在闪耀洞窟选择一块化石。"],
+    "zh-hant": ["選擇你的過去", "在閃耀洞窟選擇一塊化石。"]
+  },
+  "15": {
+    "en": ["Two Wheels", "Get the Bicycle in Cyllage City."],
+    "ko": ["두 바퀴로 씽씽", "삼채시티에서 자전거 받기"],
+    "zh-cn": ["两个轮子", "在遥香市获得自行车。"],
+    "zh-hant": ["兩個輪子", "在遙香市獲得自行車。"]
+  },
+  "38": {
+    "en": ["From Heart to Steel", "Trade a Luvdisc for a Steelix in Cyllage City."],
+    "ko": ["하트가 강철로", "삼채시티에서 사랑동이를 강철톤과 교환"],
+    "zh-cn": ["爱心炼成钢", "在遥香市用爱心鱼换来大钢蛇。"],
+    "zh-hant": ["愛心煉成鋼", "在遙香市用愛心魚換來大鋼蛇。"]
+  },
+  "8": {
+    "en": ["Second Badge", "Earn your second Gym Badge."],
+    "ko": ["두 번째 배지", "두 번째 체육관 배지 획득"],
+    "zh-cn": ["第二枚徽章", "获得第2枚道馆徽章。"],
+    "zh-hant": ["第二枚徽章", "獲得第2枚道館徽章。"]
+  },
+  "40": {
+    "en": ["A Taste of Things to Come", "Win your first battle against Korrina, in Geosenge Town."],
+    "ko": ["맛보기 한 판", "옥유마을에서 코르니와의 첫 배틀에 승리"],
+    "zh-cn": ["牛刀小试", "在石香镇赢下与可尔妮的第一场对战。"],
+    "zh-hant": ["牛刀小試", "在石林鎮贏下與可爾妮的第一場對戰。"]
+  },
+  "41": {
+    "en": ["Neighborly Rivalry", "Beat your neighbor at the Tower of Mastery in Shalour City."],
+    "ko": ["이웃사촌 라이벌", "사라시티의 마스터타워에서 이웃에게 승리"],
+    "zh-cn": ["邻里之争", "在娑罗市的精练之塔击败邻居。"],
+    "zh-hant": ["鄰里之爭", "在娑羅市的精通塔擊敗鄰居。"]
+  },
+  "9": {
+    "en": ["Third Badge", "Earn your third Gym Badge."],
+    "ko": ["세 번째 배지", "세 번째 체육관 배지 획득"],
+    "zh-cn": ["第三枚徽章", "获得第3枚道馆徽章。"],
+    "zh-hant": ["第三枚徽章", "獲得第3枚道館徽章。"]
+  },
+  "39": {
+    "en": ["Between Cliff and Shore", "Pick up all 19 item balls on Routes 7, 8 and 9 and in Connecting Cave and Glittering Cave."],
+    "ko": ["절벽과 바닷가 사이", "7번도로, 8번도로, 9번도로, 땅이음의 동굴, 반짝임의 동굴에 있는 아이템볼 19개 모두 줍기"],
+    "zh-cn": ["悬崖与海岸之间", "捡起7号、8号、9号道路以及串连地洞和闪耀洞窟里的全部19个道具球。"],
+    "zh-hant": ["懸崖與海岸之間", "撿起7號、8號、9號道路以及連地洞穴和閃耀洞窟裡的全部19個道具球。"]
+  },
+  "42": {
+    "en": ["It Chose You", "Receive the Lucario that has taken to you, at the top of the Tower of Mastery."],
+    "ko": ["선택받은 트레이너", "마스터타워 꼭대기에서 나를 마음에 들어 한 루카리오 받기"],
+    "zh-cn": ["它选择了你", "在精练之塔塔顶得到与你投缘的路卡利欧。"],
+    "zh-hant": ["牠選擇了你", "在精通塔塔頂得到與你投緣的路卡利歐。"]
+  },
+  "43": {
+    "en": ["Walls That Look Back", "Beat every Trainer waiting on Routes 10 and 11 and in Reflection Cave: 17 battles. Team Flare and Sky Trainers do not count."],
+    "ko": ["벽 속의 시선", "10번도로, 11번도로, 비춤의 동굴에서 기다리는 모든 트레이너에게 승리: 배틀 17회. 플레어단과 스카이 트레이너는 포함되지 않습니다."],
+    "zh-cn": ["墙中有眼", "击败在10号、11号道路和镜穴等候的所有训练家，共17场对战。闪焰队和天空训练家不计入。"],
+    "zh-hant": ["牆中有眼", "擊敗在10號、11號道路和映身洞窟等候的所有訓練家，共17場對戰。閃焰隊和天空訓練家不計入。"]
+  },
+  "44": {
+    "en": ["Reflected Glory", "Pick up all 15 item balls on Routes 10 and 11 and in Reflection Cave."],
+    "ko": ["거울에 비친 영광", "10번도로, 11번도로, 비춤의 동굴에 있는 아이템볼 15개 모두 줍기"],
+    "zh-cn": ["镜中珍宝", "捡起10号、11号道路和镜穴里的全部15个道具球。"],
+    "zh-hant": ["鏡中珍寶", "撿起10號、11號道路和映身洞窟裡的全部15個道具球。"]
+  },
+  "45": {
+    "en": ["Room for One More", "Accept the Lapras that is offered to you on Route 12."],
+    "ko": ["한 자리 더 있어요", "12번도로에서 주겠다고 하는 라프라스 받기"],
+    "zh-cn": ["还坐得下一位", "在12号道路收下别人托付的拉普拉斯。"],
+    "zh-hant": ["還坐得下一位", "在12號道路收下別人託付的拉普拉斯。"]
+  },
+  "46": {
+    "en": ["Fair-Weather Fighters", "Beat every Trainer waiting on Routes 8 and 12 and at Azure Bay: 19 battles. Sky Trainers do not count."],
+    "ko": ["맑은 날의 승부사들", "8번도로, 12번도로, 아쥐르만에서 기다리는 모든 트레이너에게 승리: 배틀 19회. 스카이 트레이너는 포함되지 않습니다."],
+    "zh-cn": ["晴天斗士", "击败在8号、12号道路和蔚蓝湾等候的所有训练家，共19场对战。天空训练家不计入。"],
+    "zh-hant": ["晴天鬥士", "擊敗在8號、12號道路和蔚藍灣等候的所有訓練家，共19場對戰。天空訓練家不計入。"]
+  },
+  "10": {
+    "en": ["Fourth Badge", "Earn your fourth Gym Badge."],
+    "ko": ["네 번째 배지", "네 번째 체육관 배지 획득"],
+    "zh-cn": ["第四枚徽章", "获得第4枚道馆徽章。"],
+    "zh-hant": ["第四枚徽章", "獲得第4枚道館徽章。"]
+  },
+  "47": {
+    "en": ["Sand and Seaweed", "Pick up all 16 item balls on Routes 12 and 13 and at Azure Bay."],
+    "ko": ["모래와 해초", "12번도로, 13번도로, 아쥐르만에 있는 아이템볼 16개 모두 줍기"],
+    "zh-cn": ["细沙与海草", "捡起12号、13号道路和蔚蓝湾的全部16个道具球。"],
+    "zh-hant": ["細沙與海草", "撿起12號、13號道路和蔚藍灣的全部16個道具球。"]
+  },
+  "48": {
+    "en": ["Power Back On", "Drive Team Flare out of the Kalos Power Plant."],
+    "ko": ["다시 켜진 불", "칼로스발전소에서 플레어단 몰아내기"],
+    "zh-cn": ["恢复供电", "把闪焰队赶出卡洛斯发电厂。"],
+    "zh-hant": ["恢復供電", "把閃焰隊趕出卡洛斯發電所。"]
+  },
+  "11": {
+    "en": ["Fifth Badge", "Earn your fifth Gym Badge."],
+    "ko": ["다섯 번째 배지", "다섯 번째 체육관 배지 획득"],
+    "zh-cn": ["第五枚徽章", "获得第5枚道馆徽章。"],
+    "zh-hant": ["第五枚徽章", "獲得第5枚道館徽章。"]
+  },
+  "19": {
+    "en": ["Steady Hand", "Catch your 50th Pokémon."],
+    "ko": ["능숙한 손놀림", "50번째 포켓몬 잡기"],
+    "zh-cn": ["手到擒来", "捕捉到第50只宝可梦。"],
+    "zh-hant": ["手到擒來", "捕捉到第50隻寶可夢。"]
+  },
+  "49": {
+    "en": ["A Chill on the Second Floor", "Meet the strange visitor on the second floor of an office building on North Boulevard in Lumiose City."],
+    "ko": ["2층의 오싹한 기운", "미르시티 노스사이드 스트리트에 있는 사무실 빌딩 2층에서 기묘한 방문자와 마주치기"],
+    "zh-cn": ["二楼的寒意", "在密阿雷市北侧大道一栋办公楼的2楼遇见奇怪的访客。"],
+    "zh-hant": ["二樓的寒意", "在密阿雷市北側大道一棟辦公大樓的2樓遇見奇怪的訪客。"]
+  },
+  "50": {
+    "en": ["Employee of the Day", "Do a job at Hotel Richissime in Lumiose City perfectly."],
+    "ko": ["오늘의 우수 사원", "미르시티의 쉬르 리슈 그랜드 호텔에서 아르바이트를 완벽하게 해내기"],
+    "zh-cn": ["今日最佳员工", "在密阿雷市的秀丽世大酒店完美完成一次打工。"],
+    "zh-hant": ["今日最佳員工", "在密阿雷市的秀麗世大酒店完美完成一次打工。"]
+  },
+  "51": {
+    "en": ["Done to a Turn", "Finish a meal at Restaurant Le Nah in Lumiose City with every battle won in exactly the advised number of turns and nobody fainting."],
+    "ko": ["딱 알맞은 굽기", "미르시티의 보통 레스토랑에서 한 마리도 기절하지 않고 모든 배틀을 정확히 추천받은 턴 수로 이겨 식사 마치기"],
+    "zh-cn": ["火候刚好", "在密阿雷市的谱通餐馆吃完一餐，每场对战都恰好以建议的回合数获胜，且没有宝可梦陷入濒死。"],
+    "zh-hant": ["火候剛好", "在密阿雷市的譜通餐館吃完一餐，每場對戰都恰好以建議的回合數獲勝，且沒有寶可夢陷入瀕死。"]
+  },
+  "12": {
+    "en": ["Sixth Badge", "Earn your sixth Gym Badge."],
+    "ko": ["여섯 번째 배지", "여섯 번째 체육관 배지 획득"],
+    "zh-cn": ["第六枚徽章", "获得第6枚道馆徽章。"],
+    "zh-hant": ["第六枚徽章", "獲得第6枚道館徽章。"]
+  },
+  "20": {
+    "en": ["Well Off", "Reach 100,000 Poké Dollars."],
+    "ko": ["두둑한 지갑", "소지금 100,000원 달성"],
+    "zh-cn": ["手头宽裕", "持有金额达到100,000元。"],
+    "zh-hant": ["手頭寬裕", "持有金額達到100,000元。"]
+  },
+  "52": {
+    "en": ["Back in Production", "Free the Poké Ball Factory from Team Flare."],
+    "ko": ["생산 재개", "플레어단에게서 볼 공장 해방"],
+    "zh-cn": ["恢复生产", "从闪焰队手中解放精灵球工厂。"],
+    "zh-hant": ["恢復生產", "從閃焰隊手中解放寶貝球工廠。"]
+  },
+  "53": {
+    "en": ["Show-Off", "Learn the last Roller Skate trick from the boss in the Lost Hotel. He wants you to know all the others first."],
+    "ko": ["묘기 대행진", "황폐해진 호텔의 보스에게 마지막 롤러스케이트 기술 배우기. 먼저 다른 기술을 모두 익혀야 합니다."],
+    "zh-cn": ["秀翻全场", "在荒废酒店向老大学会最后一项轮滑特技。需先学会其他所有特技。"],
+    "zh-hant": ["秀翻全場", "在荒廢旅館向老大學會最後一項溜冰特技。需先學會其他所有特技。"]
+  },
+  "54": {
+    "en": ["Rod and Reel", "Get all three fishing rods: in Ambrette Town, in Coumarine City and on Route 16."],
+    "ko": ["강태공의 길", "가라마을, 비익시티, 16번도로에서 낚싯대 3종류 모두 받기"],
+    "zh-cn": ["钓具齐全", "集齐三种钓竿：分别在古香镇、比翼市和16号道路获得。"],
+    "zh-hant": ["釣具齊全", "集齊三種釣竿：分別在古香鎮、海翼市和16號道路獲得。"]
+  },
+  "55": {
+    "en": ["The Long Marsh Walk", "Beat every Trainer waiting on Routes 14, 15 and 16 and in the Lost Hotel: 29 battles. Sky Trainers do not count."],
+    "ko": ["기나긴 습지 산책", "14번도로, 15번도로, 16번도로, 황폐해진 호텔에서 기다리는 모든 트레이너에게 승리: 배틀 29회. 스카이 트레이너는 포함되지 않습니다."],
+    "zh-cn": ["漫漫湿地路", "击败在14号、15号、16号道路和荒废酒店等候的所有训练家，共29场对战。天空训练家不计入。"],
+    "zh-hant": ["漫漫濕地路", "擊敗在14號、15號、16號道路和荒廢旅館等候的所有訓練家，共29場對戰。天空訓練家不計入。"]
+  },
+  "56": {
+    "en": ["Worth the Wet Socks", "Pick up all 24 item balls on Routes 14, 15 and 16 and in the Lost Hotel. The Plate above the waterfall on Route 15 does not count."],
+    "ko": ["양말이 젖어도 좋아", "14번도로, 15번도로, 16번도로, 황폐해진 호텔에 있는 아이템볼 24개 모두 줍기. 15번도로 폭포 위의 플레이트는 포함되지 않습니다."],
+    "zh-cn": ["湿了袜子也值得", "捡起14号、15号、16号道路和荒废酒店里的全部24个道具球。15号道路瀑布上方的石板不计入。"],
+    "zh-hant": ["濕了襪子也值得", "撿起14號、15號、16號道路和荒廢旅館裡的全部24個道具球。15號道路瀑布上方的石板不計入。"]
+  },
+  "57": {
+    "en": ["Out in the Cold", "Beat Team Flare in Frost Cavern."],
+    "ko": ["찬바람 맞은 악당들", "프로스트케이브에서 플레어단에게 승리"],
+    "zh-cn": ["晾在冰天雪地", "在冰结洞窟击败闪焰队。"],
+    "zh-hant": ["晾在冰天雪地", "在冰霜洞穴擊敗閃焰隊。"]
+  },
+  "13": {
+    "en": ["Seventh Badge", "Earn your seventh Gym Badge."],
+    "ko": ["일곱 번째 배지", "일곱 번째 체육관 배지 획득"],
+    "zh-cn": ["第七枚徽章", "获得第7枚道馆徽章。"],
+    "zh-hant": ["第七枚徽章", "獲得第7枚道館徽章。"]
+  },
+  "58": {
+    "en": ["Face to Face", "Catch the Legendary Pokémon that Team Flare is after."],
+    "ko": ["전설과의 대면", "플레어단이 노리는 전설의 포켓몬 잡기"],
+    "zh-cn": ["面对面", "捕捉闪焰队觊觎的传说的宝可梦。"],
+    "zh-hant": ["面對面", "捕捉閃焰隊覬覦的傳說的寶可夢。"]
+  },
+  "59": {
+    "en": ["Put Out the Flare", "Put an end to Team Flare's plans."],
+    "ko": ["꺼져 버린 불꽃", "플레어단의 계획 저지"],
+    "zh-cn": ["扑灭闪焰", "粉碎闪焰队的计划。"],
+    "zh-hant": ["撲滅閃焰", "粉碎閃焰隊的計畫。"]
+  },
+  "76": {
+    "en": ["Three in a Row", "Beat your three friends on Route 19, one after the other."],
+    "ko": ["쉴 틈 없는 3연전", "19번도로에서 친구 세 명에게 연달아 승리"],
+    "zh-cn": ["三连战", "在19号道路接连击败三位朋友。"],
+    "zh-hant": ["三連戰", "在19號道路接連擊敗三位朋友。"]
+  },
+  "60": {
+    "en": ["The Long Way Round", "Beat every Trainer waiting in Frost Cavern and Terminus Cave and on Routes 18, 19 and 20: 39 battles. Team Flare and Sky Trainers do not count."],
+    "ko": ["멀리 돌아가는 길", "프로스트케이브, 끝의 동굴, 18번도로, 19번도로, 20번도로에서 기다리는 모든 트레이너에게 승리: 배틀 39회. 플레어단과 스카이 트레이너는 포함되지 않습니다."],
+    "zh-cn": ["绕远路", "击败在冰结洞窟、终结洞窟和18号、19号、20号道路等候的所有训练家，共39场对战。闪焰队和天空训练家不计入。"],
+    "zh-hant": ["繞遠路", "擊敗在冰霜洞穴、終端洞窟和18號、19號、20號道路等候的所有訓練家，共39場對戰。閃焰隊和天空訓練家不計入。"]
+  },
+  "61": {
+    "en": ["Sharp Exchange", "Trade a Jigglypuff for a Bisharp in Snowbelle City."],
+    "ko": ["날 선 교환", "이설시티에서 푸린을 절각참과 교환"],
+    "zh-cn": ["锋利的交易", "在映雪市用胖丁换来劈斩司令。"],
+    "zh-hant": ["鋒利的交易", "在映雪市用胖丁換來劈斬司令。"]
+  },
+  "62": {
+    "en": ["Three Good Reports", "Get the gifts for seeing 20 Pokémon of Central Kalos, 40 of Coastal Kalos and 70 of Mountain Kalos, in Lumiose City, Shalour City and Dendemille Town."],
+    "ko": ["참 잘했어요 세 번", "센트럴칼로스 20종류, 코스트칼로스 40종류, 마운틴칼로스 70종류의 포켓몬을 발견한 보상으로 미르시티, 사라시티, 버들비마을에서 선물 받기"],
+    "zh-cn": ["三份好报告", "分别在密阿雷市、娑罗市和风絮镇，领取见过20只卡洛斯中央、40只卡洛斯海岸和70只卡洛斯山岳宝可梦的礼物。"],
+    "zh-hant": ["三份好報告", "分別在密阿雷市、娑羅市和雪風鎮，領取見過20隻卡洛斯中央、40隻卡洛斯海岸和70隻卡洛斯山岳寶可夢的禮物。"]
+  },
+  "14": {
+    "en": ["Eighth Badge", "Earn your eighth Gym Badge."],
+    "ko": ["여덟 번째 배지", "여덟 번째 체육관 배지 획득"],
+    "zh-cn": ["第八枚徽章", "获得第8枚道馆徽章。"],
+    "zh-hant": ["第八枚徽章", "獲得第8枚道館徽章。"]
+  },
+  "26": {
+    "en": ["Under Every Bush", "Pick up all 12 item balls in Santalune Forest and on Routes 3 and 22. The last ones need Surf, Strength and Waterfall."],
+    "ko": ["덤불 밑까지 샅샅이", "백단숲, 3번도로, 22번도로에 있는 아이템볼 12개 모두 줍기. 마지막 몇 개에는 파도타기, 괴력, 폭포오르기가 필요합니다."],
+    "zh-cn": ["翻遍草丛", "捡起白檀森林和3号、22号道路上的全部12个道具球。最后几个需要冲浪、怪力和攀瀑。"],
+    "zh-hant": ["翻遍草叢", "撿起白檀森林和3號、22號道路上的全部12個道具球。最後幾個需要衝浪、怪力和攀瀑。"]
+  },
+  "77": {
+    "en": ["Cold Hands, Full Pockets", "Pick up all 17 item balls in Frost Cavern and on Routes 17 and 18. Two of them lie behind a waterfall."],
+    "ko": ["손은 시려도 주머니는 가득", "프로스트케이브, 17번도로, 18번도로에 있는 아이템볼 17개 모두 줍기. 그중 2개는 폭포 너머에 있습니다."],
+    "zh-cn": ["手冷兜满", "捡起冰结洞窟和17号、18号道路上的全部17个道具球。其中2个在瀑布后面。"],
+    "zh-hant": ["手冷袋滿", "撿起冰霜洞穴和17號、18號道路上的全部17個道具球。其中2個在瀑布後面。"]
+  },
+  "78": {
+    "en": ["Mud, Moss and Treasure", "Pick up all 15 item balls on Routes 19 and 20 and in the Pokémon Village."],
+    "ko": ["진흙과 이끼와 보물", "19번도로, 20번도로, 포켓몬마을에 있는 아이템볼 15개 모두 줍기"],
+    "zh-cn": ["泥泞、青苔与宝藏", "捡起19号、20号道路和宝可梦村里的全部15个道具球。"],
+    "zh-hant": ["泥濘、青苔與寶藏", "撿起19號、20號道路和神奇寶貝村莊裡的全部15個道具球。"]
+  },
+  "63": {
+    "en": ["Steep Climb, Stiff Company", "Beat every Trainer waiting on Route 21, on Victory Road and below the waterfall on Route 22: 28 battles. Your neighbor does not count."],
+    "ko": ["험한 길, 만만찮은 상대", "21번도로, 챔피언로드, 22번도로 폭포 아래에서 기다리는 모든 트레이너에게 승리: 배틀 28회. 이웃은 포함되지 않습니다."],
+    "zh-cn": ["坡陡人更强", "击败在21号道路、冠军之路和22号道路瀑布下方等候的所有训练家，共28场对战。邻居不计入。"],
+    "zh-hant": ["坡陡人更強", "擊敗在21號道路、冠軍之路和22號道路瀑布下方等候的所有訓練家，共28場對戰。鄰居不計入。"]
+  },
+  "79": {
+    "en": ["Heavy Bag, Long Hill", "Pick up all 16 item balls on Route 21 and on Victory Road."],
+    "ko": ["무거운 가방, 기나긴 언덕", "21번도로와 챔피언로드에 있는 아이템볼 16개 모두 줍기"],
+    "zh-cn": ["包重坡长", "捡起21号道路和冠军之路上的全部16个道具球。"],
+    "zh-hant": ["包重坡長", "撿起21號道路和冠軍之路上的全部16個道具球。"]
+  },
+  "64": {
+    "en": ["Above It All", "Beat all 14 Sky Trainers."],
+    "ko": ["하늘 위의 강자", "스카이 트레이너 14명 모두에게 승리"],
+    "zh-cn": ["凌驾一切之上", "击败全部14位天空训练家。"],
+    "zh-hant": ["凌駕一切之上", "擊敗全部14位天空訓練家。"]
+  },
+  "65": {
+    "en": ["Dinner for Seventeen", "Pick up all 17 Plates that lie around in Kalos."],
+    "ko": ["17인분 상차림", "칼로스 곳곳에 떨어져 있는 플레이트 17장 모두 줍기"],
+    "zh-cn": ["十七人份石板烧", "捡起散落在卡洛斯各地的全部17块石板。"],
+    "zh-hant": ["十七人份石板燒", "撿起散落在卡洛斯各地的全部17塊石板。"]
+  },
+  "66": {
+    "en": ["Same Street, Same Summit", "Beat your neighbor on Victory Road."],
+    "ko": ["같은 동네, 같은 정상", "챔피언로드에서 이웃에게 승리"],
+    "zh-cn": ["同一条街，同一座顶峰", "在冠军之路击败邻居。"],
+    "zh-hant": ["同一條街，同一座頂峰", "在冠軍之路擊敗鄰居。"]
+  },
+  "67": {
+    "en": ["Four Down", "Beat all of the Elite Four in one challenge."],
+    "ko": ["넷 모두 격파", "한 번의 도전으로 사천왕 전원에게 승리"],
+    "zh-cn": ["四战四捷", "在一次挑战中击败四天王全员。"],
+    "zh-hant": ["四戰四捷", "在一次挑戰中擊敗四天王全員。"]
+  },
+  "21": {
+    "en": ["For the Record", "Enter the Hall of Fame."],
+    "ko": ["길이 남을 기록", "전당등록 달성"],
+    "zh-cn": ["载入史册", "登入名人堂。"],
+    "zh-hant": ["載入史冊", "登入名人堂。"]
+  },
+  "68": {
+    "en": ["Rematch by Rail", "After the Hall of Fame, beat your neighbor in Kiloude City."],
+    "ko": ["기차 타고 재대결", "전당등록 후, 기남시티에서 이웃에게 승리"],
+    "zh-cn": ["乘火车再战", "登入名人堂后，在奇楠市击败邻居。"],
+    "zh-hant": ["搭火車再戰", "登入名人堂後，在奇楠市擊敗鄰居。"]
+  },
+  "69": {
+    "en": ["Night Shift", "Find all 11 Mega Stones that glow on the ground from 8 to 9 pm, once your Mega Ring has been made stronger."],
+    "ko": ["야간 근무", "메가링이 강화된 뒤, 오후 8시부터 9시까지 땅에서 빛나는 메가스톤 11개 모두 찾기"],
+    "zh-cn": ["夜班", "超级环得到强化后，找齐晚上8点到9点在地上发光的全部11块超级石。"],
+    "zh-hant": ["夜班", "超級環得到強化後，找齊晚上8點到9點在地上發光的全部11顆超級石。"]
+  },
+  "70": {
+    "en": ["The Last File", "After the Hall of Fame, solve all of Looker's cases in Lumiose City."],
+    "ko": ["마지막 사건 파일", "전당등록 후, 미르시티에서 핸섬이 의뢰하는 사건 모두 해결"],
+    "zh-cn": ["最后的卷宗", "登入名人堂后，在密阿雷市解决帅哥的所有案件。"],
+    "zh-hant": ["最後的卷宗", "登入名人堂後，在密阿雷市解決帥哥的所有案件。"]
+  },
+  "71": {
+    "en": ["Deep Below", "After the Hall of Fame, catch the Legendary Pokémon at the bottom of Terminus Cave."],
+    "ko": ["깊고 깊은 땅속", "전당등록 후, 끝의 동굴 가장 깊은 곳에 있는 전설의 포켓몬 잡기"],
+    "zh-cn": ["地底深处", "登入名人堂后，捕捉终结洞窟最深处的传说的宝可梦。"],
+    "zh-hant": ["地底深處", "登入名人堂後，捕捉終端洞窟最深處的傳說的寶可夢。"]
+  },
+  "80": {
+    "en": ["Lights Out, Lamp On", "After the Hall of Fame, pick up all 15 item balls in Terminus Cave."],
+    "ko": ["캄캄한 동굴, 환한 램프", "전당등록 후, 끝의 동굴에 있는 아이템볼 15개 모두 줍기"],
+    "zh-cn": ["灯灭了，打开头灯", "登入名人堂后，捡起终结洞窟里的全部15个道具球。"],
+    "zh-hant": ["燈滅了，打開頭燈", "登入名人堂後，撿起終端洞窟裡的全部15個道具球。"]
+  },
+  "22": {
+    "en": ["Nobody Else Made It This Far", "Catch Mewtwo."],
+    "ko": ["아무도 닿지 못한 곳", "뮤츠 잡기"],
+    "zh-cn": ["无人至此", "捕捉超梦。"],
+    "zh-hant": ["無人至此", "捕捉超夢。"]
+  },
+  "72": {
+    "en": ["Gone to Ground", "Find the roaming Legendary Pokémon where it comes to rest, in the Sea Spirit's Den."],
+    "ko": ["방랑의 끝", "칼로스를 떠돌던 전설의 포켓몬을 그 안식처인 해신의 굴에서 찾아내기"],
+    "zh-cn": ["落脚之处", "在海神之穴找到四处游走后在此歇息的传说的宝可梦。"],
+    "zh-hant": ["落腳之處", "在海神之穴找到四處遊走後在此歇息的傳說的寶可夢。"]
+  },
+  "73": {
+    "en": ["Among Friends", "After the Hall of Fame, trade Pokémon with Shauna in Vaniville Town and with the film star in Café Soleil in Lumiose City."],
+    "ko": ["친구 사이니까", "전당등록 후, 조아마을에서 사나와, 미르시티의 솔레유 카페에서 영화배우와 포켓몬 교환"],
+    "zh-cn": ["好友之间", "登入名人堂后，与朝香镇的莎娜以及密阿雷市旭日咖啡馆的电影明星交换宝可梦。"],
+    "zh-hant": ["好友之間", "登入名人堂後，與朝香鎮的莎娜以及密阿雷市旭日咖啡館的電影明星交換寶可夢。"]
+  },
+  "74": {
+    "en": ["Top of the Class", "After the Hall of Fame, reach Master Rank in a Battle Test at the Battle Institute in Lumiose City."],
+    "ko": ["수석 졸업", "전당등록 후, 미르시티의 트라이얼하우스에서 치르는 배틀검정에서 마스터랭크 달성"],
+    "zh-cn": ["名列前茅", "登入名人堂后，在密阿雷市试炼屋的对战测试中达到大师级。"],
+    "zh-hant": ["名列前茅", "登入名人堂後，在密阿雷市試煉屋的對戰測試中達到大師級。"]
+  }
+}

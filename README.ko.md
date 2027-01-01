@@ -27,12 +27,16 @@ RetroAchievements가 3DS를 지원하면 세트를 옮겨 갈 수 있게 하기 
 | 경로 | 내용 |
 | --- | --- |
 | `sets/` | 게임(타이틀)별 업적 세트 |
+| `drafts/` | 아직 게임에서 끝까지 확인하지 못한 세트 |
 | `examples/` | 테스트와 양식으로 쓰는 가상의 세트 |
 | `engine/` | 세트를 읽어 프레임마다 게임 메모리와 대조하는 C++17 라이브러리 |
 | `tools/validate.py` | 세트 파일의 구조 검사 |
 | `tools/build_site.py` | 사이트와, 앱이 읽는 세트 목록 `index.json` 생성 |
+| `tools/bench/` | 실행 중인 게임으로 세트를 시험하고 주소를 찾는 도구 |
 | `docs/format.md` | 세트 파일 형식 (영문) |
 | `docs/authoring.md` | 세트 제작 방법 초안 (영문) |
+| `docs/set-design.md` | 세트에 넣을 업적을 고르는 기준과 점수 (영문) |
+| `docs/bench.md` | PC용 Azahar에서 실행 중인 게임으로 세트를 시험하는 방법 (영문) |
 
 ## 엔진 빌드
 

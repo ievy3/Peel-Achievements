@@ -2,234 +2,1900 @@
   "format": 1,
   "title_id": "00040000001B5100",
   "title": "Pokémon Ultra Moon",
-  "revision": 3,
+  "revision": 7,
   "authors": [
     "ievy3"
   ],
   "achievements": [
     {
-      "id": 1,
-      "title": "Z-Power",
-      "description": "Be able to use Z-Moves.",
-      "points": 5,
-      "trigger": "I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xH00000ef4=33_I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xN00000f68=1"
-    },
-    {
-      "id": 2,
-      "title": "Beyond Evolution",
-      "description": "Be able to use Mega Evolution.",
-      "points": 10,
-      "trigger": "I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xH00000ef4=33_I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xM00000f68=1"
+      "id": 36,
+      "title": "Page One",
+      "description": "Receive the Pokédex.",
+      "points": 1,
+      "trigger": "N:0xX33012818!=0.120._P:d0xR330138cf=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xR330138cf=0_0xR330138cf=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "첫 페이지",
+          "description": "포켓몬 도감 받기"
+        },
+        "zh-cn": {
+          "title": "第一页",
+          "description": "获得宝可梦图鉴。"
+        },
+        "zh-hant": {
+          "title": "第一頁",
+          "description": "獲得寶可夢圖鑑。"
+        }
+      }
     },
     {
       "id": 3,
       "title": "Official Pokémon Trainer",
-      "description": "Have the \"Official Pokémon Trainer\" stamp in your Trainer Passport.",
+      "description": "Get the \"Official Pokémon Trainer\" stamp in your Trainer Passport.",
       "points": 5,
-      "trigger": "I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xH00000ef4=33_I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xQ000038ec=1"
+      "trigger": "N:0xX33012818!=0.120._P:d0xQ33015214=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xQ33015214=0_0xQ33015214=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "트레이너의 증표",
+          "description": "트레이너패스에 \"트레이너의 증표\" 스탬프 받기"
+        },
+        "zh-cn": {
+          "title": "训练家之证",
+          "description": "取得训练家证上的“训练家之证”图章。"
+        },
+        "zh-hant": {
+          "title": "訓練家之證",
+          "description": "取得訓練家證上的「訓練家之證」圖章。"
+        }
+      }
     },
     {
-      "id": 4,
-      "title": "Melemele Trial Completion",
-      "description": "Have the \"Melemele Trial Completion\" stamp in your Trainer Passport.",
-      "points": 10,
-      "trigger": "I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xH00000ef4=33_I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xR000038ec=1"
-    },
-    {
-      "id": 5,
-      "title": "Akala Trial Completion",
-      "description": "Have the \"Akala Trial Completion\" stamp in your Trainer Passport.",
-      "points": 10,
-      "trigger": "I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xH00000ef4=33_I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xS000038ec=1"
-    },
-    {
-      "id": 6,
-      "title": "Ula'ula Trial Completion",
-      "description": "Have the \"Ula'ula Trial Completion\" stamp in your Trainer Passport.",
-      "points": 10,
-      "trigger": "I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xH00000ef4=33_I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xT000038ec=1"
-    },
-    {
-      "id": 7,
-      "title": "Poni Trial Completion",
-      "description": "Have the \"Poni Trial Completion\" stamp in your Trainer Passport.",
-      "points": 10,
-      "trigger": "I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xH00000ef4=33_I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xM000038ed=1"
-    },
-    {
-      "id": 8,
-      "title": "Island Challenge Completion",
-      "description": "Have the \"Island Challenge Completion\" stamp in your Trainer Passport.",
-      "points": 25,
-      "trigger": "I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xH00000ef4=33_I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xN000038ed=1"
-    },
-    {
-      "id": 9,
-      "title": "Melemele Pokédex Completion",
-      "description": "Have the \"Melemele Pokédex Completion\" stamp in your Trainer Passport.",
-      "points": 25,
-      "trigger": "I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xH00000ef4=33_I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xO000038ed=1"
-    },
-    {
-      "id": 10,
-      "title": "Akala Pokédex Completion",
-      "description": "Have the \"Akala Pokédex Completion\" stamp in your Trainer Passport.",
-      "points": 25,
-      "trigger": "I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xH00000ef4=33_I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xP000038ed=1"
-    },
-    {
-      "id": 11,
-      "title": "Ula'ula Pokédex Completion",
-      "description": "Have the \"Ula'ula Pokédex Completion\" stamp in your Trainer Passport.",
-      "points": 25,
-      "trigger": "I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xH00000ef4=33_I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xQ000038ed=1"
-    },
-    {
-      "id": 12,
-      "title": "Poni Pokédex Completion",
-      "description": "Have the \"Poni Pokédex Completion\" stamp in your Trainer Passport.",
-      "points": 25,
-      "trigger": "I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xH00000ef4=33_I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xR000038ed=1"
-    },
-    {
-      "id": 13,
-      "title": "Alola Pokédex Completion",
-      "description": "Have the \"Alola Pokédex Completion\" stamp in your Trainer Passport.",
-      "points": 50,
-      "trigger": "I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xH00000ef4=33_I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xS000038ed=1"
-    },
-    {
-      "id": 14,
-      "title": "50 Consecutive Single Battle Wins",
-      "description": "Have the \"50 Consecutive Single Battle Wins\" stamp in your Trainer Passport.",
-      "points": 25,
-      "trigger": "I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xH00000ef4=33_I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xT000038ed=1"
-    },
-    {
-      "id": 15,
-      "title": "50 Consecutive Double Battle Wins",
-      "description": "Have the \"50 Consecutive Double Battle Wins\" stamp in your Trainer Passport.",
-      "points": 25,
-      "trigger": "I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xH00000ef4=33_I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xM000038ee=1"
-    },
-    {
-      "id": 16,
-      "title": "50 Consecutive Multi Battle Wins",
-      "description": "Have the \"50 Consecutive Multi Battle Wins\" stamp in your Trainer Passport.",
-      "points": 25,
-      "trigger": "I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xH00000ef4=33_I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xN000038ee=1"
-    },
-    {
-      "id": 17,
-      "title": "Poké Finder Pro",
-      "description": "Have the \"Poké Finder Pro\" stamp in your Trainer Passport.",
-      "points": 10,
-      "trigger": "I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xH00000ef4=33_I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xO000038ee=1"
-    },
-    {
-      "id": 18,
-      "title": "Pocket Money",
-      "description": "Hold 100,000 Poké Dollars.",
+      "id": 1,
+      "title": "Z-Power",
+      "description": "Become able to use Z-Moves.",
       "points": 5,
-      "trigger": "I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_Q:0xH00000ef4=33_I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_M:0xX000038e8>=100000"
-    },
-    {
-      "id": 19,
-      "title": "Millionaire",
-      "description": "Hold 1,000,000 Poké Dollars.",
-      "points": 10,
-      "trigger": "I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_Q:0xH00000ef4=33_I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_M:0xX000038e8>=1000000"
-    },
-    {
-      "id": 20,
-      "title": "Battle Points",
-      "description": "Hold 100 BP.",
-      "points": 10,
-      "trigger": "I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_Q:0xH00000ef4=33_I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_M:0xX00003a00>=100"
+      "trigger": "N:0xX33012818!=0.120._P:d0xN33012890=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xN33012890=0_0xN33012890=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "Z파워",
+          "description": "Z기술을 쓸 수 있게 되기"
+        },
+        "zh-cn": {
+          "title": "Z之力量",
+          "description": "获得使用Z招式的能力。"
+        },
+        "zh-hant": {
+          "title": "Z之力量",
+          "description": "獲得使用Z招式的能力。"
+        }
+      }
     },
     {
       "id": 21,
       "title": "First Crystal",
-      "description": "Have a Z-Crystal in your Bag.",
+      "description": "Get your first Z-Crystal.",
       "points": 5,
-      "trigger": "I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_K:0xX00000004_I:{recall}_Q:0xH00000ef4=33_I:{recall}_A:0xO00000d7d_I:{recall}_A:0xO00000d81_I:{recall}_A:0xO00000d85_I:{recall}_A:0xO00000d89_I:{recall}_A:0xO00000d8d_I:{recall}_A:0xO00000d91_I:{recall}_A:0xO00000d95_I:{recall}_A:0xO00000d99_I:{recall}_A:0xO00000d9d_I:{recall}_A:0xO00000da1_I:{recall}_A:0xO00000da5_I:{recall}_A:0xO00000da9_I:{recall}_A:0xO00000dad_I:{recall}_A:0xO00000db1_I:{recall}_A:0xO00000db5_I:{recall}_A:0xO00000db9_I:{recall}_A:0xO00000dbd_I:{recall}_A:0xO00000dc1_I:{recall}_A:0xO00000dc5_I:{recall}_A:0xO00000dc9_I:{recall}_A:0xO00000dcd_I:{recall}_A:0xO00000dd1_I:{recall}_A:0xO00000dd5_I:{recall}_A:0xO00000dd9_I:{recall}_A:0xO00000ddd_I:{recall}_A:0xO00000de1_I:{recall}_A:0xO00000de5_I:{recall}_A:0xO00000de9_I:{recall}_A:0xO00000ded_I:{recall}_A:0xO00000df1_I:{recall}_A:0xO00000df5_I:{recall}_A:0xO00000df9_I:{recall}_A:0xO00000dfd_I:{recall}_A:0xO00000e01_I:{recall}_M:0xO00000e05>=1"
+      "trigger": "A:d0xO330126a5_A:d0xO330126a9_A:d0xO330126ad_A:d0xO330126b1_A:d0xO330126b5_A:d0xO330126b9_A:d0xO330126bd_A:d0xO330126c1_A:d0xO330126c5_A:d0xO330126c9_A:d0xO330126cd_A:d0xO330126d1_A:d0xO330126d5_A:d0xO330126d9_A:d0xO330126dd_A:d0xO330126e1_A:d0xO330126e5_A:d0xO330126e9_A:d0xO330126ed_A:d0xO330126f1_A:d0xO330126f5_A:d0xO330126f9_A:d0xO330126fd_A:d0xO33012701_A:d0xO33012705_A:d0xO33012709_A:d0xO3301270d_A:d0xO33012711_A:d0xO33012715_A:d0xO33012719_A:d0xO3301271d_A:d0xO33012721_A:d0xO33012725_A:d0xO33012729_K:d0xO3301272d_N:0xX33012818!=0.120._P:{recall}>=1.1._Q:0xX33012818!=0.120._Q:0xH3301281c=33_{recall}<1_A:0xO330126a5_A:0xO330126a9_A:0xO330126ad_A:0xO330126b1_A:0xO330126b5_A:0xO330126b9_A:0xO330126bd_A:0xO330126c1_A:0xO330126c5_A:0xO330126c9_A:0xO330126cd_A:0xO330126d1_A:0xO330126d5_A:0xO330126d9_A:0xO330126dd_A:0xO330126e1_A:0xO330126e5_A:0xO330126e9_A:0xO330126ed_A:0xO330126f1_A:0xO330126f5_A:0xO330126f9_A:0xO330126fd_A:0xO33012701_A:0xO33012705_A:0xO33012709_A:0xO3301270d_A:0xO33012711_A:0xO33012715_A:0xO33012719_A:0xO3301271d_A:0xO33012721_A:0xO33012725_A:0xO33012729_M:0xO3301272d>=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "첫 번째 크리스탈",
+          "description": "처음으로 Z크리스탈 획득"
+        },
+        "zh-cn": {
+          "title": "首枚纯晶",
+          "description": "获得第一枚Z纯晶。"
+        },
+        "zh-hant": {
+          "title": "首枚純晶",
+          "description": "獲得第一枚Z純晶。"
+        }
+      }
     },
     {
-      "id": 22,
-      "title": "Crystal Collector",
-      "description": "Have 10 different Z-Crystals in your Bag.",
-      "points": 10,
-      "trigger": "I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_K:0xX00000004_I:{recall}_Q:0xH00000ef4=33_I:{recall}_A:0xO00000d7d_I:{recall}_A:0xO00000d81_I:{recall}_A:0xO00000d85_I:{recall}_A:0xO00000d89_I:{recall}_A:0xO00000d8d_I:{recall}_A:0xO00000d91_I:{recall}_A:0xO00000d95_I:{recall}_A:0xO00000d99_I:{recall}_A:0xO00000d9d_I:{recall}_A:0xO00000da1_I:{recall}_A:0xO00000da5_I:{recall}_A:0xO00000da9_I:{recall}_A:0xO00000dad_I:{recall}_A:0xO00000db1_I:{recall}_A:0xO00000db5_I:{recall}_A:0xO00000db9_I:{recall}_A:0xO00000dbd_I:{recall}_A:0xO00000dc1_I:{recall}_A:0xO00000dc5_I:{recall}_A:0xO00000dc9_I:{recall}_A:0xO00000dcd_I:{recall}_A:0xO00000dd1_I:{recall}_A:0xO00000dd5_I:{recall}_A:0xO00000dd9_I:{recall}_A:0xO00000ddd_I:{recall}_A:0xO00000de1_I:{recall}_A:0xO00000de5_I:{recall}_A:0xO00000de9_I:{recall}_A:0xO00000ded_I:{recall}_A:0xO00000df1_I:{recall}_A:0xO00000df5_I:{recall}_A:0xO00000df9_I:{recall}_A:0xO00000dfd_I:{recall}_A:0xO00000e01_I:{recall}_M:0xO00000e05>=10"
+      "id": 49,
+      "title": "Neighbors Who Battle",
+      "description": "Beat Jimmy, Oliver and Audrey on Route 1, and Madison and Kevin in the Hau'oli Outskirts.",
+      "points": 3,
+      "trigger": "A:d0xR3301384f_A:d0xR33013852_A:d0xS33013852_A:d0xM33013853_K:d0xT33013888_N:0xX33012818!=0.120._P:{recall}>=5.1._Q:0xX33012818!=0.120._Q:0xH3301281c=33_{recall}<5_A:0xR3301384f_A:0xR33013852_A:0xS33013852_A:0xM33013853_M:0xT33013888>=5SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "승부를 좋아하는 이웃들",
+          "description": "1번도로에서 건아, 수연, 유이에게, 하우올리시티 변두리에서 미호와 봉우에게 승리"
+        },
+        "zh-cn": {
+          "title": "邻里切磋",
+          "description": "击败1号道路的华晖、景明和小唯，以及好奥乐市郊的美瑶和春晖。"
+        },
+        "zh-hant": {
+          "title": "鄰里切磋",
+          "description": "擊敗1號道路的華暉、景明和小唯，以及好奧樂市郊的美瑤和春暉。"
+        }
+      }
     },
     {
-      "id": 23,
-      "title": "Eighteen Crystals",
-      "description": "Have 18 different Z-Crystals in your Bag.",
-      "points": 10,
-      "trigger": "I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_K:0xX00000004_I:{recall}_Q:0xH00000ef4=33_I:{recall}_A:0xO00000d7d_I:{recall}_A:0xO00000d81_I:{recall}_A:0xO00000d85_I:{recall}_A:0xO00000d89_I:{recall}_A:0xO00000d8d_I:{recall}_A:0xO00000d91_I:{recall}_A:0xO00000d95_I:{recall}_A:0xO00000d99_I:{recall}_A:0xO00000d9d_I:{recall}_A:0xO00000da1_I:{recall}_A:0xO00000da5_I:{recall}_A:0xO00000da9_I:{recall}_A:0xO00000dad_I:{recall}_A:0xO00000db1_I:{recall}_A:0xO00000db5_I:{recall}_A:0xO00000db9_I:{recall}_A:0xO00000dbd_I:{recall}_A:0xO00000dc1_I:{recall}_A:0xO00000dc5_I:{recall}_A:0xO00000dc9_I:{recall}_A:0xO00000dcd_I:{recall}_A:0xO00000dd1_I:{recall}_A:0xO00000dd5_I:{recall}_A:0xO00000dd9_I:{recall}_A:0xO00000ddd_I:{recall}_A:0xO00000de1_I:{recall}_A:0xO00000de5_I:{recall}_A:0xO00000de9_I:{recall}_A:0xO00000ded_I:{recall}_A:0xO00000df1_I:{recall}_A:0xO00000df5_I:{recall}_A:0xO00000df9_I:{recall}_A:0xO00000dfd_I:{recall}_A:0xO00000e01_I:{recall}_M:0xO00000e05>=18"
-    },
-    {
-      "id": 24,
-      "title": "Crystal Hoard",
-      "description": "Have 25 different Z-Crystals in your Bag.",
-      "points": 25,
-      "trigger": "I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_K:0xX00000004_I:{recall}_Q:0xH00000ef4=33_I:{recall}_A:0xO00000d7d_I:{recall}_A:0xO00000d81_I:{recall}_A:0xO00000d85_I:{recall}_A:0xO00000d89_I:{recall}_A:0xO00000d8d_I:{recall}_A:0xO00000d91_I:{recall}_A:0xO00000d95_I:{recall}_A:0xO00000d99_I:{recall}_A:0xO00000d9d_I:{recall}_A:0xO00000da1_I:{recall}_A:0xO00000da5_I:{recall}_A:0xO00000da9_I:{recall}_A:0xO00000dad_I:{recall}_A:0xO00000db1_I:{recall}_A:0xO00000db5_I:{recall}_A:0xO00000db9_I:{recall}_A:0xO00000dbd_I:{recall}_A:0xO00000dc1_I:{recall}_A:0xO00000dc5_I:{recall}_A:0xO00000dc9_I:{recall}_A:0xO00000dcd_I:{recall}_A:0xO00000dd1_I:{recall}_A:0xO00000dd5_I:{recall}_A:0xO00000dd9_I:{recall}_A:0xO00000ddd_I:{recall}_A:0xO00000de1_I:{recall}_A:0xO00000de5_I:{recall}_A:0xO00000de9_I:{recall}_A:0xO00000ded_I:{recall}_A:0xO00000df1_I:{recall}_A:0xO00000df5_I:{recall}_A:0xO00000df9_I:{recall}_A:0xO00000dfd_I:{recall}_A:0xO00000e01_I:{recall}_M:0xO00000e05>=25"
-    },
-    {
-      "id": 25,
-      "title": "Technical",
-      "description": "Have 25 different TMs in your Bag.",
+      "id": 50,
+      "title": "Home Turf Sweep",
+      "description": "Pick up all 17 item balls on Route 1, in the Hau'oli Outskirts, at the Trainers' School and in Hau'oli City.",
       "points": 5,
-      "trigger": "I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_K:0xX00000004_I:{recall}_Q:0xH00000ef4=33_I:{recall}_A:0xO000009d1_I:{recall}_A:0xO000009d5_I:{recall}_A:0xO000009d9_I:{recall}_A:0xO000009dd_I:{recall}_A:0xO000009e1_I:{recall}_A:0xO000009e5_I:{recall}_A:0xO000009e9_I:{recall}_A:0xO000009ed_I:{recall}_A:0xO000009f1_I:{recall}_A:0xO000009f5_I:{recall}_A:0xO000009f9_I:{recall}_A:0xO000009fd_I:{recall}_A:0xO00000a01_I:{recall}_A:0xO00000a05_I:{recall}_A:0xO00000a09_I:{recall}_A:0xO00000a0d_I:{recall}_A:0xO00000a11_I:{recall}_A:0xO00000a15_I:{recall}_A:0xO00000a19_I:{recall}_A:0xO00000a1d_I:{recall}_A:0xO00000a21_I:{recall}_A:0xO00000a25_I:{recall}_A:0xO00000a29_I:{recall}_A:0xO00000a2d_I:{recall}_A:0xO00000a31_I:{recall}_A:0xO00000a35_I:{recall}_A:0xO00000a39_I:{recall}_A:0xO00000a3d_I:{recall}_A:0xO00000a41_I:{recall}_A:0xO00000a45_I:{recall}_A:0xO00000a49_I:{recall}_A:0xO00000a4d_I:{recall}_A:0xO00000a51_I:{recall}_A:0xO00000a55_I:{recall}_A:0xO00000a59_I:{recall}_A:0xO00000a5d_I:{recall}_A:0xO00000a61_I:{recall}_A:0xO00000a65_I:{recall}_A:0xO00000a69_I:{recall}_A:0xO00000a6d_I:{recall}_A:0xO00000a71_I:{recall}_A:0xO00000a75_I:{recall}_A:0xO00000a79_I:{recall}_A:0xO00000a7d_I:{recall}_A:0xO00000a81_I:{recall}_A:0xO00000a85_I:{recall}_A:0xO00000a89_I:{recall}_A:0xO00000a8d_I:{recall}_A:0xO00000a91_I:{recall}_A:0xO00000a95_I:{recall}_A:0xO00000a99_I:{recall}_A:0xO00000a9d_I:{recall}_A:0xO00000aa1_I:{recall}_A:0xO00000aa5_I:{recall}_A:0xO00000aa9_I:{recall}_A:0xO00000aad_I:{recall}_A:0xO00000ab1_I:{recall}_A:0xO00000ab5_I:{recall}_A:0xO00000ab9_I:{recall}_A:0xO00000abd_I:{recall}_A:0xO00000ac1_I:{recall}_A:0xO00000ac5_I:{recall}_A:0xO00000ac9_I:{recall}_A:0xO00000acd_I:{recall}_A:0xO00000ad1_I:{recall}_A:0xO00000ad5_I:{recall}_A:0xO00000ad9_I:{recall}_A:0xO00000add_I:{recall}_A:0xO00000ae1_I:{recall}_A:0xO00000ae5_I:{recall}_A:0xO00000ae9_I:{recall}_A:0xO00000aed_I:{recall}_A:0xO00000af1_I:{recall}_A:0xO00000af5_I:{recall}_A:0xO00000af9_I:{recall}_A:0xO00000afd_I:{recall}_A:0xO00000b01_I:{recall}_A:0xO00000b05_I:{recall}_A:0xO00000b09_I:{recall}_A:0xO00000b0d_I:{recall}_A:0xO00000b11_I:{recall}_A:0xO00000b15_I:{recall}_A:0xO00000b19_I:{recall}_A:0xO00000b1d_I:{recall}_A:0xO00000b21_I:{recall}_A:0xO00000b25_I:{recall}_A:0xO00000b29_I:{recall}_A:0xO00000b2d_I:{recall}_A:0xO00000b31_I:{recall}_A:0xO00000b35_I:{recall}_A:0xO00000b39_I:{recall}_A:0xO00000b3d_I:{recall}_A:0xO00000b41_I:{recall}_A:0xO00000b45_I:{recall}_A:0xO00000b49_I:{recall}_A:0xO00000b4d_I:{recall}_A:0xO00000b51_I:{recall}_A:0xO00000b55_I:{recall}_A:0xO00000b59_I:{recall}_A:0xO00000b5d_I:{recall}_A:0xO00000b61_I:{recall}_A:0xO00000b65_I:{recall}_A:0xO00000b69_I:{recall}_A:0xO00000b6d_I:{recall}_A:0xO00000b71_I:{recall}_A:0xO00000b75_I:{recall}_A:0xO00000b79_I:{recall}_M:0xO00000b7d>=25"
+      "trigger": "A:d0xR3301380f_A:d0xT3301380f_A:d0xM33013810_A:d0xN33013810_A:d0xO33013810_A:d0xP33013810_A:d0xR33013810_A:d0xO33013813_A:d0xP33013813_A:d0xQ33013813_A:d0xP33013818_A:d0xQ33013818_A:d0xR33013818_A:d0xO33013821_A:d0xR33013830_A:d0xS33013830_K:d0xT33013830_N:0xX33012818!=0.120._P:{recall}>=17.1._Q:0xX33012818!=0.120._Q:0xH3301281c=33_{recall}<17_A:0xR3301380f_A:0xT3301380f_A:0xM33013810_A:0xN33013810_A:0xO33013810_A:0xP33013810_A:0xR33013810_A:0xO33013813_A:0xP33013813_A:0xQ33013813_A:0xP33013818_A:0xQ33013818_A:0xR33013818_A:0xO33013821_A:0xR33013830_A:0xS33013830_M:0xT33013830>=17SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "우리 동네 싹쓸이",
+          "description": "1번도로, 하우올리시티 변두리, 트레이너스쿨, 하우올리시티에 있는 아이템볼 17개 모두 줍기"
+        },
+        "zh-cn": {
+          "title": "家门口大扫荡",
+          "description": "捡起1号道路、好奥乐市郊、训练家学校和好奥乐市的全部17个道具球。"
+        },
+        "zh-hant": {
+          "title": "家門口大掃蕩",
+          "description": "撿起1號道路、好奧樂市郊、訓練家學校和好奧樂市的全部17個道具球。"
+        }
+      }
     },
     {
-      "id": 26,
-      "title": "Well Taught",
-      "description": "Have 50 different TMs in your Bag.",
-      "points": 10,
-      "trigger": "I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_K:0xX00000004_I:{recall}_Q:0xH00000ef4=33_I:{recall}_A:0xO000009d1_I:{recall}_A:0xO000009d5_I:{recall}_A:0xO000009d9_I:{recall}_A:0xO000009dd_I:{recall}_A:0xO000009e1_I:{recall}_A:0xO000009e5_I:{recall}_A:0xO000009e9_I:{recall}_A:0xO000009ed_I:{recall}_A:0xO000009f1_I:{recall}_A:0xO000009f5_I:{recall}_A:0xO000009f9_I:{recall}_A:0xO000009fd_I:{recall}_A:0xO00000a01_I:{recall}_A:0xO00000a05_I:{recall}_A:0xO00000a09_I:{recall}_A:0xO00000a0d_I:{recall}_A:0xO00000a11_I:{recall}_A:0xO00000a15_I:{recall}_A:0xO00000a19_I:{recall}_A:0xO00000a1d_I:{recall}_A:0xO00000a21_I:{recall}_A:0xO00000a25_I:{recall}_A:0xO00000a29_I:{recall}_A:0xO00000a2d_I:{recall}_A:0xO00000a31_I:{recall}_A:0xO00000a35_I:{recall}_A:0xO00000a39_I:{recall}_A:0xO00000a3d_I:{recall}_A:0xO00000a41_I:{recall}_A:0xO00000a45_I:{recall}_A:0xO00000a49_I:{recall}_A:0xO00000a4d_I:{recall}_A:0xO00000a51_I:{recall}_A:0xO00000a55_I:{recall}_A:0xO00000a59_I:{recall}_A:0xO00000a5d_I:{recall}_A:0xO00000a61_I:{recall}_A:0xO00000a65_I:{recall}_A:0xO00000a69_I:{recall}_A:0xO00000a6d_I:{recall}_A:0xO00000a71_I:{recall}_A:0xO00000a75_I:{recall}_A:0xO00000a79_I:{recall}_A:0xO00000a7d_I:{recall}_A:0xO00000a81_I:{recall}_A:0xO00000a85_I:{recall}_A:0xO00000a89_I:{recall}_A:0xO00000a8d_I:{recall}_A:0xO00000a91_I:{recall}_A:0xO00000a95_I:{recall}_A:0xO00000a99_I:{recall}_A:0xO00000a9d_I:{recall}_A:0xO00000aa1_I:{recall}_A:0xO00000aa5_I:{recall}_A:0xO00000aa9_I:{recall}_A:0xO00000aad_I:{recall}_A:0xO00000ab1_I:{recall}_A:0xO00000ab5_I:{recall}_A:0xO00000ab9_I:{recall}_A:0xO00000abd_I:{recall}_A:0xO00000ac1_I:{recall}_A:0xO00000ac5_I:{recall}_A:0xO00000ac9_I:{recall}_A:0xO00000acd_I:{recall}_A:0xO00000ad1_I:{recall}_A:0xO00000ad5_I:{recall}_A:0xO00000ad9_I:{recall}_A:0xO00000add_I:{recall}_A:0xO00000ae1_I:{recall}_A:0xO00000ae5_I:{recall}_A:0xO00000ae9_I:{recall}_A:0xO00000aed_I:{recall}_A:0xO00000af1_I:{recall}_A:0xO00000af5_I:{recall}_A:0xO00000af9_I:{recall}_A:0xO00000afd_I:{recall}_A:0xO00000b01_I:{recall}_A:0xO00000b05_I:{recall}_A:0xO00000b09_I:{recall}_A:0xO00000b0d_I:{recall}_A:0xO00000b11_I:{recall}_A:0xO00000b15_I:{recall}_A:0xO00000b19_I:{recall}_A:0xO00000b1d_I:{recall}_A:0xO00000b21_I:{recall}_A:0xO00000b25_I:{recall}_A:0xO00000b29_I:{recall}_A:0xO00000b2d_I:{recall}_A:0xO00000b31_I:{recall}_A:0xO00000b35_I:{recall}_A:0xO00000b39_I:{recall}_A:0xO00000b3d_I:{recall}_A:0xO00000b41_I:{recall}_A:0xO00000b45_I:{recall}_A:0xO00000b49_I:{recall}_A:0xO00000b4d_I:{recall}_A:0xO00000b51_I:{recall}_A:0xO00000b55_I:{recall}_A:0xO00000b59_I:{recall}_A:0xO00000b5d_I:{recall}_A:0xO00000b61_I:{recall}_A:0xO00000b65_I:{recall}_A:0xO00000b69_I:{recall}_A:0xO00000b6d_I:{recall}_A:0xO00000b71_I:{recall}_A:0xO00000b75_I:{recall}_A:0xO00000b79_I:{recall}_M:0xO00000b7d>=50"
-    },
-    {
-      "id": 27,
-      "title": "Every Move",
-      "description": "Have all 100 TMs in your Bag.",
-      "points": 25,
-      "trigger": "I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_K:0xX00000004_I:{recall}_Q:0xH00000ef4=33_I:{recall}_A:0xO000009d1_I:{recall}_A:0xO000009d5_I:{recall}_A:0xO000009d9_I:{recall}_A:0xO000009dd_I:{recall}_A:0xO000009e1_I:{recall}_A:0xO000009e5_I:{recall}_A:0xO000009e9_I:{recall}_A:0xO000009ed_I:{recall}_A:0xO000009f1_I:{recall}_A:0xO000009f5_I:{recall}_A:0xO000009f9_I:{recall}_A:0xO000009fd_I:{recall}_A:0xO00000a01_I:{recall}_A:0xO00000a05_I:{recall}_A:0xO00000a09_I:{recall}_A:0xO00000a0d_I:{recall}_A:0xO00000a11_I:{recall}_A:0xO00000a15_I:{recall}_A:0xO00000a19_I:{recall}_A:0xO00000a1d_I:{recall}_A:0xO00000a21_I:{recall}_A:0xO00000a25_I:{recall}_A:0xO00000a29_I:{recall}_A:0xO00000a2d_I:{recall}_A:0xO00000a31_I:{recall}_A:0xO00000a35_I:{recall}_A:0xO00000a39_I:{recall}_A:0xO00000a3d_I:{recall}_A:0xO00000a41_I:{recall}_A:0xO00000a45_I:{recall}_A:0xO00000a49_I:{recall}_A:0xO00000a4d_I:{recall}_A:0xO00000a51_I:{recall}_A:0xO00000a55_I:{recall}_A:0xO00000a59_I:{recall}_A:0xO00000a5d_I:{recall}_A:0xO00000a61_I:{recall}_A:0xO00000a65_I:{recall}_A:0xO00000a69_I:{recall}_A:0xO00000a6d_I:{recall}_A:0xO00000a71_I:{recall}_A:0xO00000a75_I:{recall}_A:0xO00000a79_I:{recall}_A:0xO00000a7d_I:{recall}_A:0xO00000a81_I:{recall}_A:0xO00000a85_I:{recall}_A:0xO00000a89_I:{recall}_A:0xO00000a8d_I:{recall}_A:0xO00000a91_I:{recall}_A:0xO00000a95_I:{recall}_A:0xO00000a99_I:{recall}_A:0xO00000a9d_I:{recall}_A:0xO00000aa1_I:{recall}_A:0xO00000aa5_I:{recall}_A:0xO00000aa9_I:{recall}_A:0xO00000aad_I:{recall}_A:0xO00000ab1_I:{recall}_A:0xO00000ab5_I:{recall}_A:0xO00000ab9_I:{recall}_A:0xO00000abd_I:{recall}_A:0xO00000ac1_I:{recall}_A:0xO00000ac5_I:{recall}_A:0xO00000ac9_I:{recall}_A:0xO00000acd_I:{recall}_A:0xO00000ad1_I:{recall}_A:0xO00000ad5_I:{recall}_A:0xO00000ad9_I:{recall}_A:0xO00000add_I:{recall}_A:0xO00000ae1_I:{recall}_A:0xO00000ae5_I:{recall}_A:0xO00000ae9_I:{recall}_A:0xO00000aed_I:{recall}_A:0xO00000af1_I:{recall}_A:0xO00000af5_I:{recall}_A:0xO00000af9_I:{recall}_A:0xO00000afd_I:{recall}_A:0xO00000b01_I:{recall}_A:0xO00000b05_I:{recall}_A:0xO00000b09_I:{recall}_A:0xO00000b0d_I:{recall}_A:0xO00000b11_I:{recall}_A:0xO00000b15_I:{recall}_A:0xO00000b19_I:{recall}_A:0xO00000b1d_I:{recall}_A:0xO00000b21_I:{recall}_A:0xO00000b25_I:{recall}_A:0xO00000b29_I:{recall}_A:0xO00000b2d_I:{recall}_A:0xO00000b31_I:{recall}_A:0xO00000b35_I:{recall}_A:0xO00000b39_I:{recall}_A:0xO00000b3d_I:{recall}_A:0xO00000b41_I:{recall}_A:0xO00000b45_I:{recall}_A:0xO00000b49_I:{recall}_A:0xO00000b4d_I:{recall}_A:0xO00000b51_I:{recall}_A:0xO00000b55_I:{recall}_A:0xO00000b59_I:{recall}_A:0xO00000b5d_I:{recall}_A:0xO00000b61_I:{recall}_A:0xO00000b65_I:{recall}_A:0xO00000b69_I:{recall}_A:0xO00000b6d_I:{recall}_A:0xO00000b71_I:{recall}_A:0xO00000b75_I:{recall}_A:0xO00000b79_I:{recall}_M:0xO00000b7d>=100"
-    },
-    {
-      "id": 30,
-      "title": "More Room",
-      "description": "Have 16 Boxes in the PC.",
+      "id": 38,
+      "title": "Nothing Fancy",
+      "description": "Clear the Normal-type trial.",
       "points": 5,
-      "trigger": "I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_Q:0xH00000ef4=33_I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_M:0xH0000417d>=16"
+      "trigger": "N:0xX33012818!=0.120._P:d0xM330138d7=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xM330138d7=0_0xM330138d7=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "평범한 게 최고",
+          "description": "노말타입 시련 클리어"
+        },
+        "zh-cn": {
+          "title": "平平无奇",
+          "description": "完成一般属性的考验。"
+        },
+        "zh-hant": {
+          "title": "平平無奇",
+          "description": "完成一般屬性的考驗。"
+        }
+      }
     },
     {
-      "id": 31,
-      "title": "All the Room",
-      "description": "Have all 32 Boxes in the PC.",
+      "id": 45,
+      "title": "First Kahuna",
+      "description": "Win your first grand trial.",
+      "points": 5,
+      "trigger": "N:0xX33012818!=0.120._P:d0xP330136e5=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xP330136e5=0_0xP330136e5=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "멜레멜레섬의 왕",
+          "description": "첫 번째 큰 시련에서 승리"
+        },
+        "zh-cn": {
+          "title": "首座岛的王者",
+          "description": "赢得第一次大考验。"
+        },
+        "zh-hant": {
+          "title": "首座島的王者",
+          "description": "贏得第一次大考驗。"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "title": "Melemele Trial Completion",
+      "description": "Get the \"Melemele Trial Completion\" stamp in your Trainer Passport.",
       "points": 10,
-      "trigger": "I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_Q:0xH00000ef4=33_I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_M:0xH0000417d>=32"
+      "trigger": "N:0xX33012818!=0.120._P:d0xR33015214=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xR33015214=0_0xR33015214=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "멜레멜레의 시련 클리어",
+          "description": "트레이너패스에 \"멜레멜레의 시련 클리어 증표\" 스탬프 받기"
+        },
+        "zh-cn": {
+          "title": "美乐美乐的考验",
+          "description": "取得训练家证上的“美乐美乐的考验”图章。"
+        },
+        "zh-hant": {
+          "title": "美樂美樂的考驗",
+          "description": "取得訓練家證上的「美樂美樂的考驗」圖章。"
+        }
+      }
+    },
+    {
+      "id": 51,
+      "title": "Hold That Pose",
+      "description": "See the introduction at the Alola Photo Club to its end.",
+      "points": 2,
+      "trigger": "N:0xX33012818!=0.120._P:d0xO33013901=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xO33013901=0_0xO33013901=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "그대로 멈춰라",
+          "description": "알로라포토클럽의 안내를 끝까지 보기"
+        },
+        "zh-cn": {
+          "title": "保持这个姿势",
+          "description": "看完阿罗拉摄影俱乐部的介绍。"
+        },
+        "zh-hant": {
+          "title": "保持這個姿勢",
+          "description": "看完阿羅拉攝影俱樂部的介紹。"
+        }
+      }
+    },
+    {
+      "id": 69,
+      "title": "School After Dark",
+      "description": "At night, solve all seven mysteries of the haunted Trainers' School.",
+      "points": 5,
+      "trigger": "N:0xX33012818!=0.120._P:d0x 33013522>=2.1._0xX33012818!=0.120._0xH3301281c=33_d0x 33013522<2_0x 33013522>=2SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "한밤의 학교",
+          "description": "밤에, 유령이 나오는 트레이너스쿨의 7대 불가사의 모두 해결"
+        },
+        "zh-cn": {
+          "title": "入夜后的学校",
+          "description": "在夜晚解开闹鬼的训练家学校的全部七不思议。"
+        },
+        "zh-hant": {
+          "title": "入夜後的學校",
+          "description": "在夜晚解開鬧鬼的訓練家學校的全部七不思議。"
+        }
+      }
+    },
+    {
+      "id": 52,
+      "title": "Next Island Over",
+      "description": "Reach Heahea City on Akala Island.",
+      "points": 2,
+      "trigger": "N:0xX33012818!=0.120._P:d0xP330138de=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xP330138de=0_0xP330138de=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "이웃 섬으로",
+          "description": "아칼라섬의 환대시티에 도착"
+        },
+        "zh-cn": {
+          "title": "下一座岛",
+          "description": "到达阿卡拉岛的慷待市。"
+        },
+        "zh-hant": {
+          "title": "下一座島",
+          "description": "到達阿卡拉島的慷待市。"
+        }
+      }
+    },
+    {
+      "id": 53,
+      "title": "Country Walk",
+      "description": "Pick up all 16 item balls on Routes 4, 5 and 6, in Paniola Town and on Paniola Ranch.",
+      "points": 5,
+      "trigger": "A:d0xO3301381b_A:d0xP3301381b_A:d0xQ3301381b_A:d0xS3301381b_A:d0xT3301381b_A:d0xM3301381c_A:d0xN3301381c_A:d0xO3301381c_A:d0xP3301381c_A:d0xT3301381c_A:d0xM3301381d_A:d0xN3301381d_A:d0xO3301381f_A:d0xT33013820_A:d0xM33013821_K:d0xR33013831_N:0xX33012818!=0.120._P:{recall}>=16.1._Q:0xX33012818!=0.120._Q:0xH3301281c=33_{recall}<16_A:0xO3301381b_A:0xP3301381b_A:0xQ3301381b_A:0xS3301381b_A:0xT3301381b_A:0xM3301381c_A:0xN3301381c_A:0xO3301381c_A:0xP3301381c_A:0xT3301381c_A:0xM3301381d_A:0xN3301381d_A:0xO3301381f_A:0xT33013820_A:0xM33013821_M:0xR33013831>=16SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "시골길 산책",
+          "description": "4번도로, 5번도로, 6번도로, 오하나마을, 오하나목장에 있는 아이템볼 16개 모두 줍기"
+        },
+        "zh-cn": {
+          "title": "乡间漫步",
+          "description": "捡起4号、5号、6号道路、欧哈纳镇和欧哈纳牧场的全部16个道具球。"
+        },
+        "zh-hant": {
+          "title": "鄉間漫步",
+          "description": "撿起4號、5號、6號道路、歐哈納鎮和歐哈納牧場的全部16個道具球。"
+        }
+      }
     },
     {
       "id": 33,
       "title": "An Egg!",
-      "description": "Have an Egg waiting at the Pokémon Nursery.",
+      "description": "Leave two Pokémon at the Pokémon Nursery until they have an Egg.",
       "points": 3,
-      "trigger": "I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xH00000ef4=33_I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_0xH000698c0=1"
+      "trigger": "N:0xX33012818!=0.120._P:d0xH3307b1e8>=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xH3307b1e8<1_0xH3307b1e8>=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "알이다!",
+          "description": "포켓몬맡기미집에 포켓몬 2마리를 맡겨 알이 생길 때까지 기다리기"
+        },
+        "zh-cn": {
+          "title": "是蛋！",
+          "description": "将两只宝可梦寄放在宝可梦寄放屋，直到发现蛋。"
+        },
+        "zh-hant": {
+          "title": "是蛋！",
+          "description": "將兩隻寶可夢寄放在寶可夢寄放屋，直到發現蛋。"
+        }
+      }
+    },
+    {
+      "id": 39,
+      "title": "Against the Current",
+      "description": "Clear the Water-type trial.",
+      "points": 5,
+      "trigger": "N:0xX33012818!=0.120._P:d0xQ330136e4=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xQ330136e4=0_0xQ330136e4=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "물살을 거슬러",
+          "description": "물타입 시련 클리어"
+        },
+        "zh-cn": {
+          "title": "逆流而上",
+          "description": "完成水属性的考验。"
+        },
+        "zh-hant": {
+          "title": "逆流而上",
+          "description": "完成水屬性的考驗。"
+        }
+      }
+    },
+    {
+      "id": 41,
+      "title": "Hot Ground",
+      "description": "Clear the Fire-type trial.",
+      "points": 5,
+      "trigger": "N:0xX33012818!=0.120._P:d0xS330136e4=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xS330136e4=0_0xS330136e4=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "뜨거운 땅",
+          "description": "불꽃타입 시련 클리어"
+        },
+        "zh-cn": {
+          "title": "脚下发烫",
+          "description": "完成火属性的考验。"
+        },
+        "zh-hant": {
+          "title": "腳下發燙",
+          "description": "完成火屬性的考驗。"
+        }
+      }
+    },
+    {
+      "id": 40,
+      "title": "Tall Grass",
+      "description": "Clear the Grass-type trial.",
+      "points": 5,
+      "trigger": "N:0xX33012818!=0.120._P:d0xR330136e4=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xR330136e4=0_0xR330136e4=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "무성한 풀숲",
+          "description": "풀타입 시련 클리어"
+        },
+        "zh-cn": {
+          "title": "草深之处",
+          "description": "完成草属性的考验。"
+        },
+        "zh-hant": {
+          "title": "草深之處",
+          "description": "完成草屬性的考驗。"
+        }
+      }
+    },
+    {
+      "id": 54,
+      "title": "Steady Hand",
+      "description": "Register your 50th species as caught in the Pokédex.",
+      "points": 5,
+      "trigger": "A:d0xK33013d90_A:d0xK33013d91_A:d0xK33013d92_A:d0xK33013d93_A:d0xK33013d94_A:d0xK33013d95_A:d0xK33013d96_A:d0xK33013d97_A:d0xK33013d98_A:d0xK33013d99_A:d0xK33013d9a_A:d0xK33013d9b_A:d0xK33013d9c_A:d0xK33013d9d_A:d0xK33013d9e_A:d0xK33013d9f_A:d0xK33013da0_A:d0xK33013da1_A:d0xK33013da2_A:d0xK33013da3_A:d0xK33013da4_A:d0xK33013da5_A:d0xK33013da6_A:d0xK33013da7_A:d0xK33013da8_A:d0xK33013da9_A:d0xK33013daa_A:d0xK33013dab_A:d0xK33013dac_A:d0xK33013dad_A:d0xK33013dae_A:d0xK33013daf_A:d0xK33013db0_A:d0xK33013db1_A:d0xK33013db2_A:d0xK33013db3_A:d0xK33013db4_A:d0xK33013db5_A:d0xK33013db6_A:d0xK33013db7_A:d0xK33013db8_A:d0xK33013db9_A:d0xK33013dba_A:d0xK33013dbb_A:d0xK33013dbc_A:d0xK33013dbd_A:d0xK33013dbe_A:d0xK33013dbf_A:d0xK33013dc0_A:d0xK33013dc1_A:d0xK33013dc2_A:d0xK33013dc3_A:d0xK33013dc4_A:d0xK33013dc5_A:d0xK33013dc6_A:d0xK33013dc7_A:d0xK33013dc8_A:d0xK33013dc9_A:d0xK33013dca_A:d0xK33013dcb_A:d0xK33013dcc_A:d0xK33013dcd_A:d0xK33013dce_A:d0xK33013dcf_A:d0xK33013dd0_A:d0xK33013dd1_A:d0xK33013dd2_A:d0xK33013dd3_A:d0xK33013dd4_A:d0xK33013dd5_A:d0xK33013dd6_A:d0xK33013dd7_A:d0xK33013dd8_A:d0xK33013dd9_A:d0xK33013dda_A:d0xK33013ddb_A:d0xK33013ddc_A:d0xK33013ddd_A:d0xK33013dde_A:d0xK33013ddf_A:d0xK33013de0_A:d0xK33013de1_A:d0xK33013de2_A:d0xK33013de3_A:d0xK33013de4_A:d0xK33013de5_A:d0xK33013de6_A:d0xK33013de7_A:d0xK33013de8_A:d0xK33013de9_A:d0xK33013dea_A:d0xK33013deb_A:d0xK33013dec_A:d0xK33013ded_A:d0xK33013dee_A:d0xK33013def_A:d0xK33013df0_A:d0xK33013df1_A:d0xK33013df2_A:d0xK33013df3_K:d0xK33013df4_N:0xX33012818!=0.120._P:{recall}>=50.1._Q:0xX33012818!=0.120._Q:0xH3301281c=33_{recall}<50_A:0xK33013d90_A:0xK33013d91_A:0xK33013d92_A:0xK33013d93_A:0xK33013d94_A:0xK33013d95_A:0xK33013d96_A:0xK33013d97_A:0xK33013d98_A:0xK33013d99_A:0xK33013d9a_A:0xK33013d9b_A:0xK33013d9c_A:0xK33013d9d_A:0xK33013d9e_A:0xK33013d9f_A:0xK33013da0_A:0xK33013da1_A:0xK33013da2_A:0xK33013da3_A:0xK33013da4_A:0xK33013da5_A:0xK33013da6_A:0xK33013da7_A:0xK33013da8_A:0xK33013da9_A:0xK33013daa_A:0xK33013dab_A:0xK33013dac_A:0xK33013dad_A:0xK33013dae_A:0xK33013daf_A:0xK33013db0_A:0xK33013db1_A:0xK33013db2_A:0xK33013db3_A:0xK33013db4_A:0xK33013db5_A:0xK33013db6_A:0xK33013db7_A:0xK33013db8_A:0xK33013db9_A:0xK33013dba_A:0xK33013dbb_A:0xK33013dbc_A:0xK33013dbd_A:0xK33013dbe_A:0xK33013dbf_A:0xK33013dc0_A:0xK33013dc1_A:0xK33013dc2_A:0xK33013dc3_A:0xK33013dc4_A:0xK33013dc5_A:0xK33013dc6_A:0xK33013dc7_A:0xK33013dc8_A:0xK33013dc9_A:0xK33013dca_A:0xK33013dcb_A:0xK33013dcc_A:0xK33013dcd_A:0xK33013dce_A:0xK33013dcf_A:0xK33013dd0_A:0xK33013dd1_A:0xK33013dd2_A:0xK33013dd3_A:0xK33013dd4_A:0xK33013dd5_A:0xK33013dd6_A:0xK33013dd7_A:0xK33013dd8_A:0xK33013dd9_A:0xK33013dda_A:0xK33013ddb_A:0xK33013ddc_A:0xK33013ddd_A:0xK33013dde_A:0xK33013ddf_A:0xK33013de0_A:0xK33013de1_A:0xK33013de2_A:0xK33013de3_A:0xK33013de4_A:0xK33013de5_A:0xK33013de6_A:0xK33013de7_A:0xK33013de8_A:0xK33013de9_A:0xK33013dea_A:0xK33013deb_A:0xK33013dec_A:0xK33013ded_A:0xK33013dee_A:0xK33013def_A:0xK33013df0_A:0xK33013df1_A:0xK33013df2_A:0xK33013df3_M:0xK33013df4>=50SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "능숙한 손놀림",
+          "description": "포켓몬 도감의 \"잡은 포켓몬\"에 50번째 종류 등록"
+        },
+        "zh-cn": {
+          "title": "手到擒来",
+          "description": "在图鉴中登记第50种捕捉到的宝可梦。"
+        },
+        "zh-hant": {
+          "title": "手到擒來",
+          "description": "在圖鑑中登錄第50種捕捉到的寶可夢。"
+        }
+      }
+    },
+    {
+      "id": 25,
+      "title": "Technical",
+      "description": "Get your 25th different TM.",
+      "points": 5,
+      "trigger": "A:d0xO330122f9_A:d0xO330122fd_A:d0xO33012301_A:d0xO33012305_A:d0xO33012309_A:d0xO3301230d_A:d0xO33012311_A:d0xO33012315_A:d0xO33012319_A:d0xO3301231d_A:d0xO33012321_A:d0xO33012325_A:d0xO33012329_A:d0xO3301232d_A:d0xO33012331_A:d0xO33012335_A:d0xO33012339_A:d0xO3301233d_A:d0xO33012341_A:d0xO33012345_A:d0xO33012349_A:d0xO3301234d_A:d0xO33012351_A:d0xO33012355_A:d0xO33012359_A:d0xO3301235d_A:d0xO33012361_A:d0xO33012365_A:d0xO33012369_A:d0xO3301236d_A:d0xO33012371_A:d0xO33012375_A:d0xO33012379_A:d0xO3301237d_A:d0xO33012381_A:d0xO33012385_A:d0xO33012389_A:d0xO3301238d_A:d0xO33012391_A:d0xO33012395_A:d0xO33012399_A:d0xO3301239d_A:d0xO330123a1_A:d0xO330123a5_A:d0xO330123a9_A:d0xO330123ad_A:d0xO330123b1_A:d0xO330123b5_A:d0xO330123b9_A:d0xO330123bd_A:d0xO330123c1_A:d0xO330123c5_A:d0xO330123c9_A:d0xO330123cd_A:d0xO330123d1_A:d0xO330123d5_A:d0xO330123d9_A:d0xO330123dd_A:d0xO330123e1_A:d0xO330123e5_A:d0xO330123e9_A:d0xO330123ed_A:d0xO330123f1_A:d0xO330123f5_A:d0xO330123f9_A:d0xO330123fd_A:d0xO33012401_A:d0xO33012405_A:d0xO33012409_A:d0xO3301240d_A:d0xO33012411_A:d0xO33012415_A:d0xO33012419_A:d0xO3301241d_A:d0xO33012421_A:d0xO33012425_A:d0xO33012429_A:d0xO3301242d_A:d0xO33012431_A:d0xO33012435_A:d0xO33012439_A:d0xO3301243d_A:d0xO33012441_A:d0xO33012445_A:d0xO33012449_A:d0xO3301244d_A:d0xO33012451_A:d0xO33012455_A:d0xO33012459_A:d0xO3301245d_A:d0xO33012461_A:d0xO33012465_A:d0xO33012469_A:d0xO3301246d_A:d0xO33012471_A:d0xO33012475_A:d0xO33012479_A:d0xO3301247d_A:d0xO33012481_A:d0xO33012485_A:d0xO33012489_A:d0xO3301248d_A:d0xO33012491_A:d0xO33012495_A:d0xO33012499_A:d0xO3301249d_A:d0xO330124a1_K:d0xO330124a5_N:0xX33012818!=0.120._P:{recall}>=25.1._Q:0xX33012818!=0.120._Q:0xH3301281c=33_{recall}<25_A:0xO330122f9_A:0xO330122fd_A:0xO33012301_A:0xO33012305_A:0xO33012309_A:0xO3301230d_A:0xO33012311_A:0xO33012315_A:0xO33012319_A:0xO3301231d_A:0xO33012321_A:0xO33012325_A:0xO33012329_A:0xO3301232d_A:0xO33012331_A:0xO33012335_A:0xO33012339_A:0xO3301233d_A:0xO33012341_A:0xO33012345_A:0xO33012349_A:0xO3301234d_A:0xO33012351_A:0xO33012355_A:0xO33012359_A:0xO3301235d_A:0xO33012361_A:0xO33012365_A:0xO33012369_A:0xO3301236d_A:0xO33012371_A:0xO33012375_A:0xO33012379_A:0xO3301237d_A:0xO33012381_A:0xO33012385_A:0xO33012389_A:0xO3301238d_A:0xO33012391_A:0xO33012395_A:0xO33012399_A:0xO3301239d_A:0xO330123a1_A:0xO330123a5_A:0xO330123a9_A:0xO330123ad_A:0xO330123b1_A:0xO330123b5_A:0xO330123b9_A:0xO330123bd_A:0xO330123c1_A:0xO330123c5_A:0xO330123c9_A:0xO330123cd_A:0xO330123d1_A:0xO330123d5_A:0xO330123d9_A:0xO330123dd_A:0xO330123e1_A:0xO330123e5_A:0xO330123e9_A:0xO330123ed_A:0xO330123f1_A:0xO330123f5_A:0xO330123f9_A:0xO330123fd_A:0xO33012401_A:0xO33012405_A:0xO33012409_A:0xO3301240d_A:0xO33012411_A:0xO33012415_A:0xO33012419_A:0xO3301241d_A:0xO33012421_A:0xO33012425_A:0xO33012429_A:0xO3301242d_A:0xO33012431_A:0xO33012435_A:0xO33012439_A:0xO3301243d_A:0xO33012441_A:0xO33012445_A:0xO33012449_A:0xO3301244d_A:0xO33012451_A:0xO33012455_A:0xO33012459_A:0xO3301245d_A:0xO33012461_A:0xO33012465_A:0xO33012469_A:0xO3301246d_A:0xO33012471_A:0xO33012475_A:0xO33012479_A:0xO3301247d_A:0xO33012481_A:0xO33012485_A:0xO33012489_A:0xO3301248d_A:0xO33012491_A:0xO33012495_A:0xO33012499_A:0xO3301249d_A:0xO330124a1_M:0xO330124a5>=25SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "기술자",
+          "description": "25번째 종류의 기술머신 획득"
+        },
+        "zh-cn": {
+          "title": "技术流",
+          "description": "获得第25种不同的招式学习器。"
+        },
+        "zh-hant": {
+          "title": "技術流",
+          "description": "獲得第25種不同的招式學習器。"
+        }
+      }
+    },
+    {
+      "id": 22,
+      "title": "Crystal Collector",
+      "description": "Get your 10th different Z-Crystal.",
+      "points": 10,
+      "trigger": "A:d0xO330126a5_A:d0xO330126a9_A:d0xO330126ad_A:d0xO330126b1_A:d0xO330126b5_A:d0xO330126b9_A:d0xO330126bd_A:d0xO330126c1_A:d0xO330126c5_A:d0xO330126c9_A:d0xO330126cd_A:d0xO330126d1_A:d0xO330126d5_A:d0xO330126d9_A:d0xO330126dd_A:d0xO330126e1_A:d0xO330126e5_A:d0xO330126e9_A:d0xO330126ed_A:d0xO330126f1_A:d0xO330126f5_A:d0xO330126f9_A:d0xO330126fd_A:d0xO33012701_A:d0xO33012705_A:d0xO33012709_A:d0xO3301270d_A:d0xO33012711_A:d0xO33012715_A:d0xO33012719_A:d0xO3301271d_A:d0xO33012721_A:d0xO33012725_A:d0xO33012729_K:d0xO3301272d_N:0xX33012818!=0.120._P:{recall}>=10.1._Q:0xX33012818!=0.120._Q:0xH3301281c=33_{recall}<10_A:0xO330126a5_A:0xO330126a9_A:0xO330126ad_A:0xO330126b1_A:0xO330126b5_A:0xO330126b9_A:0xO330126bd_A:0xO330126c1_A:0xO330126c5_A:0xO330126c9_A:0xO330126cd_A:0xO330126d1_A:0xO330126d5_A:0xO330126d9_A:0xO330126dd_A:0xO330126e1_A:0xO330126e5_A:0xO330126e9_A:0xO330126ed_A:0xO330126f1_A:0xO330126f5_A:0xO330126f9_A:0xO330126fd_A:0xO33012701_A:0xO33012705_A:0xO33012709_A:0xO3301270d_A:0xO33012711_A:0xO33012715_A:0xO33012719_A:0xO3301271d_A:0xO33012721_A:0xO33012725_A:0xO33012729_M:0xO3301272d>=10SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "크리스탈 수집가",
+          "description": "10번째 종류의 Z크리스탈 획득"
+        },
+        "zh-cn": {
+          "title": "纯晶收藏家",
+          "description": "获得第10种不同的Z纯晶。"
+        },
+        "zh-hant": {
+          "title": "純晶收藏家",
+          "description": "獲得第10種不同的Z純晶。"
+        }
+      }
+    },
+    {
+      "id": 83,
+      "title": "Surf, Then Turf",
+      "description": "Beat all 12 Trainers on Routes 7 and 8. The one who waits for the others to lose does not count.",
+      "points": 5,
+      "trigger": "A:d0xO33013858_A:d0xP33013858_A:d0xQ33013858_A:d0xR33013858_A:d0xT3301385b_A:d0xM3301385c_A:d0xN3301385c_A:d0xR3301385c_A:d0xS33013864_A:d0xT33013864_A:d0xT33013878_K:d0xM33013879_N:0xX33012818!=0.120._P:{recall}>=12.1._Q:0xX33012818!=0.120._Q:0xH3301281c=33_{recall}<12_A:0xO33013858_A:0xP33013858_A:0xQ33013858_A:0xR33013858_A:0xT3301385b_A:0xM3301385c_A:0xN3301385c_A:0xR3301385c_A:0xS33013864_A:0xT33013864_A:0xT33013878_M:0xM33013879>=12SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "바다 찍고 육지",
+          "description": "7번도로와 8번도로의 트레이너 12명 모두에게 승리. 다른 트레이너들이 지기를 기다리는 트레이너는 포함되지 않습니다."
+        },
+        "zh-cn": {
+          "title": "先下水，再上岸",
+          "description": "击败7号道路和8号道路的全部12名训练家。等待其他人落败的那名训练家不计入。"
+        },
+        "zh-hant": {
+          "title": "先下水，再上岸",
+          "description": "擊敗7號道路和8號道路的全部12名訓練家。等待其他人落敗的那名訓練家不計入。"
+        }
+      }
+    },
+    {
+      "id": 55,
+      "title": "Last in Line",
+      "description": "Beat the Trainer who waits until all others there have lost: on Route 3, on Route 5 and on Route 8.",
+      "points": 5,
+      "trigger": "A:d0xQ33013707_A:d0xP33013708_K:d0xR33013707_N:0xX33012818!=0.120._P:{recall}>=3.1._Q:0xX33012818!=0.120._Q:0xH3301281c=33_{recall}<3_A:0xQ33013707_A:0xP33013708_M:0xR33013707>=3SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "맨 마지막 차례",
+          "description": "그곳의 다른 트레이너가 모두 질 때까지 기다리는 트레이너에게 승리: 3번도로, 5번도로, 8번도로에서 각각"
+        },
+        "zh-cn": {
+          "title": "压轴登场",
+          "description": "分别在3号、5号和8号道路，击败等到当地其他训练家全部落败才应战的训练家。"
+        },
+        "zh-hant": {
+          "title": "壓軸登場",
+          "description": "分別在3號、5號和8號道路，擊敗等到當地其他訓練家全部落敗才應戰的訓練家。"
+        }
+      }
+    },
+    {
+      "id": 59,
+      "title": "Full Marks",
+      "description": "Answer all five questions of the quiz in Pikachu Valley correctly.",
+      "points": 2,
+      "trigger": "N:0xX33012818!=0.120._P:d0xM33013724=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xM33013724=0_0xM33013724=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "백점 만점",
+          "description": "피카츄 골짜기의 퀴즈 5문제 모두 맞히기"
+        },
+        "zh-cn": {
+          "title": "满分答卷",
+          "description": "在皮卡丘山谷的问答中答对全部五道题。"
+        },
+        "zh-hant": {
+          "title": "滿分答卷",
+          "description": "在皮卡丘山谷的問答中答對全部五道題。"
+        }
+      }
+    },
+    {
+      "id": 46,
+      "title": "Second Kahuna",
+      "description": "Win your second grand trial.",
+      "points": 5,
+      "trigger": "N:0xX33012818!=0.120._P:d0xQ330136e5=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xQ330136e5=0_0xQ330136e5=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "아칼라섬의 여왕",
+          "description": "두 번째 큰 시련에서 승리"
+        },
+        "zh-cn": {
+          "title": "第二座岛的王者",
+          "description": "赢得第二次大考验。"
+        },
+        "zh-hant": {
+          "title": "第二座島的王者",
+          "description": "贏得第二次大考驗。"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "title": "Akala Trial Completion",
+      "description": "Get the \"Akala Trial Completion\" stamp in your Trainer Passport.",
+      "points": 10,
+      "trigger": "N:0xX33012818!=0.120._P:d0xS33015214=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xS33015214=0_0xS33015214=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "아칼라의 시련 클리어",
+          "description": "트레이너패스에 \"아칼라의 시련 클리어 증표\" 스탬프 받기"
+        },
+        "zh-cn": {
+          "title": "阿卡拉的考验",
+          "description": "取得训练家证上的“阿卡拉的考验”图章。"
+        },
+        "zh-hant": {
+          "title": "阿卡拉的考驗",
+          "description": "取得訓練家證上的「阿卡拉的考驗」圖章。"
+        }
+      }
+    },
+    {
+      "id": 70,
+      "title": "Five Wrong Faces",
+      "description": "On Route 9 and in Konikoni City, beat or catch the five Ditto that pose as people.",
+      "points": 5,
+      "trigger": "N:0xX33012818!=0.120._P:d0x 33013506>=9.1._0xX33012818!=0.120._0xH3301281c=33_d0x 33013506<9_0x 33013506>=9SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "다섯 명의 가짜 얼굴",
+          "description": "9번도로와 코니코니시티에서 사람 행세를 하는 메타몽 5마리를 쓰러뜨리거나 잡기"
+        },
+        "zh-cn": {
+          "title": "五张假面孔",
+          "description": "在9号道路和可霓可市，击败或捕捉五只假扮成人的百变怪。"
+        },
+        "zh-hant": {
+          "title": "五張假面孔",
+          "description": "在9號道路和可霓可市，擊敗或捕捉五隻假扮成人的百變怪。"
+        }
+      }
+    },
+    {
+      "id": 57,
+      "title": "Bigger Than Usual",
+      "description": "Collect 20 Totem Stickers and receive your first totem-sized Pokémon for them on Heahea Beach.",
+      "points": 5,
+      "trigger": "N:0xX33012818!=0.120._P:d0x 330135ca>=1.1._0xX33012818!=0.120._0xH3301281c=33_d0x 330135ca<1_0x 330135ca>=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "평소보다 큰 녀석",
+          "description": "주인실 20장을 모아, 환대비치에서 주인 포켓몬처럼 큰 포켓몬을 처음으로 받기"
+        },
+        "zh-cn": {
+          "title": "大了一号",
+          "description": "收集20张霸主贴纸，并在慷待海滩用贴纸换得第一只霸主大小的宝可梦。"
+        },
+        "zh-hant": {
+          "title": "大了一號",
+          "description": "收集20張霸主貼紙，並在慷待海灘用貼紙換得第一隻霸主大小的寶可夢。"
+        }
+      }
+    },
+    {
+      "id": 18,
+      "title": "Pocket Money",
+      "description": "Reach 100,000 Poké Dollars.",
+      "points": 5,
+      "trigger": "N:0xX33012818!=0.120._P:d0xX33015210>=100000.1._Q:0xX33012818!=0.120._Q:0xH3301281c=33_d0xX33015210<100000_M:0xX33015210>=100000SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "두둑한 용돈",
+          "description": "소지금 100,000원 달성"
+        },
+        "zh-cn": {
+          "title": "零花钱",
+          "description": "持有金额达到100,000元。"
+        },
+        "zh-hant": {
+          "title": "零花錢",
+          "description": "持有金額達到100,000元。"
+        }
+      }
+    },
+    {
+      "id": 30,
+      "title": "More Room",
+      "description": "Get 16 Boxes in the PC.",
+      "points": 5,
+      "trigger": "N:0xX33012818!=0.120._P:d0xH33015aa5>=16.1._Q:0xX33012818!=0.120._Q:0xH3301281c=33_d0xH33015aa5<16_M:0xH33015aa5>=16SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "더 넓은 공간",
+          "description": "PC의 박스를 16개로 늘리기"
+        },
+        "zh-cn": {
+          "title": "多点空间",
+          "description": "电脑中的盒子增加到16个。"
+        },
+        "zh-hant": {
+          "title": "多點空間",
+          "description": "電腦中的盒子增加到16個。"
+        }
+      }
+    },
+    {
+      "id": 87,
+      "title": "An Island Someone Built",
+      "description": "Reach Aether Paradise.",
+      "points": 2,
+      "trigger": "N:0xX33012818!=0.120._P:d0xR330138f2=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xR330138f2=0_0xR330138f2=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "누군가가 만든 섬",
+          "description": "에테르파라다이스에 도착"
+        },
+        "zh-cn": {
+          "title": "人造之岛",
+          "description": "到达以太乐园。"
+        },
+        "zh-hant": {
+          "title": "人造之島",
+          "description": "到達乙太樂園。"
+        }
+      }
+    },
+    {
+      "id": 58,
+      "title": "Far From Home",
+      "description": "Reach Malie City on Ula'ula Island.",
+      "points": 2,
+      "trigger": "N:0xX33012818!=0.120._P:d0xN330138e0=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xN330138e0=0_0xN330138e0=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "고향에서 멀리",
+          "description": "울라울라섬의 말리에시티에 도착"
+        },
+        "zh-cn": {
+          "title": "离家千里",
+          "description": "到达乌拉乌拉岛的马利埃静市。"
+        },
+        "zh-hant": {
+          "title": "離家千里",
+          "description": "到達烏拉烏拉島的馬利埃靜市。"
+        }
+      }
+    },
+    {
+      "id": 42,
+      "title": "High Voltage",
+      "description": "Clear the Electric-type trial.",
+      "points": 5,
+      "trigger": "N:0xX33012818!=0.120._P:d0xT330136e4=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xT330136e4=0_0xT330136e4=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "고전압",
+          "description": "전기타입 시련 클리어"
+        },
+        "zh-cn": {
+          "title": "高压电",
+          "description": "完成电属性的考验。"
+        },
+        "zh-hant": {
+          "title": "高壓電",
+          "description": "完成電屬性的考驗。"
+        }
+      }
+    },
+    {
+      "id": 43,
+      "title": "Lights Out",
+      "description": "Clear the Ghost-type trial.",
+      "points": 5,
+      "trigger": "N:0xX33012818!=0.120._P:d0xM330136e5=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xM330136e5=0_0xM330136e5=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "불이 꺼지면",
+          "description": "고스트타입 시련 클리어"
+        },
+        "zh-cn": {
+          "title": "熄灯时间",
+          "description": "完成幽灵属性的考验。"
+        },
+        "zh-hant": {
+          "title": "熄燈時間",
+          "description": "完成幽靈屬性的考驗。"
+        }
+      }
+    },
+    {
+      "id": 60,
+      "title": "Public Nuisance",
+      "description": "Beat the wild Bewear in Hau'oli City's Shopping District and the wild Frillish on Route 14.",
+      "points": 3,
+      "trigger": "A:d0xP33013718_K:d0xT3301371f_N:0xX33012818!=0.120._P:{recall}>=2.1._Q:0xX33012818!=0.120._Q:0xH3301281c=33_{recall}<2_A:0xP33013718_M:0xT3301371f>=2SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "동네의 골칫거리",
+          "description": "하우올리시티 쇼핑에리어의 야생 이븐곰과 14번도로의 야생 탱그릴 쓰러뜨리기"
+        },
+        "zh-cn": {
+          "title": "扰民分子",
+          "description": "击败好奥乐市商业区的野生穿着熊和14号道路的野生轻飘飘。"
+        },
+        "zh-hant": {
+          "title": "擾民分子",
+          "description": "擊敗好奧樂市商業區的野生穿著熊和14號道路的野生輕飄飄。"
+        }
+      }
+    },
+    {
+      "id": 61,
+      "title": "Bad Neighborhood",
+      "description": "Reach Po Town.",
+      "points": 3,
+      "trigger": "N:0xX33012818!=0.120._P:d0xP330138e8=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xP330138e8=0_0xP330138e8=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "험한 동네",
+          "description": "포마을에 도착"
+        },
+        "zh-cn": {
+          "title": "治安堪忧",
+          "description": "到达魄镇。"
+        },
+        "zh-hant": {
+          "title": "治安堪憂",
+          "description": "到達魄鎮。"
+        }
+      }
+    },
+    {
+      "id": 62,
+      "title": "House Search",
+      "description": "Pick up all 16 item balls in Ula'ula Meadow, on Route 17, in Po Town and in the Shady House.",
+      "points": 5,
+      "trigger": "A:d0xS33013826_A:d0xT33013826_A:d0xO33013827_A:d0xS33013832_A:d0xT33013832_A:d0xM33013833_A:d0xN33013833_A:d0xP33013833_A:d0xQ33013833_A:d0xR33013833_A:d0xS33013833_A:d0xT33013833_A:d0xO33013836_A:d0xM33013837_A:d0xN33013837_K:d0xQ33013840_N:0xX33012818!=0.120._P:{recall}>=16.1._Q:0xX33012818!=0.120._Q:0xH3301281c=33_{recall}<16_A:0xS33013826_A:0xT33013826_A:0xO33013827_A:0xS33013832_A:0xT33013832_A:0xM33013833_A:0xN33013833_A:0xP33013833_A:0xQ33013833_A:0xR33013833_A:0xS33013833_A:0xT33013833_A:0xO33013836_A:0xM33013837_A:0xN33013837_M:0xQ33013840>=16SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "가택 수색",
+          "description": "울라울라 화원, 17번도로, 포마을, 수상한 저택에 있는 아이템볼 16개 모두 줍기"
+        },
+        "zh-cn": {
+          "title": "搜家行动",
+          "description": "捡起乌拉乌拉花园、17号道路、魄镇和可疑宅邸的全部16个道具球。"
+        },
+        "zh-hant": {
+          "title": "搜家行動",
+          "description": "撿起烏拉烏拉花園、17號道路、魄鎮和可疑宅邸的全部16個道具球。"
+        }
+      }
+    },
+    {
+      "id": 47,
+      "title": "Third Kahuna",
+      "description": "Win your third grand trial.",
+      "points": 10,
+      "trigger": "N:0xX33012818!=0.120._P:d0xR330136e5=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xR330136e5=0_0xR330136e5=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "울라울라섬의 왕",
+          "description": "세 번째 큰 시련에서 승리"
+        },
+        "zh-cn": {
+          "title": "第三座岛的王者",
+          "description": "赢得第三次大考验。"
+        },
+        "zh-hant": {
+          "title": "第三座島的王者",
+          "description": "贏得第三次大考驗。"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "title": "Ula'ula Trial Completion",
+      "description": "Get the \"Ula'ula Trial Completion\" stamp in your Trainer Passport.",
+      "points": 10,
+      "trigger": "N:0xX33012818!=0.120._P:d0xT33015214=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xT33015214=0_0xT33015214=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "울라울라의 시련 클리어",
+          "description": "트레이너패스에 \"울라울라의 시련 클리어 증표\" 스탬프 받기"
+        },
+        "zh-cn": {
+          "title": "乌拉乌拉的考验",
+          "description": "取得训练家证上的“乌拉乌拉的考验”图章。"
+        },
+        "zh-hant": {
+          "title": "烏拉烏拉的考驗",
+          "description": "取得訓練家證上的「烏拉烏拉的考驗」圖章。"
+        }
+      }
+    },
+    {
+      "id": 92,
+      "title": "House Call",
+      "description": "See the rescue at Aether Paradise through to its end.",
+      "points": 5,
+      "trigger": "N:0xX33012818!=0.120._P:d0x 330132b0>=43000.1._0xX33012818!=0.120._0xH3301281c=33_d0x 330132b0<43000_0x 330132b0>=43000SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "구하러 왔습니다",
+          "description": "에테르파라다이스에서의 구출을 끝까지 지켜보기"
+        },
+        "zh-cn": {
+          "title": "登门救人",
+          "description": "见证以太乐园的营救行动直到最后。"
+        },
+        "zh-hant": {
+          "title": "登門救人",
+          "description": "見證乙太樂園的營救行動直到最後。"
+        }
+      }
+    },
+    {
+      "id": 56,
+      "title": "Set the Table",
+      "description": "After the third grand trial, find the nine plates hidden in Hau'oli City, its Outskirts, the Trainers' School and Hau'oli Cemetery.",
+      "points": 5,
+      "trigger": "A:d0xR330136e5_A:d0xO33013837_A:d0xP33013837_A:d0xQ33013837_A:d0xR33013837_A:d0xS33013837_A:d0xT33013837_A:d0xM33013838_A:d0xN33013838_K:d0xO33013838_N:0xX33012818!=0.120._P:{recall}>=10.1._0xX33012818!=0.120._0xH3301281c=33_{recall}<10_A:0xR330136e5_A:0xO33013837_A:0xP33013837_A:0xQ33013837_A:0xR33013837_A:0xS33013837_A:0xT33013837_A:0xM33013838_A:0xN33013838_0xO33013838>=10SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "접시 대신 플레이트",
+          "description": "세 번째 큰 시련 후, 하우올리시티, 하우올리시티 변두리, 트레이너스쿨, 하우올리 묘원에 숨겨진 플레이트 9장 모두 찾기"
+        },
+        "zh-cn": {
+          "title": "石板料理上桌",
+          "description": "在第三次大考验之后，找出藏在好奥乐市、好奥乐市郊、训练家学校和好奥乐墓园的九块石板。"
+        },
+        "zh-hant": {
+          "title": "石板料理上桌",
+          "description": "在第三次大考驗之後，找出藏在好奧樂市、好奧樂市郊、訓練家學校和好奧樂墓園的九塊石板。"
+        }
+      }
+    },
+    {
+      "id": 63,
+      "title": "Houses That Float",
+      "description": "Reach Seafolk Village on Poni Island.",
+      "points": 3,
+      "trigger": "N:0xX33012818!=0.120._P:d0xR330138f1=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xR330138f1=0_0xR330138f1=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "물 위에 뜬 집",
+          "description": "포니섬의 바다민족의 마을에 도착"
+        },
+        "zh-cn": {
+          "title": "漂在海上的家",
+          "description": "到达波尼岛的海洋居民之村。"
+        },
+        "zh-hant": {
+          "title": "漂在海上的家",
+          "description": "到達波尼島的海洋居民之村。"
+        }
+      }
+    },
+    {
+      "id": 82,
+      "title": "Call a Ride",
+      "description": "Get the last of the seven Pokémon that the Ride Pager can call.",
+      "points": 5,
+      "trigger": "A:d0xO330138d1_A:d0xP330138d1_A:d0xQ330138d1_A:d0xR330138d1_A:d0xS330138d1_A:d0xT330138d1_K:d0xM330138d2_N:0xX33012818!=0.120._P:{recall}>=7.1._Q:0xX33012818!=0.120._Q:0xH3301281c=33_{recall}<7_A:0xO330138d1_A:0xP330138d1_A:0xQ330138d1_A:0xR330138d1_A:0xS330138d1_A:0xT330138d1_M:0xM330138d2>=7SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "부르면 달려온다",
+          "description": "라이드기어로 부를 수 있는 라이드포켓몬 7마리 중 마지막 1마리 얻기"
+        },
+        "zh-cn": {
+          "title": "随叫随到",
+          "description": "骑行装置可呼叫的七种宝可梦，取得其中最后一种。"
+        },
+        "zh-hant": {
+          "title": "隨叫隨到",
+          "description": "騎行裝置可呼叫的七種寶可夢，取得其中最後一種。"
+        }
+      }
+    },
+    {
+      "id": 64,
+      "title": "Around Every Bend",
+      "description": "Pick up all 22 item balls in the Poni Wilds and on Poni Beach, on Ancient Poni Path and Poni Breaker Coast, and in Vast Poni Canyon.",
+      "points": 10,
+      "trigger": "A:d0xT33013829_A:d0xM3301382a_A:d0xN3301382a_A:d0xN3301382c_A:d0xQ3301382c_A:d0xR3301382c_A:d0xS3301382c_A:d0xM3301382d_A:d0xN3301382d_A:d0xO3301382d_A:d0xP3301382d_A:d0xT3301382d_A:d0xN3301382e_A:d0xP3301382e_A:d0xR3301382e_A:d0xS3301382e_A:d0xT3301382e_A:d0xO3301383c_A:d0xP3301383c_A:d0xO3301383f_A:d0xO33013841_K:d0xP33013841_N:0xX33012818!=0.120._P:{recall}>=22.1._Q:0xX33012818!=0.120._Q:0xH3301281c=33_{recall}<22_A:0xT33013829_A:0xM3301382a_A:0xN3301382a_A:0xN3301382c_A:0xQ3301382c_A:0xR3301382c_A:0xS3301382c_A:0xM3301382d_A:0xN3301382d_A:0xO3301382d_A:0xP3301382d_A:0xT3301382d_A:0xN3301382e_A:0xP3301382e_A:0xR3301382e_A:0xS3301382e_A:0xT3301382e_A:0xO3301383c_A:0xP3301383c_A:0xO3301383f_A:0xO33013841_M:0xP33013841>=22SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "굽이굽이 구석구석",
+          "description": "포니들판, 포니비치, 포니옛길, 포니의 거친 해안, 포니대협곡에 있는 아이템볼 22개 모두 줍기"
+        },
+        "zh-cn": {
+          "title": "每个拐角",
+          "description": "捡起波尼原野、波尼海滩、波尼古道、波尼鼓浪岩岸和波尼大峡谷的全部22个道具球。"
+        },
+        "zh-hant": {
+          "title": "每個拐角",
+          "description": "撿起波尼原野、波尼海灘、波尼古道、波尼鼓浪岩岸和波尼大峽谷的全部22個道具球。"
+        }
+      }
+    },
+    {
+      "id": 84,
+      "title": "No Shortcut Through",
+      "description": "Beat all 16 Trainers in Vast Poni Canyon. Team Skull does not count.",
+      "points": 10,
+      "trigger": "A:d0xN33013870_A:d0xO33013870_A:d0xQ33013870_A:d0xR33013870_A:d0xS33013871_A:d0xT33013871_A:d0xT33013872_A:d0xR33013873_A:d0xR33013874_A:d0xN33013875_A:d0xO33013875_A:d0xR33013875_A:d0xS33013875_A:d0xM33013876_A:d0xN33013876_K:d0xQ3301389e_N:0xX33012818!=0.120._P:{recall}>=16.1._Q:0xX33012818!=0.120._Q:0xH3301281c=33_{recall}<16_A:0xN33013870_A:0xO33013870_A:0xQ33013870_A:0xR33013870_A:0xS33013871_A:0xT33013871_A:0xT33013872_A:0xR33013873_A:0xR33013874_A:0xN33013875_A:0xO33013875_A:0xR33013875_A:0xS33013875_A:0xM33013876_A:0xN33013876_M:0xQ3301389e>=16SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "지름길은 없다",
+          "description": "포니대협곡의 트레이너 16명 모두에게 승리. 스컬단은 포함되지 않습니다."
+        },
+        "zh-cn": {
+          "title": "没有捷径",
+          "description": "击败波尼大峡谷的全部16名训练家。骷髅队不计入。"
+        },
+        "zh-hant": {
+          "title": "沒有捷徑",
+          "description": "擊敗波尼大峽谷的全部16名訓練家。骷髏隊不計入。"
+        }
+      }
+    },
+    {
+      "id": 80,
+      "title": "Echoes in the Canyon",
+      "description": "Clear the Dragon-type trial.",
+      "points": 5,
+      "trigger": "N:0xX33012818!=0.120._P:d0xN330136e5=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xN330136e5=0_0xN330136e5=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "협곡의 메아리",
+          "description": "드래곤타입 시련 클리어"
+        },
+        "zh-cn": {
+          "title": "峡谷回声",
+          "description": "完成龙属性的考验。"
+        },
+        "zh-hant": {
+          "title": "峽谷回聲",
+          "description": "完成龍屬性的考驗。"
+        }
+      }
+    },
+    {
+      "id": 93,
+      "title": "Somebody Turn On the Light",
+      "description": "Win the battle at the top of Megalo Tower in Ultra Megalopolis.",
+      "points": 10,
+      "trigger": "N:0xX33012818!=0.120._P:d0x 330132b0>=58840.1._0xX33012818!=0.120._0xH3301281c=33_d0x 330132b0<58840_0x 330132b0>=58840SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "누가 불 좀 켜 줘",
+          "description": "울트라메가로폴리스의 메가로타워 꼭대기에서 벌어지는 배틀에서 승리"
+        },
+        "zh-cn": {
+          "title": "谁来开个灯",
+          "description": "在究极大都会的究极大都会塔顶赢得对战。"
+        },
+        "zh-hant": {
+          "title": "誰來開個燈",
+          "description": "在究極大都會的究極大都會塔頂贏得對戰。"
+        }
+      }
+    },
+    {
+      "id": 65,
+      "title": "No Road Signs",
+      "description": "Take your first ride through Ultra Space.",
+      "points": 5,
+      "trigger": "N:0xX33012818!=0.120._P:d0xM330136ef=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xM330136ef=0_0xM330136ef=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "표지판 없는 길",
+          "description": "처음으로 울트라스페이스를 비행"
+        },
+        "zh-cn": {
+          "title": "没有路标",
+          "description": "第一次乘着宝可梦穿梭究极空间。"
+        },
+        "zh-hant": {
+          "title": "沒有路標",
+          "description": "第一次乘著寶可夢穿梭究極空間。"
+        }
+      }
+    },
+    {
+      "id": 66,
+      "title": "Petal by Petal",
+      "description": "On Mina's trial, win a petal each from Ilima, Kiawe, Sophocles and Nanu.",
+      "points": 5,
+      "trigger": "A:d0xS330136ec_A:d0xM330136ed_A:d0xO330136ed_K:d0xP330136ed_N:0xX33012818!=0.120._P:{recall}>=4.1._Q:0xX33012818!=0.120._Q:0xH3301281c=33_{recall}<4_A:0xS330136ec_A:0xM330136ed_A:0xO330136ed_M:0xP330136ed>=4SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "꽃잎 한 장 한 장",
+          "description": "말리화의 시련에서 일리마, 키아웨, 마마네, 나누에게 이겨 꽃잎을 1장씩 획득"
+        },
+        "zh-cn": {
+          "title": "一瓣又一瓣",
+          "description": "在茉莉的考验中，从伊利马、卡奇、马玛内和默丹手中各赢得一片花瓣。"
+        },
+        "zh-hant": {
+          "title": "一瓣又一瓣",
+          "description": "在茉莉的考驗中，從伊利馬、卡奇、馬瑪內和默丹手中各贏得一片花瓣。"
+        }
+      }
+    },
+    {
+      "id": 81,
+      "title": "Last Brushstroke",
+      "description": "Clear the Fairy-type trial.",
+      "points": 5,
+      "trigger": "N:0xX33012818!=0.120._P:d0xR330136e7=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xR330136e7=0_0xR330136e7=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "마지막 붓질",
+          "description": "페어리타입 시련 클리어"
+        },
+        "zh-cn": {
+          "title": "最后一笔",
+          "description": "完成妖精属性的考验。"
+        },
+        "zh-hant": {
+          "title": "最後一筆",
+          "description": "完成妖精屬性的考驗。"
+        }
+      }
+    },
+    {
+      "id": 89,
+      "title": "Back Where It Started",
+      "description": "After the battle in Ultra Megalopolis, go back to the Mahalo Trail and catch the Pokémon that waits there.",
+      "points": 5,
+      "trigger": "N:0xX33012818!=0.120._P:d0xR33013722=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xR33013722=0_0xR33013722=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "모든 것이 시작된 곳",
+          "description": "울트라메가로폴리스에서의 배틀 후, 마할로 산길로 돌아가 그곳에서 기다리는 포켓몬 잡기"
+        },
+        "zh-cn": {
+          "title": "回到原点",
+          "description": "在究极大都会的对战之后，回到马哈罗山路，捕捉在那里等待的宝可梦。"
+        },
+        "zh-hant": {
+          "title": "回到原點",
+          "description": "在究極大都會的對戰之後，回到馬哈羅山路，捕捉在那裡等待的寶可夢。"
+        }
+      }
+    },
+    {
+      "id": 48,
+      "title": "Fourth Kahuna",
+      "description": "Win your fourth grand trial.",
+      "points": 10,
+      "trigger": "N:0xX33012818!=0.120._P:d0xS330136e5=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xS330136e5=0_0xS330136e5=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "포니섬의 여왕",
+          "description": "네 번째 큰 시련에서 승리"
+        },
+        "zh-cn": {
+          "title": "第四座岛的王者",
+          "description": "赢得第四次大考验。"
+        },
+        "zh-hant": {
+          "title": "第四座島的王者",
+          "description": "贏得第四次大考驗。"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "title": "Poni Trial Completion",
+      "description": "Get the \"Poni Trial Completion\" stamp in your Trainer Passport.",
+      "points": 10,
+      "trigger": "N:0xX33012818!=0.120._P:d0xM33015215=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xM33015215=0_0xM33015215=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "포니의 시련 클리어",
+          "description": "트레이너패스에 \"포니의 시련 클리어 증표\" 스탬프 받기"
+        },
+        "zh-cn": {
+          "title": "波尼的考验",
+          "description": "取得训练家证上的“波尼的考验”图章。"
+        },
+        "zh-hant": {
+          "title": "波尼的考驗",
+          "description": "取得訓練家證上的「波尼的考驗」圖章。"
+        }
+      }
+    },
+    {
+      "id": 90,
+      "title": "Light in the Snow",
+      "description": "Catch the legendary Pokémon that waits on Mount Lanakila.",
+      "points": 5,
+      "trigger": "N:0xX33012818!=0.120._P:d0xN33013907=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xN33013907=0_0xN33013907=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "눈 속의 빛",
+          "description": "라나키라마운틴에서 기다리는 전설의 포켓몬 잡기"
+        },
+        "zh-cn": {
+          "title": "雪中之光",
+          "description": "捕捉在拉纳基拉山等待的传说的宝可梦。"
+        },
+        "zh-hant": {
+          "title": "雪中之光",
+          "description": "捕捉在拉納基拉山等待的傳說的寶可夢。"
+        }
+      }
+    },
+    {
+      "id": 85,
+      "title": "Cold Shoulders",
+      "description": "Beat all 15 Trainers who stand along the way up Mount Lanakila.",
+      "points": 10,
+      "trigger": "A:d0xM3301389c_A:d0xN3301389c_A:d0xO3301389c_A:d0xP3301389c_A:d0xR3301389c_A:d0xS3301389c_A:d0xT3301389c_A:d0xM3301389d_A:d0xN3301389d_A:d0xO3301389d_A:d0xQ3301389d_A:d0xR3301389d_A:d0xS3301389d_A:d0xT3301389d_K:d0xM3301389e_N:0xX33012818!=0.120._P:{recall}>=15.1._Q:0xX33012818!=0.120._Q:0xH3301281c=33_{recall}<15_A:0xM3301389c_A:0xN3301389c_A:0xO3301389c_A:0xP3301389c_A:0xR3301389c_A:0xS3301389c_A:0xT3301389c_A:0xM3301389d_A:0xN3301389d_A:0xO3301389d_A:0xQ3301389d_A:0xR3301389d_A:0xS3301389d_A:0xT3301389d_M:0xM3301389e>=15SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "차가운 시선",
+          "description": "라나키라마운틴을 오르는 길에 서 있는 트레이너 15명 모두에게 승리"
+        },
+        "zh-cn": {
+          "title": "冷面相迎",
+          "description": "击败拉纳基拉山登山路上的全部15名训练家。"
+        },
+        "zh-hant": {
+          "title": "冷面相迎",
+          "description": "擊敗拉納基拉山登山路上的全部15名訓練家。"
+        }
+      }
+    },
+    {
+      "id": 86,
+      "title": "Thin Air",
+      "description": "Reach the Pokémon League.",
+      "points": 5,
+      "trigger": "N:0xX33012818!=0.120._P:d0xR330138e0=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xR330138e0=0_0xR330138e0=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "희박한 공기",
+          "description": "포켓몬리그에 도착"
+        },
+        "zh-cn": {
+          "title": "空气稀薄",
+          "description": "到达宝可梦联盟。"
+        },
+        "zh-hant": {
+          "title": "空氣稀薄",
+          "description": "到達寶可夢聯盟。"
+        }
+      }
+    },
+    {
+      "id": 94,
+      "title": "Four Chairs",
+      "description": "Beat all of the Elite Four in one run at the Pokémon League.",
+      "points": 5,
+      "trigger": "N:0xX33012818!=0.120._P:d0x 33012f74>=4.1._0xX33012818!=0.120._0xH3301281c=33_d0x 33012f74<4_0x 33012f74>=4SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "네 개의 의자",
+          "description": "포켓몬리그에서 한 번의 도전으로 사천왕 전원에게 승리"
+        },
+        "zh-cn": {
+          "title": "四把椅子",
+          "description": "在宝可梦联盟的一次挑战中击败四天王全员。"
+        },
+        "zh-hant": {
+          "title": "四把椅子",
+          "description": "在寶可夢聯盟的一次挑戰中擊敗四天王全員。"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "title": "Island Challenge Completion",
+      "description": "Get the \"Island Challenge Completion\" stamp in your Trainer Passport.",
+      "points": 25,
+      "trigger": "N:0xX33012818!=0.120._P:d0xN33015215=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xN33015215=0_0xN33015215=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "섬 순례 클리어",
+          "description": "트레이너패스에 \"섬 순례 클리어 증표\" 스탬프 받기"
+        },
+        "zh-cn": {
+          "title": "诸岛巡礼",
+          "description": "取得训练家证上的“诸岛巡礼”图章。"
+        },
+        "zh-hant": {
+          "title": "諸島巡禮",
+          "description": "取得訓練家證上的「諸島巡禮」圖章。"
+        }
+      }
+    },
+    {
+      "id": 37,
+      "title": "For the Record",
+      "description": "Become Champion of Alola.",
+      "points": 25,
+      "trigger": "N:0xX33012818!=0.120._P:d0xQ330138cf=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xQ330138cf=0_0xQ330138cf=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "길이 남을 기록",
+          "description": "알로라의 챔피언 등극"
+        },
+        "zh-cn": {
+          "title": "载入史册",
+          "description": "成为阿罗拉的冠军。"
+        },
+        "zh-hant": {
+          "title": "載入史冊",
+          "description": "成為阿羅拉的冠軍。"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "title": "Beyond Evolution",
+      "description": "Become able to use Mega Evolution.",
+      "points": 10,
+      "trigger": "N:0xX33012818!=0.120._P:d0xM33012890=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xM33012890=0_0xM33012890=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "진화를 넘어서",
+          "description": "메가진화를 쓸 수 있게 되기"
+        },
+        "zh-cn": {
+          "title": "超越进化",
+          "description": "获得使用超级进化的能力。"
+        },
+        "zh-hant": {
+          "title": "超越進化",
+          "description": "獲得使用超級進化的能力。"
+        }
+      }
+    },
+    {
+      "id": 88,
+      "title": "A Hundred Strangers",
+      "description": "Register your 100th species as caught in the Pokédex.",
+      "points": 10,
+      "trigger": "A:d0xK33013d90_A:d0xK33013d91_A:d0xK33013d92_A:d0xK33013d93_A:d0xK33013d94_A:d0xK33013d95_A:d0xK33013d96_A:d0xK33013d97_A:d0xK33013d98_A:d0xK33013d99_A:d0xK33013d9a_A:d0xK33013d9b_A:d0xK33013d9c_A:d0xK33013d9d_A:d0xK33013d9e_A:d0xK33013d9f_A:d0xK33013da0_A:d0xK33013da1_A:d0xK33013da2_A:d0xK33013da3_A:d0xK33013da4_A:d0xK33013da5_A:d0xK33013da6_A:d0xK33013da7_A:d0xK33013da8_A:d0xK33013da9_A:d0xK33013daa_A:d0xK33013dab_A:d0xK33013dac_A:d0xK33013dad_A:d0xK33013dae_A:d0xK33013daf_A:d0xK33013db0_A:d0xK33013db1_A:d0xK33013db2_A:d0xK33013db3_A:d0xK33013db4_A:d0xK33013db5_A:d0xK33013db6_A:d0xK33013db7_A:d0xK33013db8_A:d0xK33013db9_A:d0xK33013dba_A:d0xK33013dbb_A:d0xK33013dbc_A:d0xK33013dbd_A:d0xK33013dbe_A:d0xK33013dbf_A:d0xK33013dc0_A:d0xK33013dc1_A:d0xK33013dc2_A:d0xK33013dc3_A:d0xK33013dc4_A:d0xK33013dc5_A:d0xK33013dc6_A:d0xK33013dc7_A:d0xK33013dc8_A:d0xK33013dc9_A:d0xK33013dca_A:d0xK33013dcb_A:d0xK33013dcc_A:d0xK33013dcd_A:d0xK33013dce_A:d0xK33013dcf_A:d0xK33013dd0_A:d0xK33013dd1_A:d0xK33013dd2_A:d0xK33013dd3_A:d0xK33013dd4_A:d0xK33013dd5_A:d0xK33013dd6_A:d0xK33013dd7_A:d0xK33013dd8_A:d0xK33013dd9_A:d0xK33013dda_A:d0xK33013ddb_A:d0xK33013ddc_A:d0xK33013ddd_A:d0xK33013dde_A:d0xK33013ddf_A:d0xK33013de0_A:d0xK33013de1_A:d0xK33013de2_A:d0xK33013de3_A:d0xK33013de4_A:d0xK33013de5_A:d0xK33013de6_A:d0xK33013de7_A:d0xK33013de8_A:d0xK33013de9_A:d0xK33013dea_A:d0xK33013deb_A:d0xK33013dec_A:d0xK33013ded_A:d0xK33013dee_A:d0xK33013def_A:d0xK33013df0_A:d0xK33013df1_A:d0xK33013df2_A:d0xK33013df3_K:d0xK33013df4_N:0xX33012818!=0.120._P:{recall}>=100.1._Q:0xX33012818!=0.120._Q:0xH3301281c=33_{recall}<100_A:0xK33013d90_A:0xK33013d91_A:0xK33013d92_A:0xK33013d93_A:0xK33013d94_A:0xK33013d95_A:0xK33013d96_A:0xK33013d97_A:0xK33013d98_A:0xK33013d99_A:0xK33013d9a_A:0xK33013d9b_A:0xK33013d9c_A:0xK33013d9d_A:0xK33013d9e_A:0xK33013d9f_A:0xK33013da0_A:0xK33013da1_A:0xK33013da2_A:0xK33013da3_A:0xK33013da4_A:0xK33013da5_A:0xK33013da6_A:0xK33013da7_A:0xK33013da8_A:0xK33013da9_A:0xK33013daa_A:0xK33013dab_A:0xK33013dac_A:0xK33013dad_A:0xK33013dae_A:0xK33013daf_A:0xK33013db0_A:0xK33013db1_A:0xK33013db2_A:0xK33013db3_A:0xK33013db4_A:0xK33013db5_A:0xK33013db6_A:0xK33013db7_A:0xK33013db8_A:0xK33013db9_A:0xK33013dba_A:0xK33013dbb_A:0xK33013dbc_A:0xK33013dbd_A:0xK33013dbe_A:0xK33013dbf_A:0xK33013dc0_A:0xK33013dc1_A:0xK33013dc2_A:0xK33013dc3_A:0xK33013dc4_A:0xK33013dc5_A:0xK33013dc6_A:0xK33013dc7_A:0xK33013dc8_A:0xK33013dc9_A:0xK33013dca_A:0xK33013dcb_A:0xK33013dcc_A:0xK33013dcd_A:0xK33013dce_A:0xK33013dcf_A:0xK33013dd0_A:0xK33013dd1_A:0xK33013dd2_A:0xK33013dd3_A:0xK33013dd4_A:0xK33013dd5_A:0xK33013dd6_A:0xK33013dd7_A:0xK33013dd8_A:0xK33013dd9_A:0xK33013dda_A:0xK33013ddb_A:0xK33013ddc_A:0xK33013ddd_A:0xK33013dde_A:0xK33013ddf_A:0xK33013de0_A:0xK33013de1_A:0xK33013de2_A:0xK33013de3_A:0xK33013de4_A:0xK33013de5_A:0xK33013de6_A:0xK33013de7_A:0xK33013de8_A:0xK33013de9_A:0xK33013dea_A:0xK33013deb_A:0xK33013dec_A:0xK33013ded_A:0xK33013dee_A:0xK33013def_A:0xK33013df0_A:0xK33013df1_A:0xK33013df2_A:0xK33013df3_M:0xK33013df4>=100SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "백 번의 첫 만남",
+          "description": "포켓몬 도감의 \"잡은 포켓몬\"에 100번째 종류 등록"
+        },
+        "zh-cn": {
+          "title": "百位陌生客",
+          "description": "在图鉴中登记第100种捕捉到的宝可梦。"
+        },
+        "zh-hant": {
+          "title": "百位陌生客",
+          "description": "在圖鑑中登錄第100種捕捉到的寶可夢。"
+        }
+      }
+    },
+    {
+      "id": 67,
+      "title": "Uninvited Guests",
+      "description": "After becoming Champion, see the new trouble at Aether Paradise through to its end.",
+      "points": 25,
+      "trigger": "N:0xX33012818!=0.120._P:d0xM33013909=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xM33013909=0_0xM33013909=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "불청객",
+          "description": "챔피언이 된 후, 에테르파라다이스에서 새로 벌어진 소동을 끝까지 지켜보기"
+        },
+        "zh-cn": {
+          "title": "不速之客",
+          "description": "成为冠军后，见证以太乐园的新风波直到最后。"
+        },
+        "zh-hant": {
+          "title": "不速之客",
+          "description": "成為冠軍後，見證乙太樂園的新風波直到最後。"
+        }
+      }
+    },
+    {
+      "id": 68,
+      "title": "Meet the Makers",
+      "description": "After becoming Champion, beat Morimoto in the GAME FREAK office in Heahea City and receive the Oval Charm.",
+      "points": 5,
+      "trigger": "N:0xX33012818!=0.120._P:d0xP330136f6=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xP330136f6=0_0xP330136f6=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "만든 사람들과의 만남",
+          "description": "챔피언이 된 후, 환대시티의 게임프리크 사무실에서 모리모토에게 승리하고 둥근부적 받기"
+        },
+        "zh-cn": {
+          "title": "拜见制作者",
+          "description": "成为冠军后，在慷待市的GAME FREAK办公室击败森本，并获得圆形护符。"
+        },
+        "zh-hant": {
+          "title": "拜見製作者",
+          "description": "成為冠軍後，在慷待市的GAME FREAK辦公室擊敗森本，並獲得圓形護符。"
+        }
+      }
+    },
+    {
+      "id": 71,
+      "title": "Pikachu on a Board",
+      "description": "Take first place at all four Mantine Surf beaches and receive the Pikachu that can surf in Heahea City.",
+      "points": 10,
+      "trigger": "N:0xX33012818!=0.120._P:d0xS33013714=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xS33013714=0_0xS33013714=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "파도 타는 피카츄",
+          "description": "만타인서핑을 할 수 있는 비치 4곳 모두에서 1위를 차지하고 환대시티에서 파도타기를 할 수 있는 피카츄 받기"
+        },
+        "zh-cn": {
+          "title": "冲浪板上的皮卡丘",
+          "description": "在全部四处巨翅飞鱼冲浪海滩夺得第一名，并在慷待市获得会冲浪的皮卡丘。"
+        },
+        "zh-hant": {
+          "title": "衝浪板上的皮卡丘",
+          "description": "在全部四處巨翅飛魚衝浪海灘奪得第一名，並在慷待市獲得會衝浪的皮卡丘。"
+        }
+      }
+    },
+    {
+      "id": 72,
+      "title": "Open Arms",
+      "description": "Receive five gifts from people: an Eevee Egg, a Porygon, an Aerodactyl, a Type: Null and a Poipole.",
+      "points": 10,
+      "trigger": "A:d0xR330136f5_A:d0xP3301370b_A:d0xR33013711_A:d0xM33013713_K:d0xS33013725_N:0xX33012818!=0.120._P:{recall}>=5.1._Q:0xX33012818!=0.120._Q:0xH3301281c=33_{recall}<5_A:0xR330136f5_A:0xP3301370b_A:0xR33013711_A:0xM33013713_M:0xS33013725>=5SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "두 팔 벌려 환영",
+          "description": "사람들에게 선물 5가지 받기: 이브이의 알, 폴리곤, 프테라, 타입:널, 베베놈"
+        },
+        "zh-cn": {
+          "title": "来者不拒",
+          "description": "获赠五份礼物：伊布的蛋、多边兽、化石翼龙、属性：空和毒贝比。"
+        },
+        "zh-hant": {
+          "title": "來者不拒",
+          "description": "獲贈五份禮物：伊布的蛋、多邊獸、化石翼龍、屬性：空和毒貝比。"
+        }
+      }
+    },
+    {
+      "id": 73,
+      "title": "Fair Trades",
+      "description": "Make the trades offered on Routes 2, 5 and 8, on Royal Avenue, in Tapu Village, in Seafolk Village and on Poni Gauntlet.",
+      "points": 10,
+      "trigger": "A:d0xM330136e9_A:d0xN330136e9_A:d0xO330136e9_A:d0xP330136e9_A:d0xQ330136e9_A:d0xR330136e9_K:d0xS330136e9_N:0xX33012818!=0.120._P:{recall}>=7.1._Q:0xX33012818!=0.120._Q:0xH3301281c=33_{recall}<7_A:0xM330136e9_A:0xN330136e9_A:0xO330136e9_A:0xP330136e9_A:0xQ330136e9_A:0xR330136e9_M:0xS330136e9>=7SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "공정한 교환",
+          "description": "2번도로, 5번도로, 8번도로, 로열 애버뉴, 카푸마을, 바다민족의 마을, 포니험로에서 제안받는 교환 모두 하기"
+        },
+        "zh-cn": {
+          "title": "公平交易",
+          "description": "完成2号、5号、8号道路、皇家大道、卡璞村、海洋居民之村和波尼险路的宝可梦交换。"
+        },
+        "zh-hant": {
+          "title": "公平交易",
+          "description": "完成2號、5號、8號道路、皇家大道、卡璞村、海洋居民之村和波尼險路的寶可夢交換。"
+        }
+      }
+    },
+    {
+      "id": 74,
+      "title": "Nobody Left Standing",
+      "description": "Beat the Trainer who waits until all others there have lost: on Route 12, Mount Hokulani, Ula'ula Meadow, the Poni Wilds and the Poni Plains.",
+      "points": 10,
+      "trigger": "A:d0xT33013707_A:d0xM33013707_A:d0xM33013708_A:d0xN33013708_K:d0xT33013706_N:0xX33012818!=0.120._P:{recall}>=5.1._Q:0xX33012818!=0.120._Q:0xH3301281c=33_{recall}<5_A:0xT33013707_A:0xM33013707_A:0xM33013708_A:0xN33013708_M:0xT33013706>=5SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "아무도 남지 않았다",
+          "description": "그곳의 다른 트레이너가 모두 질 때까지 기다리는 트레이너에게 승리: 12번도로, 호쿠라니큰산, 울라울라 화원, 포니들판, 포니광야에서 각각"
+        },
+        "zh-cn": {
+          "title": "一个不剩",
+          "description": "分别在12号道路、辉克拉尼山、乌拉乌拉花园、波尼原野和波尼旷野，击败等到当地其他训练家全部落败才应战的训练家。"
+        },
+        "zh-hant": {
+          "title": "一個不剩",
+          "description": "分別在12號道路、輝克拉尼山、烏拉烏拉花園、波尼原野和波尼曠野，擊敗等到當地其他訓練家全部落敗才應戰的訓練家。"
+        }
+      }
+    },
+    {
+      "id": 75,
+      "title": "Eight of a Kind",
+      "description": "After becoming Champion, talk to the megamart clerk on Royal Avenue and beat the eight Trainers who each use a different evolution of Eevee.",
+      "points": 10,
+      "trigger": "A:d0xQ3301370b_A:d0xR3301370b_A:d0xS3301370b_A:d0xT3301370b_A:d0xM3301370c_A:d0xN3301370c_A:d0xO3301370c_K:d0xP3301370c_N:0xX33012818!=0.120._P:{recall}>=8.1._Q:0xX33012818!=0.120._Q:0xH3301281c=33_{recall}<8_A:0xQ3301370b_A:0xR3301370b_A:0xS3301370b_A:0xT3301370b_A:0xM3301370c_A:0xN3301370c_A:0xO3301370c_M:0xP3301370c>=8SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "여덟 빛깔 진화",
+          "description": "챔피언이 된 후, 로열 애버뉴의 슈퍼・메가싸네 점원에게 말을 걸고, 이브이의 서로 다른 진화형을 쓰는 트레이너 8명에게 승리"
+        },
+        "zh-cn": {
+          "title": "一家八口",
+          "description": "成为冠军后，与皇家大道超值超市的店员交谈，并击败八名各使用一种不同伊布进化型的训练家。"
+        },
+        "zh-hant": {
+          "title": "一家八口",
+          "description": "成為冠軍後，與皇家大道超值超市的店員交談，並擊敗八名各使用一種不同伊布進化型的訓練家。"
+        }
+      }
+    },
+    {
+      "id": 76,
+      "title": "Not From Around Here",
+      "description": "Catch your first legendary Pokémon in Ultra Space.",
+      "points": 5,
+      "trigger": "A:d0xR330138e8_A:d0xS330138e8_A:d0xT330138e8_A:d0xN330138e9_A:d0xO330138e9_A:d0xP330138e9_A:d0xR330138e9_A:d0xT330138e9_A:d0xM330138ea_A:d0xN330138ea_A:d0xO330138ea_A:d0xP330138ea_A:d0xQ330138ea_A:d0xS330138ea_A:d0xM330138eb_A:d0xN330138eb_A:d0xO330138eb_A:d0xP330138eb_A:d0xR330138eb_A:d0xS330138eb_A:d0xT330138eb_A:d0xN330138ec_A:d0xO330138ec_A:d0xQ330138fc_A:d0xR330138fc_A:d0xS330138fc_A:d0xT330138fc_K:d0xN330138fd_N:0xX33012818!=0.120._P:{recall}>=1.1._0xX33012818!=0.120._0xH3301281c=33_{recall}<1_A:0xR330138e8_A:0xS330138e8_A:0xT330138e8_A:0xN330138e9_A:0xO330138e9_A:0xP330138e9_A:0xR330138e9_A:0xT330138e9_A:0xM330138ea_A:0xN330138ea_A:0xO330138ea_A:0xP330138ea_A:0xQ330138ea_A:0xS330138ea_A:0xM330138eb_A:0xN330138eb_A:0xO330138eb_A:0xP330138eb_A:0xR330138eb_A:0xS330138eb_A:0xT330138eb_A:0xN330138ec_A:0xO330138ec_A:0xQ330138fc_A:0xR330138fc_A:0xS330138fc_A:0xT330138fc_0xN330138fd>=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "이 세계 출신이 아닌",
+          "description": "울트라스페이스에서 처음으로 전설의 포켓몬 잡기"
+        },
+        "zh-cn": {
+          "title": "外来之客",
+          "description": "在究极空间捕捉第一只传说的宝可梦。"
+        },
+        "zh-hant": {
+          "title": "外來之客",
+          "description": "在究極空間捕捉第一隻傳說的寶可夢。"
+        }
+      }
+    },
+    {
+      "id": 91,
+      "title": "Stranger Than Most",
+      "description": "In Ultra Space, catch Nihilego, Xurkitree, Celesteela and Guzzlord.",
+      "points": 10,
+      "trigger": "A:d0xQ33013906_A:d0xR33013906_A:d0xS33013906_K:d0xP330136f5_N:0xX33012818!=0.120._P:{recall}>=4.1._Q:0xX33012818!=0.120._Q:0xH3301281c=33_{recall}<4_A:0xQ33013906_A:0xR33013906_A:0xS33013906_M:0xP330136f5>=4SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "유난히 낯선 존재",
+          "description": "울트라스페이스에서 텅비드, 전수목, 철화구야, 악식킹 모두 잡기"
+        },
+        "zh-cn": {
+          "title": "怪中之怪",
+          "description": "在究极空间捕捉虚吾伊德、电束木、铁火辉夜和恶食大王。"
+        },
+        "zh-hant": {
+          "title": "怪中之怪",
+          "description": "在究極空間捕捉虛吾伊德、電束木、鐵火輝夜和惡食大王。"
+        }
+      }
+    },
+    {
+      "id": 77,
+      "title": "Four Guardians",
+      "description": "Catch Tapu Koko, Tapu Lele, Tapu Bulu and Tapu Fini.",
+      "points": 10,
+      "trigger": "A:d0x 33013264_A:d0x 33013266_A:d0x 33013268_K:d0x 3301322c_N:0xX33012818!=0.120._P:{recall}>=16.1._0xX33012818!=0.120._0xH3301281c=33_{recall}<16_A:0x 33013264_A:0x 33013266_A:0x 33013268_0x 3301322c>=16SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "네 수호신",
+          "description": "카푸꼬꼬꼭, 카푸나비나, 카푸브루루, 카푸느지느 모두 잡기"
+        },
+        "zh-cn": {
+          "title": "四位守护神",
+          "description": "捕捉卡璞・鸣鸣、卡璞・蝶蝶、卡璞・哞哞和卡璞・鳍鳍。"
+        },
+        "zh-hant": {
+          "title": "四位守護神",
+          "description": "捕捉卡璞・鳴鳴、卡璞・蝶蝶、卡璞・哞哞和卡璞・鰭鰭。"
+        }
+      }
+    },
+    {
+      "id": 78,
+      "title": "Quiet Watcher",
+      "description": "Catch Zygarde in Resolution Cave.",
+      "points": 5,
+      "trigger": "N:0xX33012818!=0.120._P:d0x 330134ea>=3.1._0xX33012818!=0.120._0xH3301281c=33_d0x 330134ea<3_0x 330134ea>=3SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "조용한 감시자",
+          "description": "엔드케이브에서 지가르데 잡기"
+        },
+        "zh-cn": {
+          "title": "沉默的守望者",
+          "description": "在终结洞窟捕捉基格尔德。"
+        },
+        "zh-hant": {
+          "title": "沉默的守望者",
+          "description": "在終結洞窟捕捉基格爾德。"
+        }
+      }
+    },
+    {
+      "id": 79,
+      "title": "All the Giants",
+      "description": "Find all 100 Totem Stickers and receive the last totem-sized Pokémon for them.",
+      "points": 25,
+      "trigger": "N:0xX33012818!=0.120._P:d0x 330135ca>=6.1._Q:0xX33012818!=0.120._Q:0xH3301281c=33_d0x 330135ca<6_M:0x 330135ca>=6SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "거대한 녀석들 총집합",
+          "description": "주인실 100장을 모두 찾아, 주인 포켓몬처럼 큰 포켓몬 중 마지막 1마리 받기"
+        },
+        "zh-cn": {
+          "title": "巨物大集合",
+          "description": "找齐全部100张霸主贴纸，并用贴纸换得最后一只霸主大小的宝可梦。"
+        },
+        "zh-hant": {
+          "title": "巨物大集合",
+          "description": "找齊全部100張霸主貼紙，並用貼紙換得最後一隻霸主大小的寶可夢。"
+        }
+      }
+    },
+    {
+      "id": 17,
+      "title": "Poké Finder Pro",
+      "description": "Get the \"Poké Finder Pro\" stamp in your Trainer Passport.",
+      "points": 10,
+      "trigger": "N:0xX33012818!=0.120._P:d0xO33015216=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xO33015216=0_0xO33015216=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "포켓파인더 마스터",
+          "description": "트레이너패스에 \"포켓파인더 마스터 인정\" 스탬프 받기"
+        },
+        "zh-cn": {
+          "title": "宝可搜寻镜 大师认证",
+          "description": "取得训练家证上的“宝可搜寻镜 大师认证”图章。"
+        },
+        "zh-hant": {
+          "title": "寶可搜尋鏡 大師認證",
+          "description": "取得訓練家證上的「寶可搜尋鏡 大師認證」圖章。"
+        }
+      }
+    },
+    {
+      "id": 26,
+      "title": "Well Taught",
+      "description": "Get your 50th different TM.",
+      "points": 10,
+      "trigger": "A:d0xO330122f9_A:d0xO330122fd_A:d0xO33012301_A:d0xO33012305_A:d0xO33012309_A:d0xO3301230d_A:d0xO33012311_A:d0xO33012315_A:d0xO33012319_A:d0xO3301231d_A:d0xO33012321_A:d0xO33012325_A:d0xO33012329_A:d0xO3301232d_A:d0xO33012331_A:d0xO33012335_A:d0xO33012339_A:d0xO3301233d_A:d0xO33012341_A:d0xO33012345_A:d0xO33012349_A:d0xO3301234d_A:d0xO33012351_A:d0xO33012355_A:d0xO33012359_A:d0xO3301235d_A:d0xO33012361_A:d0xO33012365_A:d0xO33012369_A:d0xO3301236d_A:d0xO33012371_A:d0xO33012375_A:d0xO33012379_A:d0xO3301237d_A:d0xO33012381_A:d0xO33012385_A:d0xO33012389_A:d0xO3301238d_A:d0xO33012391_A:d0xO33012395_A:d0xO33012399_A:d0xO3301239d_A:d0xO330123a1_A:d0xO330123a5_A:d0xO330123a9_A:d0xO330123ad_A:d0xO330123b1_A:d0xO330123b5_A:d0xO330123b9_A:d0xO330123bd_A:d0xO330123c1_A:d0xO330123c5_A:d0xO330123c9_A:d0xO330123cd_A:d0xO330123d1_A:d0xO330123d5_A:d0xO330123d9_A:d0xO330123dd_A:d0xO330123e1_A:d0xO330123e5_A:d0xO330123e9_A:d0xO330123ed_A:d0xO330123f1_A:d0xO330123f5_A:d0xO330123f9_A:d0xO330123fd_A:d0xO33012401_A:d0xO33012405_A:d0xO33012409_A:d0xO3301240d_A:d0xO33012411_A:d0xO33012415_A:d0xO33012419_A:d0xO3301241d_A:d0xO33012421_A:d0xO33012425_A:d0xO33012429_A:d0xO3301242d_A:d0xO33012431_A:d0xO33012435_A:d0xO33012439_A:d0xO3301243d_A:d0xO33012441_A:d0xO33012445_A:d0xO33012449_A:d0xO3301244d_A:d0xO33012451_A:d0xO33012455_A:d0xO33012459_A:d0xO3301245d_A:d0xO33012461_A:d0xO33012465_A:d0xO33012469_A:d0xO3301246d_A:d0xO33012471_A:d0xO33012475_A:d0xO33012479_A:d0xO3301247d_A:d0xO33012481_A:d0xO33012485_A:d0xO33012489_A:d0xO3301248d_A:d0xO33012491_A:d0xO33012495_A:d0xO33012499_A:d0xO3301249d_A:d0xO330124a1_K:d0xO330124a5_N:0xX33012818!=0.120._P:{recall}>=50.1._Q:0xX33012818!=0.120._Q:0xH3301281c=33_{recall}<50_A:0xO330122f9_A:0xO330122fd_A:0xO33012301_A:0xO33012305_A:0xO33012309_A:0xO3301230d_A:0xO33012311_A:0xO33012315_A:0xO33012319_A:0xO3301231d_A:0xO33012321_A:0xO33012325_A:0xO33012329_A:0xO3301232d_A:0xO33012331_A:0xO33012335_A:0xO33012339_A:0xO3301233d_A:0xO33012341_A:0xO33012345_A:0xO33012349_A:0xO3301234d_A:0xO33012351_A:0xO33012355_A:0xO33012359_A:0xO3301235d_A:0xO33012361_A:0xO33012365_A:0xO33012369_A:0xO3301236d_A:0xO33012371_A:0xO33012375_A:0xO33012379_A:0xO3301237d_A:0xO33012381_A:0xO33012385_A:0xO33012389_A:0xO3301238d_A:0xO33012391_A:0xO33012395_A:0xO33012399_A:0xO3301239d_A:0xO330123a1_A:0xO330123a5_A:0xO330123a9_A:0xO330123ad_A:0xO330123b1_A:0xO330123b5_A:0xO330123b9_A:0xO330123bd_A:0xO330123c1_A:0xO330123c5_A:0xO330123c9_A:0xO330123cd_A:0xO330123d1_A:0xO330123d5_A:0xO330123d9_A:0xO330123dd_A:0xO330123e1_A:0xO330123e5_A:0xO330123e9_A:0xO330123ed_A:0xO330123f1_A:0xO330123f5_A:0xO330123f9_A:0xO330123fd_A:0xO33012401_A:0xO33012405_A:0xO33012409_A:0xO3301240d_A:0xO33012411_A:0xO33012415_A:0xO33012419_A:0xO3301241d_A:0xO33012421_A:0xO33012425_A:0xO33012429_A:0xO3301242d_A:0xO33012431_A:0xO33012435_A:0xO33012439_A:0xO3301243d_A:0xO33012441_A:0xO33012445_A:0xO33012449_A:0xO3301244d_A:0xO33012451_A:0xO33012455_A:0xO33012459_A:0xO3301245d_A:0xO33012461_A:0xO33012465_A:0xO33012469_A:0xO3301246d_A:0xO33012471_A:0xO33012475_A:0xO33012479_A:0xO3301247d_A:0xO33012481_A:0xO33012485_A:0xO33012489_A:0xO3301248d_A:0xO33012491_A:0xO33012495_A:0xO33012499_A:0xO3301249d_A:0xO330124a1_M:0xO330124a5>=50SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "잘 배운 제자",
+          "description": "50번째 종류의 기술머신 획득"
+        },
+        "zh-cn": {
+          "title": "学有所成",
+          "description": "获得第50种不同的招式学习器。"
+        },
+        "zh-hant": {
+          "title": "學有所成",
+          "description": "獲得第50種不同的招式學習器。"
+        }
+      }
+    },
+    {
+      "id": 23,
+      "title": "Eighteen Crystals",
+      "description": "Get your 18th different Z-Crystal.",
+      "points": 10,
+      "trigger": "A:d0xO330126a5_A:d0xO330126a9_A:d0xO330126ad_A:d0xO330126b1_A:d0xO330126b5_A:d0xO330126b9_A:d0xO330126bd_A:d0xO330126c1_A:d0xO330126c5_A:d0xO330126c9_A:d0xO330126cd_A:d0xO330126d1_A:d0xO330126d5_A:d0xO330126d9_A:d0xO330126dd_A:d0xO330126e1_A:d0xO330126e5_A:d0xO330126e9_A:d0xO330126ed_A:d0xO330126f1_A:d0xO330126f5_A:d0xO330126f9_A:d0xO330126fd_A:d0xO33012701_A:d0xO33012705_A:d0xO33012709_A:d0xO3301270d_A:d0xO33012711_A:d0xO33012715_A:d0xO33012719_A:d0xO3301271d_A:d0xO33012721_A:d0xO33012725_A:d0xO33012729_K:d0xO3301272d_N:0xX33012818!=0.120._P:{recall}>=18.1._Q:0xX33012818!=0.120._Q:0xH3301281c=33_{recall}<18_A:0xO330126a5_A:0xO330126a9_A:0xO330126ad_A:0xO330126b1_A:0xO330126b5_A:0xO330126b9_A:0xO330126bd_A:0xO330126c1_A:0xO330126c5_A:0xO330126c9_A:0xO330126cd_A:0xO330126d1_A:0xO330126d5_A:0xO330126d9_A:0xO330126dd_A:0xO330126e1_A:0xO330126e5_A:0xO330126e9_A:0xO330126ed_A:0xO330126f1_A:0xO330126f5_A:0xO330126f9_A:0xO330126fd_A:0xO33012701_A:0xO33012705_A:0xO33012709_A:0xO3301270d_A:0xO33012711_A:0xO33012715_A:0xO33012719_A:0xO3301271d_A:0xO33012721_A:0xO33012725_A:0xO33012729_M:0xO3301272d>=18SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "열여덟 개의 크리스탈",
+          "description": "18번째 종류의 Z크리스탈 획득"
+        },
+        "zh-cn": {
+          "title": "十八枚纯晶",
+          "description": "获得第18种不同的Z纯晶。"
+        },
+        "zh-hant": {
+          "title": "十八枚純晶",
+          "description": "獲得第18種不同的Z純晶。"
+        }
+      }
+    },
+    {
+      "id": 24,
+      "title": "Crystal Hoard",
+      "description": "Get your 25th different Z-Crystal.",
+      "points": 25,
+      "trigger": "A:d0xO330126a5_A:d0xO330126a9_A:d0xO330126ad_A:d0xO330126b1_A:d0xO330126b5_A:d0xO330126b9_A:d0xO330126bd_A:d0xO330126c1_A:d0xO330126c5_A:d0xO330126c9_A:d0xO330126cd_A:d0xO330126d1_A:d0xO330126d5_A:d0xO330126d9_A:d0xO330126dd_A:d0xO330126e1_A:d0xO330126e5_A:d0xO330126e9_A:d0xO330126ed_A:d0xO330126f1_A:d0xO330126f5_A:d0xO330126f9_A:d0xO330126fd_A:d0xO33012701_A:d0xO33012705_A:d0xO33012709_A:d0xO3301270d_A:d0xO33012711_A:d0xO33012715_A:d0xO33012719_A:d0xO3301271d_A:d0xO33012721_A:d0xO33012725_A:d0xO33012729_K:d0xO3301272d_N:0xX33012818!=0.120._P:{recall}>=25.1._Q:0xX33012818!=0.120._Q:0xH3301281c=33_{recall}<25_A:0xO330126a5_A:0xO330126a9_A:0xO330126ad_A:0xO330126b1_A:0xO330126b5_A:0xO330126b9_A:0xO330126bd_A:0xO330126c1_A:0xO330126c5_A:0xO330126c9_A:0xO330126cd_A:0xO330126d1_A:0xO330126d5_A:0xO330126d9_A:0xO330126dd_A:0xO330126e1_A:0xO330126e5_A:0xO330126e9_A:0xO330126ed_A:0xO330126f1_A:0xO330126f5_A:0xO330126f9_A:0xO330126fd_A:0xO33012701_A:0xO33012705_A:0xO33012709_A:0xO3301270d_A:0xO33012711_A:0xO33012715_A:0xO33012719_A:0xO3301271d_A:0xO33012721_A:0xO33012725_A:0xO33012729_M:0xO3301272d>=25SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "크리스탈 더미",
+          "description": "25번째 종류의 Z크리스탈 획득"
+        },
+        "zh-cn": {
+          "title": "纯晶宝库",
+          "description": "获得第25种不同的Z纯晶。"
+        },
+        "zh-hant": {
+          "title": "純晶寶庫",
+          "description": "獲得第25種不同的Z純晶。"
+        }
+      }
+    },
+    {
+      "id": 27,
+      "title": "Every Move",
+      "description": "Get the last of the 100 TMs.",
+      "points": 25,
+      "trigger": "A:d0xO330122f9_A:d0xO330122fd_A:d0xO33012301_A:d0xO33012305_A:d0xO33012309_A:d0xO3301230d_A:d0xO33012311_A:d0xO33012315_A:d0xO33012319_A:d0xO3301231d_A:d0xO33012321_A:d0xO33012325_A:d0xO33012329_A:d0xO3301232d_A:d0xO33012331_A:d0xO33012335_A:d0xO33012339_A:d0xO3301233d_A:d0xO33012341_A:d0xO33012345_A:d0xO33012349_A:d0xO3301234d_A:d0xO33012351_A:d0xO33012355_A:d0xO33012359_A:d0xO3301235d_A:d0xO33012361_A:d0xO33012365_A:d0xO33012369_A:d0xO3301236d_A:d0xO33012371_A:d0xO33012375_A:d0xO33012379_A:d0xO3301237d_A:d0xO33012381_A:d0xO33012385_A:d0xO33012389_A:d0xO3301238d_A:d0xO33012391_A:d0xO33012395_A:d0xO33012399_A:d0xO3301239d_A:d0xO330123a1_A:d0xO330123a5_A:d0xO330123a9_A:d0xO330123ad_A:d0xO330123b1_A:d0xO330123b5_A:d0xO330123b9_A:d0xO330123bd_A:d0xO330123c1_A:d0xO330123c5_A:d0xO330123c9_A:d0xO330123cd_A:d0xO330123d1_A:d0xO330123d5_A:d0xO330123d9_A:d0xO330123dd_A:d0xO330123e1_A:d0xO330123e5_A:d0xO330123e9_A:d0xO330123ed_A:d0xO330123f1_A:d0xO330123f5_A:d0xO330123f9_A:d0xO330123fd_A:d0xO33012401_A:d0xO33012405_A:d0xO33012409_A:d0xO3301240d_A:d0xO33012411_A:d0xO33012415_A:d0xO33012419_A:d0xO3301241d_A:d0xO33012421_A:d0xO33012425_A:d0xO33012429_A:d0xO3301242d_A:d0xO33012431_A:d0xO33012435_A:d0xO33012439_A:d0xO3301243d_A:d0xO33012441_A:d0xO33012445_A:d0xO33012449_A:d0xO3301244d_A:d0xO33012451_A:d0xO33012455_A:d0xO33012459_A:d0xO3301245d_A:d0xO33012461_A:d0xO33012465_A:d0xO33012469_A:d0xO3301246d_A:d0xO33012471_A:d0xO33012475_A:d0xO33012479_A:d0xO3301247d_A:d0xO33012481_A:d0xO33012485_A:d0xO33012489_A:d0xO3301248d_A:d0xO33012491_A:d0xO33012495_A:d0xO33012499_A:d0xO3301249d_A:d0xO330124a1_K:d0xO330124a5_N:0xX33012818!=0.120._P:{recall}>=100.1._Q:0xX33012818!=0.120._Q:0xH3301281c=33_{recall}<100_A:0xO330122f9_A:0xO330122fd_A:0xO33012301_A:0xO33012305_A:0xO33012309_A:0xO3301230d_A:0xO33012311_A:0xO33012315_A:0xO33012319_A:0xO3301231d_A:0xO33012321_A:0xO33012325_A:0xO33012329_A:0xO3301232d_A:0xO33012331_A:0xO33012335_A:0xO33012339_A:0xO3301233d_A:0xO33012341_A:0xO33012345_A:0xO33012349_A:0xO3301234d_A:0xO33012351_A:0xO33012355_A:0xO33012359_A:0xO3301235d_A:0xO33012361_A:0xO33012365_A:0xO33012369_A:0xO3301236d_A:0xO33012371_A:0xO33012375_A:0xO33012379_A:0xO3301237d_A:0xO33012381_A:0xO33012385_A:0xO33012389_A:0xO3301238d_A:0xO33012391_A:0xO33012395_A:0xO33012399_A:0xO3301239d_A:0xO330123a1_A:0xO330123a5_A:0xO330123a9_A:0xO330123ad_A:0xO330123b1_A:0xO330123b5_A:0xO330123b9_A:0xO330123bd_A:0xO330123c1_A:0xO330123c5_A:0xO330123c9_A:0xO330123cd_A:0xO330123d1_A:0xO330123d5_A:0xO330123d9_A:0xO330123dd_A:0xO330123e1_A:0xO330123e5_A:0xO330123e9_A:0xO330123ed_A:0xO330123f1_A:0xO330123f5_A:0xO330123f9_A:0xO330123fd_A:0xO33012401_A:0xO33012405_A:0xO33012409_A:0xO3301240d_A:0xO33012411_A:0xO33012415_A:0xO33012419_A:0xO3301241d_A:0xO33012421_A:0xO33012425_A:0xO33012429_A:0xO3301242d_A:0xO33012431_A:0xO33012435_A:0xO33012439_A:0xO3301243d_A:0xO33012441_A:0xO33012445_A:0xO33012449_A:0xO3301244d_A:0xO33012451_A:0xO33012455_A:0xO33012459_A:0xO3301245d_A:0xO33012461_A:0xO33012465_A:0xO33012469_A:0xO3301246d_A:0xO33012471_A:0xO33012475_A:0xO33012479_A:0xO3301247d_A:0xO33012481_A:0xO33012485_A:0xO33012489_A:0xO3301248d_A:0xO33012491_A:0xO33012495_A:0xO33012499_A:0xO3301249d_A:0xO330124a1_M:0xO330124a5>=100SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "모든 기술",
+          "description": "기술머신 100종류 중 마지막 기술머신 획득"
+        },
+        "zh-cn": {
+          "title": "招式大全",
+          "description": "获得全部100种招式学习器中的最后一种。"
+        },
+        "zh-hant": {
+          "title": "招式大全",
+          "description": "獲得全部100種招式學習器中的最後一種。"
+        }
+      }
+    },
+    {
+      "id": 31,
+      "title": "All the Room",
+      "description": "Get all 32 Boxes in the PC.",
+      "points": 10,
+      "trigger": "N:0xX33012818!=0.120._P:d0xH33015aa5>=32.1._Q:0xX33012818!=0.120._Q:0xH3301281c=33_d0xH33015aa5<32_M:0xH33015aa5>=32SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "공간은 이걸로 전부",
+          "description": "PC의 박스 32개 모두 획득"
+        },
+        "zh-cn": {
+          "title": "空间全开",
+          "description": "获得电脑中的全部32个盒子。"
+        },
+        "zh-hant": {
+          "title": "空間全開",
+          "description": "獲得電腦中的全部32個盒子。"
+        }
+      }
+    },
+    {
+      "id": 19,
+      "title": "Millionaire",
+      "description": "Reach 1,000,000 Poké Dollars.",
+      "points": 10,
+      "trigger": "N:0xX33012818!=0.120._P:d0xX33015210>=1000000.1._Q:0xX33012818!=0.120._Q:0xH3301281c=33_d0xX33015210<1000000_M:0xX33015210>=1000000SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "백만장자",
+          "description": "소지금 1,000,000원 달성"
+        },
+        "zh-cn": {
+          "title": "百万富翁",
+          "description": "持有金额达到1,000,000元。"
+        },
+        "zh-hant": {
+          "title": "百萬富翁",
+          "description": "持有金額達到1,000,000元。"
+        }
+      }
     },
     {
       "id": 34,
       "title": "Rich",
-      "description": "Hold 9,999,999 Poké Dollars.",
+      "description": "Reach 9,999,999 Poké Dollars.",
       "points": 25,
-      "trigger": "I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_Q:0xH00000ef4=33_I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_M:0xX000038e8>=9999999"
+      "trigger": "N:0xX33012818!=0.120._P:d0xX33015210>=9999999.1._Q:0xX33012818!=0.120._Q:0xH3301281c=33_d0xX33015210<9999999_M:0xX33015210>=9999999SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "대부호",
+          "description": "소지금 9,999,999원 달성"
+        },
+        "zh-cn": {
+          "title": "富可敌国",
+          "description": "持有金额达到9,999,999元。"
+        },
+        "zh-hant": {
+          "title": "富可敵國",
+          "description": "持有金額達到9,999,999元。"
+        }
+      }
+    },
+    {
+      "id": 20,
+      "title": "Battle Points",
+      "description": "Reach 100 BP.",
+      "points": 10,
+      "trigger": "N:0xX33012818!=0.120._P:d0xX33015328>=100.1._Q:0xX33012818!=0.120._Q:0xH3301281c=33_d0xX33015328<100_M:0xX33015328>=100SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "배틀포인트",
+          "description": "100BP 달성"
+        },
+        "zh-cn": {
+          "title": "对战点数",
+          "description": "持有的BP达到100。"
+        },
+        "zh-hant": {
+          "title": "對戰點數",
+          "description": "持有的BP達到100。"
+        }
+      }
     },
     {
       "id": 35,
       "title": "Battle Veteran",
-      "description": "Hold 1,000 BP.",
+      "description": "Reach 1,000 BP.",
       "points": 25,
-      "trigger": "I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_Q:0xH00000ef4=33_I:0xX0066f3dc_I:0xX0000001c_I:0xX00000024_I:0xX00000004_M:0xX00003a00>=1000"
+      "trigger": "N:0xX33012818!=0.120._P:d0xX33015328>=1000.1._Q:0xX33012818!=0.120._Q:0xH3301281c=33_d0xX33015328<1000_M:0xX33015328>=1000SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "백전노장",
+          "description": "1,000BP 달성"
+        },
+        "zh-cn": {
+          "title": "身经百战",
+          "description": "持有的BP达到1,000。"
+        },
+        "zh-hant": {
+          "title": "身經百戰",
+          "description": "持有的BP達到1,000。"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "title": "Melemele Pokédex Completion",
+      "description": "Get the \"Melemele Pokédex Completion\" stamp in your Trainer Passport.",
+      "points": 25,
+      "trigger": "N:0xX33012818!=0.120._P:d0xO33015215=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xO33015215=0_0xO33015215=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "멜레멜레도감 컴플리트",
+          "description": "트레이너패스에 \"멜레멜레도감 컴플리트\" 스탬프 받기"
+        },
+        "zh-cn": {
+          "title": "美乐美乐图鉴",
+          "description": "取得训练家证上的“美乐美乐图鉴”图章。"
+        },
+        "zh-hant": {
+          "title": "美樂美樂圖鑑",
+          "description": "取得訓練家證上的「美樂美樂圖鑑」圖章。"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "title": "Akala Pokédex Completion",
+      "description": "Get the \"Akala Pokédex Completion\" stamp in your Trainer Passport.",
+      "points": 25,
+      "trigger": "N:0xX33012818!=0.120._P:d0xP33015215=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xP33015215=0_0xP33015215=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "아칼라도감 컴플리트",
+          "description": "트레이너패스에 \"아칼라도감 컴플리트\" 스탬프 받기"
+        },
+        "zh-cn": {
+          "title": "阿卡拉图鉴",
+          "description": "取得训练家证上的“阿卡拉图鉴”图章。"
+        },
+        "zh-hant": {
+          "title": "阿卡拉圖鑑",
+          "description": "取得訓練家證上的「阿卡拉圖鑑」圖章。"
+        }
+      }
+    },
+    {
+      "id": 11,
+      "title": "Ula'ula Pokédex Completion",
+      "description": "Get the \"Ula'ula Pokédex Completion\" stamp in your Trainer Passport.",
+      "points": 25,
+      "trigger": "N:0xX33012818!=0.120._P:d0xQ33015215=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xQ33015215=0_0xQ33015215=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "울라울라도감 컴플리트",
+          "description": "트레이너패스에 \"울라울라도감 컴플리트\" 스탬프 받기"
+        },
+        "zh-cn": {
+          "title": "乌拉乌拉图鉴",
+          "description": "取得训练家证上的“乌拉乌拉图鉴”图章。"
+        },
+        "zh-hant": {
+          "title": "烏拉烏拉圖鑑",
+          "description": "取得訓練家證上的「烏拉烏拉圖鑑」圖章。"
+        }
+      }
+    },
+    {
+      "id": 12,
+      "title": "Poni Pokédex Completion",
+      "description": "Get the \"Poni Pokédex Completion\" stamp in your Trainer Passport.",
+      "points": 25,
+      "trigger": "N:0xX33012818!=0.120._P:d0xR33015215=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xR33015215=0_0xR33015215=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "포니도감 컴플리트",
+          "description": "트레이너패스에 \"포니도감 컴플리트\" 스탬프 받기"
+        },
+        "zh-cn": {
+          "title": "波尼图鉴",
+          "description": "取得训练家证上的“波尼图鉴”图章。"
+        },
+        "zh-hant": {
+          "title": "波尼圖鑑",
+          "description": "取得訓練家證上的「波尼圖鑑」圖章。"
+        }
+      }
+    },
+    {
+      "id": 13,
+      "title": "Alola Pokédex Completion",
+      "description": "Get the \"Alola Pokédex Completion\" stamp in your Trainer Passport.",
+      "points": 50,
+      "trigger": "N:0xX33012818!=0.120._P:d0xS33015215=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xS33015215=0_0xS33015215=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "알로라도감 컴플리트",
+          "description": "트레이너패스에 \"알로라도감 컴플리트\" 스탬프 받기"
+        },
+        "zh-cn": {
+          "title": "阿罗拉图鉴",
+          "description": "取得训练家证上的“阿罗拉图鉴”图章。"
+        },
+        "zh-hant": {
+          "title": "阿羅拉圖鑑",
+          "description": "取得訓練家證上的「阿羅拉圖鑑」圖章。"
+        }
+      }
+    },
+    {
+      "id": 14,
+      "title": "50 Consecutive Single Battle Wins",
+      "description": "Get the \"50 Consecutive Single Battle Wins\" stamp in your Trainer Passport.",
+      "points": 25,
+      "trigger": "N:0xX33012818!=0.120._P:d0xT33015215=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xT33015215=0_0xT33015215=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "50연승 싱글 달성",
+          "description": "트레이너패스에 \"50연승 싱글 달성\" 스탬프 받기"
+        },
+        "zh-cn": {
+          "title": "单打对战50连胜",
+          "description": "取得训练家证上单打对战的“50连胜”图章。"
+        },
+        "zh-hant": {
+          "title": "單打對戰50連勝",
+          "description": "取得訓練家證上單打對戰的「50連勝」圖章。"
+        }
+      }
+    },
+    {
+      "id": 15,
+      "title": "50 Consecutive Double Battle Wins",
+      "description": "Get the \"50 Consecutive Double Battle Wins\" stamp in your Trainer Passport.",
+      "points": 25,
+      "trigger": "N:0xX33012818!=0.120._P:d0xM33015216=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xM33015216=0_0xM33015216=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "50연승 더블 달성",
+          "description": "트레이너패스에 \"50연승 더블 달성\" 스탬프 받기"
+        },
+        "zh-cn": {
+          "title": "双打对战50连胜",
+          "description": "取得训练家证上双打对战的“50连胜”图章。"
+        },
+        "zh-hant": {
+          "title": "雙打對戰50連勝",
+          "description": "取得訓練家證上雙打對戰的「50連勝」圖章。"
+        }
+      }
+    },
+    {
+      "id": 16,
+      "title": "50 Consecutive Multi Battle Wins",
+      "description": "Get the \"50 Consecutive Multi Battle Wins\" stamp in your Trainer Passport.",
+      "points": 25,
+      "trigger": "N:0xX33012818!=0.120._P:d0xN33015216=1.1._0xX33012818!=0.120._0xH3301281c=33_d0xN33015216=0_0xN33015216=1SR:0xX33012818!=d0xX33012818",
+      "translations": {
+        "ko": {
+          "title": "50연승 멀티 달성",
+          "description": "트레이너패스에 \"50연승 멀티 달성\" 스탬프 받기"
+        },
+        "zh-cn": {
+          "title": "多人对战50连胜",
+          "description": "取得训练家证上多人对战的“50连胜”图章。"
+        },
+        "zh-hant": {
+          "title": "多人對戰50連勝",
+          "description": "取得訓練家證上多人對戰的「50連勝」圖章。"
+        }
+      }
     }
   ]
 }

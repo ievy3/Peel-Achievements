@@ -1,0 +1,1692 @@
+{
+  "format": 1,
+  "title_id": "0004000000055E00",
+  "title": "Pokémon Y",
+  "revision": 4,
+  "authors": [
+    "ievy3"
+  ],
+  "achievements": [
+    {
+      "id": 1,
+      "title": "Page One",
+      "description": "Receive the Pokédex.",
+      "points": 1,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0xO08c7a802=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xO08c7a802=0_0xO08c7a802=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "첫 페이지",
+          "description": "포켓몬 도감 받기"
+        },
+        "zh-cn": {
+          "title": "第一页",
+          "description": "获得宝可梦图鉴。"
+        },
+        "zh-hant": {
+          "title": "第一頁",
+          "description": "獲得寶可夢圖鑑。"
+        }
+      }
+    },
+    {
+      "id": 23,
+      "title": "Opening Match",
+      "description": "Finish your first Trainer battle, against Shauna in Aquacorde Town.",
+      "points": 1,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a4b0>=3.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a4b0<3_0x 08c7a4b0>=3SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "개막전",
+          "description": "수미마을에서 사나를 상대로 첫 트레이너 배틀 마치기"
+        },
+        "zh-cn": {
+          "title": "揭幕战",
+          "description": "在美川镇与莎娜打完第一场训练家对战。"
+        },
+        "zh-hant": {
+          "title": "揭幕戰",
+          "description": "在美川鎮與莎娜打完第一場訓練家對戰。"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "title": "On the House",
+      "description": "Take the Potion from the man in the apron who walks about outside the shop in Aquacorde Town.",
+      "points": 1,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0xQ08c7a6cc=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xQ08c7a6cc=0_0xQ08c7a6cc=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "공짜라서 더 좋은",
+          "description": "수미마을의 가게 밖을 돌아다니는 앞치마 차림의 남자에게 상처약 받기"
+        },
+        "zh-cn": {
+          "title": "本店请客",
+          "description": "从美川镇商店外来回走动的围裙男子那里拿到伤药。"
+        },
+        "zh-hant": {
+          "title": "本店招待",
+          "description": "從美川鎮商店外來回走動的圍裙男子那裡拿到傷藥。"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "title": "Lesson Learned",
+      "description": "See the lesson on catching Pokémon on Route 2 to its end.",
+      "points": 1,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a4b2>=2.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a4b2<2_0x 08c7a4b2>=2SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "수업 끝!",
+          "description": "2번도로에서 포켓몬 잡는 법 설명을 끝까지 보기"
+        },
+        "zh-cn": {
+          "title": "受教了",
+          "description": "在2号道路把捕捉宝可梦的教学看到最后。"
+        },
+        "zh-hant": {
+          "title": "受教了",
+          "description": "在2號道路把捕捉寶可夢的教學看到最後。"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "title": "One to Spare",
+      "description": "Catch up with your neighbor at the far end of Santalune Forest and take the free Poké Ball, before you leave for Route 3.",
+      "points": 1,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0xT08c7a6d2=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xT08c7a6d2=0_0xT08c7a6d2=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "missable": true,
+      "translations": {
+        "ko": {
+          "title": "하나 더 챙겨 둬",
+          "description": "3번도로로 나가기 전에, 백단숲의 반대편 끝에서 이웃을 따라잡아 몬스터볼을 공짜로 받기"
+        },
+        "zh-cn": {
+          "title": "多出来的一颗",
+          "description": "在离开白檀森林前往3号道路之前，在森林尽头追上邻居，收下免费的精灵球。"
+        },
+        "zh-hant": {
+          "title": "多出來的一顆",
+          "description": "在離開白檀森林前往3號道路之前，在森林盡頭追上鄰居，收下免費的精靈球。"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "title": "Wheels on Your Feet",
+      "description": "Get the Roller Skates in Santalune City.",
+      "points": 2,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0xR08c7a802=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xR08c7a802=0_0xR08c7a802=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "발에 달린 바퀴",
+          "description": "백단시티에서 롤러스케이트 받기"
+        },
+        "zh-cn": {
+          "title": "脚下生轮",
+          "description": "在白檀市获得轮滑鞋。"
+        },
+        "zh-hant": {
+          "title": "腳下生輪",
+          "description": "在白檀市獲得溜冰鞋。"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "title": "Bird in the Hand",
+      "description": "Trade a Bunnelby for a Farfetch'd in Santalune City.",
+      "points": 3,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0xO08c7a6ed=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xO08c7a6ed=0_0xO08c7a6ed=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "손안의 새 한 마리",
+          "description": "백단시티에서 파르빗을 파오리와 교환"
+        },
+        "zh-cn": {
+          "title": "一鸟在手",
+          "description": "在白檀市用掘掘兔换来大葱鸭。"
+        },
+        "zh-hant": {
+          "title": "一鳥在手",
+          "description": "在白檀市用掘掘兔換來大蔥鴨。"
+        }
+      }
+    },
+    {
+      "id": 24,
+      "title": "Window Shopping",
+      "description": "Walk into a clothes shop for the first time.",
+      "points": 1,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0xO08c7a6e6=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xO08c7a6e6=0_0xO08c7a6e6=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "아이쇼핑",
+          "description": "처음으로 부티크에 들어가기"
+        },
+        "zh-cn": {
+          "title": "只看不买",
+          "description": "第一次走进服装店。"
+        },
+        "zh-hant": {
+          "title": "只逛不買",
+          "description": "第一次走進服飾店。"
+        }
+      }
+    },
+    {
+      "id": 25,
+      "title": "Fresh Grass, Fresh Faces",
+      "description": "Beat every Trainer waiting on Routes 2, 3 and 22 and in Santalune Forest: 14 battles. The two below the waterfall on Route 22 do not count.",
+      "points": 5,
+      "trigger": "A:d0xN08c7a796_A:d0xR08c7a797_A:d0xM08c7a798_A:d0xP08c7a798_A:d0xR08c7a798_A:d0xO08c7a797_A:d0xP08c7a797_A:d0xS08c7a797_A:d0xN08c7a798_A:d0xT08c7a798_A:d0xN08c7a799_A:d0xT08c7a791_A:d0xM08c7a796_K:d0xN08c7a797_N:0xX08c79c2c!=0.120._P:{recall}>=14.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<14_A:0xN08c7a796_A:0xR08c7a797_A:0xM08c7a798_A:0xP08c7a798_A:0xR08c7a798_A:0xO08c7a797_A:0xP08c7a797_A:0xS08c7a797_A:0xN08c7a798_A:0xT08c7a798_A:0xN08c7a799_A:0xT08c7a791_A:0xM08c7a796_M:0xN08c7a797>=14SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "새 풀숲, 새 얼굴",
+          "description": "2번도로, 3번도로, 22번도로, 백단숲에서 기다리는 모든 트레이너에게 승리: 배틀 14회. 22번도로 폭포 아래의 두 명은 포함되지 않습니다."
+        },
+        "zh-cn": {
+          "title": "青草地，新面孔",
+          "description": "击败在2号、3号、22号道路和白檀森林等候的所有训练家，共14场对战。22号道路瀑布下方的2人不计入。"
+        },
+        "zh-hant": {
+          "title": "青草地，新面孔",
+          "description": "擊敗在2號、3號、22號道路和白檀森林等候的所有訓練家，共14場對戰。22號道路瀑布下方的2人不計入。"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "title": "First Badge",
+      "description": "Earn your first Gym Badge.",
+      "points": 5,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0xK08c6a6a0>=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xK08c6a6a0<1_0xK08c6a6a0>=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "첫 번째 배지",
+          "description": "첫 번째 체육관 배지 획득"
+        },
+        "zh-cn": {
+          "title": "第一枚徽章",
+          "description": "获得第1枚道馆徽章。"
+        },
+        "zh-hant": {
+          "title": "第一枚徽章",
+          "description": "獲得第1枚道館徽章。"
+        }
+      }
+    },
+    {
+      "id": 18,
+      "title": "Good Start",
+      "description": "Catch your 10th Pokémon.",
+      "points": 2,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0xX08c82ab0>=10.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_d0xX08c82ab0<10_M:0xX08c82ab0>=10SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "순조로운 출발",
+          "description": "10번째 포켓몬 잡기"
+        },
+        "zh-cn": {
+          "title": "好的开始",
+          "description": "捕捉到第10只宝可梦。"
+        },
+        "zh-hant": {
+          "title": "好的開始",
+          "description": "捕捉到第10隻寶可夢。"
+        }
+      }
+    },
+    {
+      "id": 27,
+      "title": "Bright Lights",
+      "description": "Reach Lumiose City for the first time.",
+      "points": 2,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a4fa>=2.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a4fa<2_0x 08c7a4fa>=2SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "눈부신 대도시",
+          "description": "처음으로 미르시티에 도착"
+        },
+        "zh-cn": {
+          "title": "华灯璀璨",
+          "description": "第一次到达密阿雷市。"
+        },
+        "zh-hant": {
+          "title": "華燈璀璨",
+          "description": "第一次到達密阿雷市。"
+        }
+      }
+    },
+    {
+      "id": 16,
+      "title": "One More Partner",
+      "description": "Choose a second partner Pokémon from Professor Sycamore in Lumiose City.",
+      "points": 3,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0xT08c7a6df=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xT08c7a6df=0_0xT08c7a6df=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "또 하나의 파트너",
+          "description": "미르시티에서 플라타느박사에게 두 번째 파트너 포켓몬을 골라 받기"
+        },
+        "zh-cn": {
+          "title": "再添一位伙伴",
+          "description": "在密阿雷市从布拉塔诺博士那里选择第二只伙伴宝可梦。"
+        },
+        "zh-hant": {
+          "title": "再添一位夥伴",
+          "description": "在密阿雷市從布拉塔諾博士那裡選擇第二隻夥伴寶可夢。"
+        }
+      }
+    },
+    {
+      "id": 28,
+      "title": "On Camera",
+      "description": "Make your first PR video at the studio on South Boulevard in Lumiose City.",
+      "points": 1,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a554>=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a554<1_0x 08c7a554>=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "카메라 앞에서",
+          "description": "미르시티 사우스사이드 스트리트의 스튜디오에서 첫 트레이너 프로모션 비디오 만들기"
+        },
+        "zh-cn": {
+          "title": "镜头之前",
+          "description": "在密阿雷市南侧大道的摄影棚制作第一支训练家宣传片。"
+        },
+        "zh-hant": {
+          "title": "鏡頭之前",
+          "description": "在密阿雷市南側大道的攝影棚製作第一支訓練家宣傳片。"
+        }
+      }
+    },
+    {
+      "id": 29,
+      "title": "Shake on It",
+      "description": "Meet Mr. Bonding at the gate to Route 5 and get your first O-Powers.",
+      "points": 1,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a56e>=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a56e<1_0x 08c7a56e>=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "악수로 맺은 유대",
+          "description": "5번도로로 가는 게이트에서 유대아저씨를 만나 첫 O파워 받기"
+        },
+        "zh-cn": {
+          "title": "握手为盟",
+          "description": "在通往5号道路的闸口遇见牵绊大叔，获得最初的O能量。"
+        },
+        "zh-hant": {
+          "title": "握手為盟",
+          "description": "在通往5號道路的入口遇見牽絆大叔，獲得最初的O能量。"
+        }
+      }
+    },
+    {
+      "id": 31,
+      "title": "The Man Behind the Boxes",
+      "description": "Meet the man who looks after everybody's Pokémon boxes, in Camphrier Town.",
+      "points": 1,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0xO08c7a805=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xO08c7a805=0_0xO08c7a805=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "박스 뒤의 그 사람",
+          "description": "고목내마을에서 모두의 포켓몬 박스를 관리하는 남자 만나기"
+        },
+        "zh-cn": {
+          "title": "盒子背后的男人",
+          "description": "在古木镇遇见管理大家宝可梦盒子的男子。"
+        },
+        "zh-hant": {
+          "title": "盒子背後的男人",
+          "description": "在古木鎮遇見管理大家寶可夢盒子的男子。"
+        }
+      }
+    },
+    {
+      "id": 32,
+      "title": "Lost in the Hedges",
+      "description": "Corner the runaway Furfrou in the gardens of Parfum Palace.",
+      "points": 3,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a4c4>=5.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a4c4<5_0x 08c7a4c4>=5SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "미로 정원의 술래잡기",
+          "description": "파르팽 궁전의 정원에서 도망친 트리미앙을 막다른 곳으로 몰아넣기"
+        },
+        "zh-cn": {
+          "title": "迷失树篱间",
+          "description": "在巴尔法姆香殿的庭园里堵住逃跑的多丽米亚。"
+        },
+        "zh-hant": {
+          "title": "迷失樹籬間",
+          "description": "在香水宮殿的庭園裡堵住逃跑的多麗米亞。"
+        }
+      }
+    },
+    {
+      "id": 75,
+      "title": "Royal Leftovers",
+      "description": "Pick up all 7 item balls in Parfum Palace and its gardens.",
+      "points": 3,
+      "trigger": "A:d0xN08c7a763_A:d0xS08c7a771_A:d0xT08c7a771_A:d0xM08c7a772_A:d0xT08c7a772_A:d0xM08c7a773_K:d0xT08c7a774_N:0xX08c79c2c!=0.120._P:{recall}>=7.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<7_A:0xN08c7a763_A:0xS08c7a771_A:0xT08c7a771_A:0xM08c7a772_A:0xT08c7a772_A:0xM08c7a773_M:0xT08c7a774>=7SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "왕실의 분실물",
+          "description": "파르팽 궁전과 그 정원에 있는 아이템볼 7개 모두 줍기"
+        },
+        "zh-cn": {
+          "title": "王室遗珠",
+          "description": "捡起巴尔法姆香殿及其庭园里的全部7个道具球。"
+        },
+        "zh-hant": {
+          "title": "王室遺珠",
+          "description": "撿起香水宮殿及其庭園裡的全部7個道具球。"
+        }
+      }
+    },
+    {
+      "id": 30,
+      "title": "Mind the Skaters",
+      "description": "Beat every Trainer waiting on Routes 4 and 5: 17 battles.",
+      "points": 5,
+      "trigger": "A:d0xQ08c7a798_A:d0xS08c7a798_A:d0xT08c7a799_A:d0xM08c7a79a_A:d0xO08c7a79a_A:d0xP08c7a79a_A:d0xQ08c7a79a_A:d0xT08c7a7ca_A:d0xM08c7a7cb_A:d0xR08c7a796_A:d0xS08c7a796_A:d0xM08c7a799_A:d0xN08c7a79c_A:d0xQ08c7a79c_A:d0xM08c7a7a6_A:d0xN08c7a7a6_K:d0xT08c7a7dc_N:0xX08c79c2c!=0.120._P:{recall}>=17.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<17_A:0xQ08c7a798_A:0xS08c7a798_A:0xT08c7a799_A:0xM08c7a79a_A:0xO08c7a79a_A:0xP08c7a79a_A:0xQ08c7a79a_A:0xT08c7a7ca_A:0xM08c7a7cb_A:0xR08c7a796_A:0xS08c7a796_A:0xM08c7a799_A:0xN08c7a79c_A:0xQ08c7a79c_A:0xM08c7a7a6_A:0xN08c7a7a6_M:0xT08c7a7dc>=17SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "스케이터 주의",
+          "description": "4번도로와 5번도로에서 기다리는 모든 트레이너에게 승리: 배틀 17회"
+        },
+        "zh-cn": {
+          "title": "小心轮滑客",
+          "description": "击败在4号和5号道路等候的所有训练家，共17场对战。"
+        },
+        "zh-hant": {
+          "title": "小心溜冰客",
+          "description": "擊敗在4號和5號道路等候的所有訓練家，共17場對戰。"
+        }
+      }
+    },
+    {
+      "id": 33,
+      "title": "Smile, Please",
+      "description": "Read the sign at a photo spot, for example at Parfum Palace, once you have your first Gym Badge.",
+      "points": 1,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0xT08c7a6e8=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xT08c7a6e8=0_0xT08c7a6e8=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "자, 웃으세요",
+          "description": "첫 체육관 배지를 얻은 뒤, 파르팽 궁전 등에 있는 사진 간판 읽기"
+        },
+        "zh-cn": {
+          "title": "来，笑一个",
+          "description": "获得第1枚道馆徽章后，查看拍照点的牌子，例如巴尔法姆香殿的拍照点。"
+        },
+        "zh-hant": {
+          "title": "來，笑一個",
+          "description": "獲得第1枚道館徽章後，查看拍照點的牌子，例如香水宮殿的拍照點。"
+        }
+      }
+    },
+    {
+      "id": 34,
+      "title": "Off the Path",
+      "description": "Pick up all 21 item balls on Routes 4, 5 and 6.",
+      "points": 5,
+      "trigger": "A:d0xO08c7a75c_A:d0xP08c7a75c_A:d0xQ08c7a75c_A:d0xR08c7a75c_A:d0xS08c7a75c_A:d0xT08c7a75c_A:d0xM08c7a75d_A:d0xN08c7a75d_A:d0xO08c7a75d_A:d0xP08c7a75d_A:d0xQ08c7a75d_A:d0xR08c7a75d_A:d0xS08c7a75d_A:d0xT08c7a75d_A:d0xM08c7a75e_A:d0xN08c7a75e_A:d0xO08c7a75e_A:d0xP08c7a75e_A:d0xQ08c7a75e_A:d0xR08c7a75e_K:d0xS08c7a75e_N:0xX08c79c2c!=0.120._P:{recall}>=21.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<21_A:0xO08c7a75c_A:0xP08c7a75c_A:0xQ08c7a75c_A:0xR08c7a75c_A:0xS08c7a75c_A:0xT08c7a75c_A:0xM08c7a75d_A:0xN08c7a75d_A:0xO08c7a75d_A:0xP08c7a75d_A:0xQ08c7a75d_A:0xR08c7a75d_A:0xS08c7a75d_A:0xT08c7a75d_A:0xM08c7a75e_A:0xN08c7a75e_A:0xO08c7a75e_A:0xP08c7a75e_A:0xQ08c7a75e_A:0xR08c7a75e_M:0xS08c7a75e>=21SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "길을 벗어나면",
+          "description": "4번도로, 5번도로, 6번도로에 있는 아이템볼 21개 모두 줍기"
+        },
+        "zh-cn": {
+          "title": "另辟蹊径",
+          "description": "捡起4号、5号和6号道路上的全部21个道具球。"
+        },
+        "zh-hant": {
+          "title": "另闢蹊徑",
+          "description": "撿起4號、5號和6號道路上的全部21個道具球。"
+        }
+      }
+    },
+    {
+      "id": 35,
+      "title": "A Handle to Your Name",
+      "description": "Receive your first title at the Battle Chateau on Route 7.",
+      "points": 2,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0xQ08c7a6d7=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xQ08c7a6d7=0_0xQ08c7a6d7=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "이름에 붙은 품격",
+          "description": "7번도로의 배틀샤토에서 첫 작위 받기"
+        },
+        "zh-cn": {
+          "title": "有头有脸",
+          "description": "在7号道路的对战城塞获得第一个爵位。"
+        },
+        "zh-hant": {
+          "title": "有頭有臉",
+          "description": "在7號道路的對戰古堡獲得第一個爵位。"
+        }
+      }
+    },
+    {
+      "id": 17,
+      "title": "Heavy Sleeper",
+      "description": "Catch the Snorlax on Route 7.",
+      "points": 5,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0xN08c7a6e0=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xN08c7a6e0=0_0xN08c7a6e0=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "누가 업어 가도 몰라",
+          "description": "7번도로의 잠만보 잡기"
+        },
+        "zh-cn": {
+          "title": "雷打不醒",
+          "description": "捕捉7号道路上的卡比兽。"
+        },
+        "zh-hant": {
+          "title": "雷打不醒",
+          "description": "捕捉7號道路上的卡比獸。"
+        }
+      }
+    },
+    {
+      "id": 36,
+      "title": "Tourist Season",
+      "description": "Beat every Trainer waiting on Routes 6 and 7 and in Connecting Cave: 14 battles.",
+      "points": 5,
+      "trigger": "A:d0xT08c7a796_A:d0xM08c7a797_A:d0xN08c7a79a_A:d0xN08c7a79b_A:d0xO08c7a79b_A:d0xP08c7a79b_A:d0xQ08c7a79b_A:d0xO08c7a79c_A:d0xP08c7a79c_A:d0xR08c7a79c_A:d0xS08c7a79c_A:d0xT08c7a79c_A:d0xM08c7a79d_K:d0xP08c7a79d_N:0xX08c79c2c!=0.120._P:{recall}>=14.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<14_A:0xT08c7a796_A:0xM08c7a797_A:0xN08c7a79a_A:0xN08c7a79b_A:0xO08c7a79b_A:0xP08c7a79b_A:0xQ08c7a79b_A:0xO08c7a79c_A:0xP08c7a79c_A:0xR08c7a79c_A:0xS08c7a79c_A:0xT08c7a79c_A:0xM08c7a79d_M:0xP08c7a79d>=14SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "관광 시즌",
+          "description": "6번도로, 7번도로, 땅이음의 동굴에서 기다리는 모든 트레이너에게 승리: 배틀 14회"
+        },
+        "zh-cn": {
+          "title": "旅游旺季",
+          "description": "击败在6号、7号道路和串连地洞等候的所有训练家，共14场对战。"
+        },
+        "zh-hant": {
+          "title": "旅遊旺季",
+          "description": "擊敗在6號、7號道路和連地洞穴等候的所有訓練家，共14場對戰。"
+        }
+      }
+    },
+    {
+      "id": 37,
+      "title": "Pick Your Past",
+      "description": "Choose a fossil in Glittering Cave.",
+      "points": 3,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a4d8>=5.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a4d8<5_0x 08c7a4d8>=5SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "과거를 골라 봐",
+          "description": "반짝임의 동굴에서 화석 하나 고르기"
+        },
+        "zh-cn": {
+          "title": "选择你的过去",
+          "description": "在闪耀洞窟选择一块化石。"
+        },
+        "zh-hant": {
+          "title": "選擇你的過去",
+          "description": "在閃耀洞窟選擇一塊化石。"
+        }
+      }
+    },
+    {
+      "id": 15,
+      "title": "Two Wheels",
+      "description": "Get the Bicycle in Cyllage City.",
+      "points": 2,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a4dc>=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a4dc<1_0x 08c7a4dc>=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "두 바퀴로 씽씽",
+          "description": "삼채시티에서 자전거 받기"
+        },
+        "zh-cn": {
+          "title": "两个轮子",
+          "description": "在遥香市获得自行车。"
+        },
+        "zh-hant": {
+          "title": "兩個輪子",
+          "description": "在遙香市獲得自行車。"
+        }
+      }
+    },
+    {
+      "id": 38,
+      "title": "From Heart to Steel",
+      "description": "Trade a Luvdisc for a Steelix in Cyllage City.",
+      "points": 3,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0xT08c7a6cf=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xT08c7a6cf=0_0xT08c7a6cf=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "하트가 강철로",
+          "description": "삼채시티에서 사랑동이를 강철톤과 교환"
+        },
+        "zh-cn": {
+          "title": "爱心炼成钢",
+          "description": "在遥香市用爱心鱼换来大钢蛇。"
+        },
+        "zh-hant": {
+          "title": "愛心煉成鋼",
+          "description": "在遙香市用愛心魚換來大鋼蛇。"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "title": "Second Badge",
+      "description": "Earn your second Gym Badge.",
+      "points": 5,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0xK08c6a6a0>=2.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_d0xK08c6a6a0<2_M:0xK08c6a6a0>=2SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "두 번째 배지",
+          "description": "두 번째 체육관 배지 획득"
+        },
+        "zh-cn": {
+          "title": "第二枚徽章",
+          "description": "获得第2枚道馆徽章。"
+        },
+        "zh-hant": {
+          "title": "第二枚徽章",
+          "description": "獲得第2枚道館徽章。"
+        }
+      }
+    },
+    {
+      "id": 40,
+      "title": "A Taste of Things to Come",
+      "description": "Win your first battle against Korrina, in Geosenge Town.",
+      "points": 3,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a506>=4.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a506<4_0x 08c7a506>=4SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "맛보기 한 판",
+          "description": "옥유마을에서 코르니와의 첫 배틀에 승리"
+        },
+        "zh-cn": {
+          "title": "牛刀小试",
+          "description": "在石香镇赢下与可尔妮的第一场对战。"
+        },
+        "zh-hant": {
+          "title": "牛刀小試",
+          "description": "在石林鎮贏下與可爾妮的第一場對戰。"
+        }
+      }
+    },
+    {
+      "id": 41,
+      "title": "Neighborly Rivalry",
+      "description": "Beat your neighbor at the Tower of Mastery in Shalour City.",
+      "points": 3,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a504>=7.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a504<7_0x 08c7a504>=7SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "이웃사촌 라이벌",
+          "description": "사라시티의 마스터타워에서 이웃에게 승리"
+        },
+        "zh-cn": {
+          "title": "邻里之争",
+          "description": "在娑罗市的精练之塔击败邻居。"
+        },
+        "zh-hant": {
+          "title": "鄰里之爭",
+          "description": "在娑羅市的精通塔擊敗鄰居。"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "title": "Third Badge",
+      "description": "Earn your third Gym Badge.",
+      "points": 5,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0xK08c6a6a0>=3.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_d0xK08c6a6a0<3_M:0xK08c6a6a0>=3SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "세 번째 배지",
+          "description": "세 번째 체육관 배지 획득"
+        },
+        "zh-cn": {
+          "title": "第三枚徽章",
+          "description": "获得第3枚道馆徽章。"
+        },
+        "zh-hant": {
+          "title": "第三枚徽章",
+          "description": "獲得第3枚道館徽章。"
+        }
+      }
+    },
+    {
+      "id": 39,
+      "title": "Between Cliff and Shore",
+      "description": "Pick up all 19 item balls on Routes 7, 8 and 9 and in Connecting Cave and Glittering Cave.",
+      "points": 5,
+      "trigger": "A:d0xT08c7a75e_A:d0xM08c7a75f_A:d0xN08c7a75f_A:d0xO08c7a75f_A:d0xQ08c7a771_A:d0xR08c7a774_A:d0xQ08c7a75f_A:d0xR08c7a75f_A:d0xS08c7a75f_A:d0xT08c7a75f_A:d0xM08c7a760_A:d0xN08c7a760_A:d0xO08c7a760_A:d0xP08c7a760_A:d0xQ08c7a760_A:d0xP08c7a75f_A:d0xR08c7a760_A:d0xS08c7a760_K:d0xS08c7a774_N:0xX08c79c2c!=0.120._P:{recall}>=19.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<19_A:0xT08c7a75e_A:0xM08c7a75f_A:0xN08c7a75f_A:0xO08c7a75f_A:0xQ08c7a771_A:0xR08c7a774_A:0xQ08c7a75f_A:0xR08c7a75f_A:0xS08c7a75f_A:0xT08c7a75f_A:0xM08c7a760_A:0xN08c7a760_A:0xO08c7a760_A:0xP08c7a760_A:0xQ08c7a760_A:0xP08c7a75f_A:0xR08c7a760_A:0xS08c7a760_M:0xS08c7a774>=19SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "절벽과 바닷가 사이",
+          "description": "7번도로, 8번도로, 9번도로, 땅이음의 동굴, 반짝임의 동굴에 있는 아이템볼 19개 모두 줍기"
+        },
+        "zh-cn": {
+          "title": "悬崖与海岸之间",
+          "description": "捡起7号、8号、9号道路以及串连地洞和闪耀洞窟里的全部19个道具球。"
+        },
+        "zh-hant": {
+          "title": "懸崖與海岸之間",
+          "description": "撿起7號、8號、9號道路以及連地洞穴和閃耀洞窟裡的全部19個道具球。"
+        }
+      }
+    },
+    {
+      "id": 42,
+      "title": "It Chose You",
+      "description": "Receive the Lucario that has taken to you, at the top of the Tower of Mastery.",
+      "points": 3,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0xQ08c7a6dd=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xQ08c7a6dd=0_0xQ08c7a6dd=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "선택받은 트레이너",
+          "description": "마스터타워 꼭대기에서 나를 마음에 들어 한 루카리오 받기"
+        },
+        "zh-cn": {
+          "title": "它选择了你",
+          "description": "在精练之塔塔顶得到与你投缘的路卡利欧。"
+        },
+        "zh-hant": {
+          "title": "牠選擇了你",
+          "description": "在精通塔塔頂得到與你投緣的路卡利歐。"
+        }
+      }
+    },
+    {
+      "id": 43,
+      "title": "Walls That Look Back",
+      "description": "Beat every Trainer waiting on Routes 10 and 11 and in Reflection Cave: 17 battles. Team Flare and Sky Trainers do not count.",
+      "points": 5,
+      "trigger": "A:d0xR08c7a79b_A:d0xS08c7a79b_A:d0xR08c7a79f_A:d0xM08c7a7ce_A:d0xS08c7a79f_A:d0xT08c7a79f_A:d0xM08c7a7a0_A:d0xT08c7a794_A:d0xM08c7a7a3_A:d0xN08c7a7a3_A:d0xO08c7a7a3_A:d0xP08c7a7a3_A:d0xQ08c7a7a3_A:d0xR08c7a7a3_A:d0xR08c7a7a4_A:d0xS08c7a7a5_K:d0xT08c7a7a5_N:0xX08c79c2c!=0.120._P:{recall}>=17.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<17_A:0xR08c7a79b_A:0xS08c7a79b_A:0xR08c7a79f_A:0xM08c7a7ce_A:0xS08c7a79f_A:0xT08c7a79f_A:0xM08c7a7a0_A:0xT08c7a794_A:0xM08c7a7a3_A:0xN08c7a7a3_A:0xO08c7a7a3_A:0xP08c7a7a3_A:0xQ08c7a7a3_A:0xR08c7a7a3_A:0xR08c7a7a4_A:0xS08c7a7a5_M:0xT08c7a7a5>=17SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "벽 속의 시선",
+          "description": "10번도로, 11번도로, 비춤의 동굴에서 기다리는 모든 트레이너에게 승리: 배틀 17회. 플레어단과 스카이 트레이너는 포함되지 않습니다."
+        },
+        "zh-cn": {
+          "title": "墙中有眼",
+          "description": "击败在10号、11号道路和镜穴等候的所有训练家，共17场对战。闪焰队和天空训练家不计入。"
+        },
+        "zh-hant": {
+          "title": "牆中有眼",
+          "description": "擊敗在10號、11號道路和映身洞窟等候的所有訓練家，共17場對戰。閃焰隊和天空訓練家不計入。"
+        }
+      }
+    },
+    {
+      "id": 44,
+      "title": "Reflected Glory",
+      "description": "Pick up all 15 item balls on Routes 10 and 11 and in Reflection Cave.",
+      "points": 5,
+      "trigger": "A:d0xT08c7a760_A:d0xM08c7a761_A:d0xN08c7a761_A:d0xO08c7a761_A:d0xP08c7a761_A:d0xQ08c7a761_A:d0xR08c7a761_A:d0xS08c7a761_A:d0xT08c7a761_A:d0xM08c7a762_A:d0xN08c7a762_A:d0xO08c7a762_A:d0xP08c7a762_A:d0xQ08c7a762_K:d0xR08c7a762_N:0xX08c79c2c!=0.120._P:{recall}>=15.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<15_A:0xT08c7a760_A:0xM08c7a761_A:0xN08c7a761_A:0xO08c7a761_A:0xP08c7a761_A:0xQ08c7a761_A:0xR08c7a761_A:0xS08c7a761_A:0xT08c7a761_A:0xM08c7a762_A:0xN08c7a762_A:0xO08c7a762_A:0xP08c7a762_A:0xQ08c7a762_M:0xR08c7a762>=15SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "거울에 비친 영광",
+          "description": "10번도로, 11번도로, 비춤의 동굴에 있는 아이템볼 15개 모두 줍기"
+        },
+        "zh-cn": {
+          "title": "镜中珍宝",
+          "description": "捡起10号、11号道路和镜穴里的全部15个道具球。"
+        },
+        "zh-hant": {
+          "title": "鏡中珍寶",
+          "description": "撿起10號、11號道路和映身洞窟裡的全部15個道具球。"
+        }
+      }
+    },
+    {
+      "id": 45,
+      "title": "Room for One More",
+      "description": "Accept the Lapras that is offered to you on Route 12.",
+      "points": 2,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a560>=2.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a560<2_0x 08c7a560>=2SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "한 자리 더 있어요",
+          "description": "12번도로에서 주겠다고 하는 라프라스 받기"
+        },
+        "zh-cn": {
+          "title": "还坐得下一位",
+          "description": "在12号道路收下别人托付的拉普拉斯。"
+        },
+        "zh-hant": {
+          "title": "還坐得下一位",
+          "description": "在12號道路收下別人託付的拉普拉斯。"
+        }
+      }
+    },
+    {
+      "id": 46,
+      "title": "Fair-Weather Fighters",
+      "description": "Beat every Trainer waiting on Routes 8 and 12 and at Azure Bay: 19 battles. Sky Trainers do not count.",
+      "points": 5,
+      "trigger": "A:d0xQ08c7a79d_A:d0xR08c7a79d_A:d0xT08c7a79d_A:d0xM08c7a79e_A:d0xN08c7a79e_A:d0xO08c7a79e_A:d0xQ08c7a79e_A:d0xQ08c7a7cd_A:d0xR08c7a7cd_A:d0xR08c7a791_A:d0xM08c7a7a4_A:d0xN08c7a7a4_A:d0xO08c7a7a4_A:d0xP08c7a7a4_A:d0xQ08c7a7a4_A:d0xS08c7a79d_A:d0xS08c7a7cd_A:d0xT08c7a7cd_K:d0xM08c7a7d3_N:0xX08c79c2c!=0.120._P:{recall}>=19.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<19_A:0xQ08c7a79d_A:0xR08c7a79d_A:0xT08c7a79d_A:0xM08c7a79e_A:0xN08c7a79e_A:0xO08c7a79e_A:0xQ08c7a79e_A:0xQ08c7a7cd_A:0xR08c7a7cd_A:0xR08c7a791_A:0xM08c7a7a4_A:0xN08c7a7a4_A:0xO08c7a7a4_A:0xP08c7a7a4_A:0xQ08c7a7a4_A:0xS08c7a79d_A:0xS08c7a7cd_A:0xT08c7a7cd_M:0xM08c7a7d3>=19SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "맑은 날의 승부사들",
+          "description": "8번도로, 12번도로, 아쥐르만에서 기다리는 모든 트레이너에게 승리: 배틀 19회. 스카이 트레이너는 포함되지 않습니다."
+        },
+        "zh-cn": {
+          "title": "晴天斗士",
+          "description": "击败在8号、12号道路和蔚蓝湾等候的所有训练家，共19场对战。天空训练家不计入。"
+        },
+        "zh-hant": {
+          "title": "晴天鬥士",
+          "description": "擊敗在8號、12號道路和蔚藍灣等候的所有訓練家，共19場對戰。天空訓練家不計入。"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "title": "Fourth Badge",
+      "description": "Earn your fourth Gym Badge.",
+      "points": 5,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0xK08c6a6a0>=4.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_d0xK08c6a6a0<4_M:0xK08c6a6a0>=4SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "네 번째 배지",
+          "description": "네 번째 체육관 배지 획득"
+        },
+        "zh-cn": {
+          "title": "第四枚徽章",
+          "description": "获得第4枚道馆徽章。"
+        },
+        "zh-hant": {
+          "title": "第四枚徽章",
+          "description": "獲得第4枚道館徽章。"
+        }
+      }
+    },
+    {
+      "id": 47,
+      "title": "Sand and Seaweed",
+      "description": "Pick up all 16 item balls on Routes 12 and 13 and at Azure Bay.",
+      "points": 5,
+      "trigger": "A:d0xS08c7a762_A:d0xT08c7a762_A:d0xM08c7a763_A:d0xO08c7a763_A:d0xM08c7a764_A:d0xN08c7a764_A:d0xO08c7a764_A:d0xP08c7a764_A:d0xQ08c7a764_A:d0xR08c7a764_A:d0xP08c7a763_A:d0xQ08c7a763_A:d0xR08c7a763_A:d0xS08c7a763_A:d0xT08c7a763_K:d0xN08c7a774_N:0xX08c79c2c!=0.120._P:{recall}>=16.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<16_A:0xS08c7a762_A:0xT08c7a762_A:0xM08c7a763_A:0xO08c7a763_A:0xM08c7a764_A:0xN08c7a764_A:0xO08c7a764_A:0xP08c7a764_A:0xQ08c7a764_A:0xR08c7a764_A:0xP08c7a763_A:0xQ08c7a763_A:0xR08c7a763_A:0xS08c7a763_A:0xT08c7a763_M:0xN08c7a774>=16SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "모래와 해초",
+          "description": "12번도로, 13번도로, 아쥐르만에 있는 아이템볼 16개 모두 줍기"
+        },
+        "zh-cn": {
+          "title": "细沙与海草",
+          "description": "捡起12号、13号道路和蔚蓝湾的全部16个道具球。"
+        },
+        "zh-hant": {
+          "title": "細沙與海草",
+          "description": "撿起12號、13號道路和蔚藍灣的全部16個道具球。"
+        }
+      }
+    },
+    {
+      "id": 48,
+      "title": "Power Back On",
+      "description": "Drive Team Flare out of the Kalos Power Plant.",
+      "points": 5,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a4ea>=3.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a4ea<3_0x 08c7a4ea>=3SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "다시 켜진 불",
+          "description": "칼로스발전소에서 플레어단 몰아내기"
+        },
+        "zh-cn": {
+          "title": "恢复供电",
+          "description": "把闪焰队赶出卡洛斯发电厂。"
+        },
+        "zh-hant": {
+          "title": "恢復供電",
+          "description": "把閃焰隊趕出卡洛斯發電所。"
+        }
+      }
+    },
+    {
+      "id": 11,
+      "title": "Fifth Badge",
+      "description": "Earn your fifth Gym Badge.",
+      "points": 10,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0xK08c6a6a0>=5.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_d0xK08c6a6a0<5_M:0xK08c6a6a0>=5SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "다섯 번째 배지",
+          "description": "다섯 번째 체육관 배지 획득"
+        },
+        "zh-cn": {
+          "title": "第五枚徽章",
+          "description": "获得第5枚道馆徽章。"
+        },
+        "zh-hant": {
+          "title": "第五枚徽章",
+          "description": "獲得第5枚道館徽章。"
+        }
+      }
+    },
+    {
+      "id": 19,
+      "title": "Steady Hand",
+      "description": "Catch your 50th Pokémon.",
+      "points": 5,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0xX08c82ab0>=50.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_d0xX08c82ab0<50_M:0xX08c82ab0>=50SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "능숙한 손놀림",
+          "description": "50번째 포켓몬 잡기"
+        },
+        "zh-cn": {
+          "title": "手到擒来",
+          "description": "捕捉到第50只宝可梦。"
+        },
+        "zh-hant": {
+          "title": "手到擒來",
+          "description": "捕捉到第50隻寶可夢。"
+        }
+      }
+    },
+    {
+      "id": 49,
+      "title": "A Chill on the Second Floor",
+      "description": "Meet the strange visitor on the second floor of an office building on North Boulevard in Lumiose City.",
+      "points": 2,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a590>=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a590<1_0x 08c7a590>=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "2층의 오싹한 기운",
+          "description": "미르시티 노스사이드 스트리트에 있는 사무실 빌딩 2층에서 기묘한 방문자와 마주치기"
+        },
+        "zh-cn": {
+          "title": "二楼的寒意",
+          "description": "在密阿雷市北侧大道一栋办公楼的2楼遇见奇怪的访客。"
+        },
+        "zh-hant": {
+          "title": "二樓的寒意",
+          "description": "在密阿雷市北側大道一棟辦公大樓的2樓遇見奇怪的訪客。"
+        }
+      }
+    },
+    {
+      "id": 50,
+      "title": "Employee of the Day",
+      "description": "Do a job at Hotel Richissime in Lumiose City perfectly.",
+      "points": 3,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a65c>=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a65c<1_0x 08c7a65c>=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "오늘의 우수 사원",
+          "description": "미르시티의 쉬르 리슈 그랜드 호텔에서 아르바이트를 완벽하게 해내기"
+        },
+        "zh-cn": {
+          "title": "今日最佳员工",
+          "description": "在密阿雷市的秀丽世大酒店完美完成一次打工。"
+        },
+        "zh-hant": {
+          "title": "今日最佳員工",
+          "description": "在密阿雷市的秀麗世大酒店完美完成一次打工。"
+        }
+      }
+    },
+    {
+      "id": 51,
+      "title": "Done to a Turn",
+      "description": "Finish a meal at Restaurant Le Nah in Lumiose City with every battle won in exactly the advised number of turns and nobody fainting.",
+      "points": 10,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0xT08c7a6f4=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xT08c7a6f4=0_0xT08c7a6f4=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "딱 알맞은 굽기",
+          "description": "미르시티의 보통 레스토랑에서 한 마리도 기절하지 않고 모든 배틀을 정확히 추천받은 턴 수로 이겨 식사 마치기"
+        },
+        "zh-cn": {
+          "title": "火候刚好",
+          "description": "在密阿雷市的谱通餐馆吃完一餐，每场对战都恰好以建议的回合数获胜，且没有宝可梦陷入濒死。"
+        },
+        "zh-hant": {
+          "title": "火候剛好",
+          "description": "在密阿雷市的譜通餐館吃完一餐，每場對戰都恰好以建議的回合數獲勝，且沒有寶可夢陷入瀕死。"
+        }
+      }
+    },
+    {
+      "id": 12,
+      "title": "Sixth Badge",
+      "description": "Earn your sixth Gym Badge.",
+      "points": 10,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0xK08c6a6a0>=6.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_d0xK08c6a6a0<6_M:0xK08c6a6a0>=6SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "여섯 번째 배지",
+          "description": "여섯 번째 체육관 배지 획득"
+        },
+        "zh-cn": {
+          "title": "第六枚徽章",
+          "description": "获得第6枚道馆徽章。"
+        },
+        "zh-hant": {
+          "title": "第六枚徽章",
+          "description": "獲得第6枚道館徽章。"
+        }
+      }
+    },
+    {
+      "id": 20,
+      "title": "Well Off",
+      "description": "Reach 100,000 Poké Dollars.",
+      "points": 5,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0xX08c6a69c>=100000.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_d0xX08c6a69c<100000_M:0xX08c6a69c>=100000SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "두둑한 지갑",
+          "description": "소지금 100,000원 달성"
+        },
+        "zh-cn": {
+          "title": "手头宽裕",
+          "description": "持有金额达到100,000元。"
+        },
+        "zh-hant": {
+          "title": "手頭寬裕",
+          "description": "持有金額達到100,000元。"
+        }
+      }
+    },
+    {
+      "id": 52,
+      "title": "Back in Production",
+      "description": "Free the Poké Ball Factory from Team Flare.",
+      "points": 5,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a510>=2.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a510<2_0x 08c7a510>=2SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "생산 재개",
+          "description": "플레어단에게서 볼 공장 해방"
+        },
+        "zh-cn": {
+          "title": "恢复生产",
+          "description": "从闪焰队手中解放精灵球工厂。"
+        },
+        "zh-hant": {
+          "title": "恢復生產",
+          "description": "從閃焰隊手中解放寶貝球工廠。"
+        }
+      }
+    },
+    {
+      "id": 53,
+      "title": "Show-Off",
+      "description": "Learn the last Roller Skate trick from the boss in the Lost Hotel. He wants you to know all the others first.",
+      "points": 5,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0xP08c7a806=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xP08c7a806=0_0xP08c7a806=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "묘기 대행진",
+          "description": "황폐해진 호텔의 보스에게 마지막 롤러스케이트 기술 배우기. 먼저 다른 기술을 모두 익혀야 합니다."
+        },
+        "zh-cn": {
+          "title": "秀翻全场",
+          "description": "在荒废酒店向老大学会最后一项轮滑特技。需先学会其他所有特技。"
+        },
+        "zh-hant": {
+          "title": "秀翻全場",
+          "description": "在荒廢旅館向老大學會最後一項溜冰特技。需先學會其他所有特技。"
+        }
+      }
+    },
+    {
+      "id": 54,
+      "title": "Rod and Reel",
+      "description": "Get all three fishing rods: in Ambrette Town, in Coumarine City and on Route 16.",
+      "points": 3,
+      "trigger": "A:d0xO08c7a6db_A:d0xO08c7a6ea_K:d0xO08c7a6f4_N:0xX08c79c2c!=0.120._P:{recall}>=3.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<3_A:0xO08c7a6db_A:0xO08c7a6ea_M:0xO08c7a6f4>=3SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "강태공의 길",
+          "description": "가라마을, 비익시티, 16번도로에서 낚싯대 3종류 모두 받기"
+        },
+        "zh-cn": {
+          "title": "钓具齐全",
+          "description": "集齐三种钓竿：分别在古香镇、比翼市和16号道路获得。"
+        },
+        "zh-hant": {
+          "title": "釣具齊全",
+          "description": "集齊三種釣竿：分別在古香鎮、海翼市和16號道路獲得。"
+        }
+      }
+    },
+    {
+      "id": 55,
+      "title": "The Long Marsh Walk",
+      "description": "Beat every Trainer waiting on Routes 14, 15 and 16 and in the Lost Hotel: 29 battles. Sky Trainers do not count.",
+      "points": 10,
+      "trigger": "A:d0xM08c7a7a5_A:d0xN08c7a7a5_A:d0xO08c7a7a5_A:d0xQ08c7a7a5_A:d0xR08c7a7a5_A:d0xS08c7a7be_A:d0xT08c7a7be_A:d0xT08c7a7c3_A:d0xS08c7a7c4_A:d0xM08c7a7c7_A:d0xN08c7a7c7_A:d0xO08c7a7c7_A:d0xP08c7a7c7_A:d0xM08c7a7bf_A:d0xS08c7a7c2_A:d0xT08c7a7c2_A:d0xM08c7a7c3_A:d0xM08c7a7c4_A:d0xT08c7a7c4_A:d0xO08c7a7c6_A:d0xP08c7a7c6_A:d0xM08c7a7d6_A:d0xN08c7a7d6_A:d0xM08c7a7c2_A:d0xN08c7a7c2_A:d0xO08c7a7c2_A:d0xP08c7a7c2_A:d0xQ08c7a7c2_K:d0xT08c7a7c6_N:0xX08c79c2c!=0.120._P:{recall}>=29.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<29_A:0xM08c7a7a5_A:0xN08c7a7a5_A:0xO08c7a7a5_A:0xQ08c7a7a5_A:0xR08c7a7a5_A:0xS08c7a7be_A:0xT08c7a7be_A:0xT08c7a7c3_A:0xS08c7a7c4_A:0xM08c7a7c7_A:0xN08c7a7c7_A:0xO08c7a7c7_A:0xP08c7a7c7_A:0xM08c7a7bf_A:0xS08c7a7c2_A:0xT08c7a7c2_A:0xM08c7a7c3_A:0xM08c7a7c4_A:0xT08c7a7c4_A:0xO08c7a7c6_A:0xP08c7a7c6_A:0xM08c7a7d6_A:0xN08c7a7d6_A:0xM08c7a7c2_A:0xN08c7a7c2_A:0xO08c7a7c2_A:0xP08c7a7c2_A:0xQ08c7a7c2_M:0xT08c7a7c6>=29SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "기나긴 습지 산책",
+          "description": "14번도로, 15번도로, 16번도로, 황폐해진 호텔에서 기다리는 모든 트레이너에게 승리: 배틀 29회. 스카이 트레이너는 포함되지 않습니다."
+        },
+        "zh-cn": {
+          "title": "漫漫湿地路",
+          "description": "击败在14号、15号、16号道路和荒废酒店等候的所有训练家，共29场对战。天空训练家不计入。"
+        },
+        "zh-hant": {
+          "title": "漫漫濕地路",
+          "description": "擊敗在14號、15號、16號道路和荒廢旅館等候的所有訓練家，共29場對戰。天空訓練家不計入。"
+        }
+      }
+    },
+    {
+      "id": 56,
+      "title": "Worth the Wet Socks",
+      "description": "Pick up all 24 item balls on Routes 14, 15 and 16 and in the Lost Hotel. The Plate above the waterfall on Route 15 does not count.",
+      "points": 10,
+      "trigger": "A:d0xS08c7a764_A:d0xT08c7a764_A:d0xM08c7a765_A:d0xN08c7a765_A:d0xO08c7a765_A:d0xP08c7a765_A:d0xQ08c7a773_A:d0xN08c7a766_A:d0xO08c7a766_A:d0xP08c7a766_A:d0xQ08c7a766_A:d0xR08c7a766_A:d0xS08c7a766_A:d0xT08c7a766_A:d0xN08c7a767_A:d0xO08c7a767_A:d0xP08c7a767_A:d0xQ08c7a767_A:d0xR08c7a767_A:d0xS08c7a767_A:d0xT08c7a767_A:d0xM08c7a768_A:d0xN08c7a768_K:d0xO08c7a768_N:0xX08c79c2c!=0.120._P:{recall}>=24.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<24_A:0xS08c7a764_A:0xT08c7a764_A:0xM08c7a765_A:0xN08c7a765_A:0xO08c7a765_A:0xP08c7a765_A:0xQ08c7a773_A:0xN08c7a766_A:0xO08c7a766_A:0xP08c7a766_A:0xQ08c7a766_A:0xR08c7a766_A:0xS08c7a766_A:0xT08c7a766_A:0xN08c7a767_A:0xO08c7a767_A:0xP08c7a767_A:0xQ08c7a767_A:0xR08c7a767_A:0xS08c7a767_A:0xT08c7a767_A:0xM08c7a768_A:0xN08c7a768_M:0xO08c7a768>=24SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "양말이 젖어도 좋아",
+          "description": "14번도로, 15번도로, 16번도로, 황폐해진 호텔에 있는 아이템볼 24개 모두 줍기. 15번도로 폭포 위의 플레이트는 포함되지 않습니다."
+        },
+        "zh-cn": {
+          "title": "湿了袜子也值得",
+          "description": "捡起14号、15号、16号道路和荒废酒店里的全部24个道具球。15号道路瀑布上方的石板不计入。"
+        },
+        "zh-hant": {
+          "title": "濕了襪子也值得",
+          "description": "撿起14號、15號、16號道路和荒廢旅館裡的全部24個道具球。15號道路瀑布上方的石板不計入。"
+        }
+      }
+    },
+    {
+      "id": 57,
+      "title": "Out in the Cold",
+      "description": "Beat Team Flare in Frost Cavern.",
+      "points": 5,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a518>=3.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a518<3_0x 08c7a518>=3SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "찬바람 맞은 악당들",
+          "description": "프로스트케이브에서 플레어단에게 승리"
+        },
+        "zh-cn": {
+          "title": "晾在冰天雪地",
+          "description": "在冰结洞窟击败闪焰队。"
+        },
+        "zh-hant": {
+          "title": "晾在冰天雪地",
+          "description": "在冰霜洞穴擊敗閃焰隊。"
+        }
+      }
+    },
+    {
+      "id": 13,
+      "title": "Seventh Badge",
+      "description": "Earn your seventh Gym Badge.",
+      "points": 10,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0xK08c6a6a0>=7.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_d0xK08c6a6a0<7_M:0xK08c6a6a0>=7SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "일곱 번째 배지",
+          "description": "일곱 번째 체육관 배지 획득"
+        },
+        "zh-cn": {
+          "title": "第七枚徽章",
+          "description": "获得第7枚道馆徽章。"
+        },
+        "zh-hant": {
+          "title": "第七枚徽章",
+          "description": "獲得第7枚道館徽章。"
+        }
+      }
+    },
+    {
+      "id": 58,
+      "title": "Face to Face",
+      "description": "Catch the Legendary Pokémon that Team Flare is after.",
+      "points": 5,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a55c>=6.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a55c<6_0x 08c7a55c>=6SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "전설과의 대면",
+          "description": "플레어단이 노리는 전설의 포켓몬 잡기"
+        },
+        "zh-cn": {
+          "title": "面对面",
+          "description": "捕捉闪焰队觊觎的传说的宝可梦。"
+        },
+        "zh-hant": {
+          "title": "面對面",
+          "description": "捕捉閃焰隊覬覦的傳說的寶可夢。"
+        }
+      }
+    },
+    {
+      "id": 59,
+      "title": "Put Out the Flare",
+      "description": "Put an end to Team Flare's plans.",
+      "points": 10,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a506>=8.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a506<8_0x 08c7a506>=8SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "꺼져 버린 불꽃",
+          "description": "플레어단의 계획 저지"
+        },
+        "zh-cn": {
+          "title": "扑灭闪焰",
+          "description": "粉碎闪焰队的计划。"
+        },
+        "zh-hant": {
+          "title": "撲滅閃焰",
+          "description": "粉碎閃焰隊的計畫。"
+        }
+      }
+    },
+    {
+      "id": 76,
+      "title": "Three in a Row",
+      "description": "Beat your three friends on Route 19, one after the other.",
+      "points": 5,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a544>=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a544<1_0x 08c7a544>=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "쉴 틈 없는 3연전",
+          "description": "19번도로에서 친구 세 명에게 연달아 승리"
+        },
+        "zh-cn": {
+          "title": "三连战",
+          "description": "在19号道路接连击败三位朋友。"
+        },
+        "zh-hant": {
+          "title": "三連戰",
+          "description": "在19號道路接連擊敗三位朋友。"
+        }
+      }
+    },
+    {
+      "id": 60,
+      "title": "The Long Way Round",
+      "description": "Beat every Trainer waiting in Frost Cavern and Terminus Cave and on Routes 18, 19 and 20: 39 battles. Team Flare and Sky Trainers do not count.",
+      "points": 10,
+      "trigger": "A:d0xR08c7a7bf_A:d0xR08c7a7c2_A:d0xP08c7a7c3_A:d0xR08c7a7c4_A:d0xT08c7a7c5_A:d0xR08c7a7be_A:d0xS08c7a7c3_A:d0xM08c7a7c5_A:d0xS08c7a7c6_A:d0xQ08c7a7c7_A:d0xR08c7a7c7_A:d0xS08c7a7c7_A:d0xS08c7a7d6_A:d0xT08c7a7d6_A:d0xM08c7a7d7_A:d0xN08c7a7d7_A:d0xO08c7a7d7_A:d0xR08c7a7bd_A:d0xN08c7a7be_A:d0xP08c7a7bf_A:d0xQ08c7a7bf_A:d0xM08c7a7c0_A:d0xT08c7a7c0_A:d0xN08c7a7c3_A:d0xO08c7a7c3_A:d0xN08c7a7c5_A:d0xO08c7a7c5_A:d0xP08c7a7c5_A:d0xQ08c7a7c5_A:d0xS08c7a7bf_A:d0xT08c7a7bf_A:d0xQ08c7a7c0_A:d0xR08c7a7c0_A:d0xS08c7a7c0_A:d0xQ08c7a7c3_A:d0xR08c7a7c3_A:d0xM08c7a7c6_A:d0xN08c7a7c6_K:d0xR08c7a7c6_N:0xX08c79c2c!=0.120._P:{recall}>=39.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<39_A:0xR08c7a7bf_A:0xR08c7a7c2_A:0xP08c7a7c3_A:0xR08c7a7c4_A:0xT08c7a7c5_A:0xR08c7a7be_A:0xS08c7a7c3_A:0xM08c7a7c5_A:0xS08c7a7c6_A:0xQ08c7a7c7_A:0xR08c7a7c7_A:0xS08c7a7c7_A:0xS08c7a7d6_A:0xT08c7a7d6_A:0xM08c7a7d7_A:0xN08c7a7d7_A:0xO08c7a7d7_A:0xR08c7a7bd_A:0xN08c7a7be_A:0xP08c7a7bf_A:0xQ08c7a7bf_A:0xM08c7a7c0_A:0xT08c7a7c0_A:0xN08c7a7c3_A:0xO08c7a7c3_A:0xN08c7a7c5_A:0xO08c7a7c5_A:0xP08c7a7c5_A:0xQ08c7a7c5_A:0xS08c7a7bf_A:0xT08c7a7bf_A:0xQ08c7a7c0_A:0xR08c7a7c0_A:0xS08c7a7c0_A:0xQ08c7a7c3_A:0xR08c7a7c3_A:0xM08c7a7c6_A:0xN08c7a7c6_M:0xR08c7a7c6>=39SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "멀리 돌아가는 길",
+          "description": "프로스트케이브, 끝의 동굴, 18번도로, 19번도로, 20번도로에서 기다리는 모든 트레이너에게 승리: 배틀 39회. 플레어단과 스카이 트레이너는 포함되지 않습니다."
+        },
+        "zh-cn": {
+          "title": "绕远路",
+          "description": "击败在冰结洞窟、终结洞窟和18号、19号、20号道路等候的所有训练家，共39场对战。闪焰队和天空训练家不计入。"
+        },
+        "zh-hant": {
+          "title": "繞遠路",
+          "description": "擊敗在冰霜洞穴、終端洞窟和18號、19號、20號道路等候的所有訓練家，共39場對戰。閃焰隊和天空訓練家不計入。"
+        }
+      }
+    },
+    {
+      "id": 61,
+      "title": "Sharp Exchange",
+      "description": "Trade a Jigglypuff for a Bisharp in Snowbelle City.",
+      "points": 3,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0xN08c7a6cf=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xN08c7a6cf=0_0xN08c7a6cf=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "날 선 교환",
+          "description": "이설시티에서 푸린을 절각참과 교환"
+        },
+        "zh-cn": {
+          "title": "锋利的交易",
+          "description": "在映雪市用胖丁换来劈斩司令。"
+        },
+        "zh-hant": {
+          "title": "鋒利的交易",
+          "description": "在映雪市用胖丁換來劈斬司令。"
+        }
+      }
+    },
+    {
+      "id": 62,
+      "title": "Three Good Reports",
+      "description": "Get the gifts for seeing 20 Pokémon of Central Kalos, 40 of Coastal Kalos and 70 of Mountain Kalos, in Lumiose City, Shalour City and Dendemille Town.",
+      "points": 5,
+      "trigger": "A:d0xS08c7a6ca_A:d0xT08c7a6ca_K:d0xN08c7a6ce_N:0xX08c79c2c!=0.120._P:{recall}>=3.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<3_A:0xS08c7a6ca_A:0xT08c7a6ca_M:0xN08c7a6ce>=3SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "참 잘했어요 세 번",
+          "description": "센트럴칼로스 20종류, 코스트칼로스 40종류, 마운틴칼로스 70종류의 포켓몬을 발견한 보상으로 미르시티, 사라시티, 버들비마을에서 선물 받기"
+        },
+        "zh-cn": {
+          "title": "三份好报告",
+          "description": "分别在密阿雷市、娑罗市和风絮镇，领取见过20只卡洛斯中央、40只卡洛斯海岸和70只卡洛斯山岳宝可梦的礼物。"
+        },
+        "zh-hant": {
+          "title": "三份好報告",
+          "description": "分別在密阿雷市、娑羅市和雪風鎮，領取見過20隻卡洛斯中央、40隻卡洛斯海岸和70隻卡洛斯山岳寶可夢的禮物。"
+        }
+      }
+    },
+    {
+      "id": 14,
+      "title": "Eighth Badge",
+      "description": "Earn your eighth Gym Badge.",
+      "points": 10,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0xK08c6a6a0>=8.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_d0xK08c6a6a0<8_M:0xK08c6a6a0>=8SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "여덟 번째 배지",
+          "description": "여덟 번째 체육관 배지 획득"
+        },
+        "zh-cn": {
+          "title": "第八枚徽章",
+          "description": "获得第8枚道馆徽章。"
+        },
+        "zh-hant": {
+          "title": "第八枚徽章",
+          "description": "獲得第8枚道館徽章。"
+        }
+      }
+    },
+    {
+      "id": 26,
+      "title": "Under Every Bush",
+      "description": "Pick up all 12 item balls in Santalune Forest and on Routes 3 and 22. The last ones need Surf, Strength and Waterfall.",
+      "points": 5,
+      "trigger": "A:d0xQ08c7a75b_A:d0xR08c7a75b_A:d0xS08c7a75b_A:d0xT08c7a75b_A:d0xM08c7a75c_A:d0xN08c7a75c_A:d0xT08c7a773_A:d0xO08c7a75b_A:d0xP08c7a75b_A:d0xN08c7a773_A:d0xR08c7a773_K:d0xS08c7a773_N:0xX08c79c2c!=0.120._P:{recall}>=12.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<12_A:0xQ08c7a75b_A:0xR08c7a75b_A:0xS08c7a75b_A:0xT08c7a75b_A:0xM08c7a75c_A:0xN08c7a75c_A:0xT08c7a773_A:0xO08c7a75b_A:0xP08c7a75b_A:0xN08c7a773_A:0xR08c7a773_M:0xS08c7a773>=12SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "덤불 밑까지 샅샅이",
+          "description": "백단숲, 3번도로, 22번도로에 있는 아이템볼 12개 모두 줍기. 마지막 몇 개에는 파도타기, 괴력, 폭포오르기가 필요합니다."
+        },
+        "zh-cn": {
+          "title": "翻遍草丛",
+          "description": "捡起白檀森林和3号、22号道路上的全部12个道具球。最后几个需要冲浪、怪力和攀瀑。"
+        },
+        "zh-hant": {
+          "title": "翻遍草叢",
+          "description": "撿起白檀森林和3號、22號道路上的全部12個道具球。最後幾個需要衝浪、怪力和攀瀑。"
+        }
+      }
+    },
+    {
+      "id": 77,
+      "title": "Cold Hands, Full Pockets",
+      "description": "Pick up all 17 item balls in Frost Cavern and on Routes 17 and 18. Two of them lie behind a waterfall.",
+      "points": 5,
+      "trigger": "A:d0xR08c7a769_A:d0xS08c7a769_A:d0xT08c7a769_A:d0xM08c7a76a_A:d0xN08c7a76a_A:d0xO08c7a76a_A:d0xP08c7a76a_A:d0xP08c7a768_A:d0xQ08c7a768_A:d0xR08c7a768_A:d0xS08c7a768_A:d0xT08c7a768_A:d0xM08c7a769_A:d0xN08c7a769_A:d0xO08c7a769_A:d0xP08c7a769_K:d0xQ08c7a769_N:0xX08c79c2c!=0.120._P:{recall}>=17.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<17_A:0xR08c7a769_A:0xS08c7a769_A:0xT08c7a769_A:0xM08c7a76a_A:0xN08c7a76a_A:0xO08c7a76a_A:0xP08c7a76a_A:0xP08c7a768_A:0xQ08c7a768_A:0xR08c7a768_A:0xS08c7a768_A:0xT08c7a768_A:0xM08c7a769_A:0xN08c7a769_A:0xO08c7a769_A:0xP08c7a769_M:0xQ08c7a769>=17SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "손은 시려도 주머니는 가득",
+          "description": "프로스트케이브, 17번도로, 18번도로에 있는 아이템볼 17개 모두 줍기. 그중 2개는 폭포 너머에 있습니다."
+        },
+        "zh-cn": {
+          "title": "手冷兜满",
+          "description": "捡起冰结洞窟和17号、18号道路上的全部17个道具球。其中2个在瀑布后面。"
+        },
+        "zh-hant": {
+          "title": "手冷袋滿",
+          "description": "撿起冰霜洞穴和17號、18號道路上的全部17個道具球。其中2個在瀑布後面。"
+        }
+      }
+    },
+    {
+      "id": 78,
+      "title": "Mud, Moss and Treasure",
+      "description": "Pick up all 15 item balls on Routes 19 and 20 and in the Pokémon Village.",
+      "points": 5,
+      "trigger": "A:d0xN08c7a76c_A:d0xO08c7a76c_A:d0xP08c7a76c_A:d0xQ08c7a76c_A:d0xR08c7a76c_A:d0xS08c7a76c_A:d0xT08c7a76c_A:d0xM08c7a76d_A:d0xN08c7a76d_A:d0xO08c7a76d_A:d0xP08c7a76d_A:d0xQ08c7a76d_A:d0xR08c7a76d_A:d0xS08c7a76d_K:d0xT08c7a76d_N:0xX08c79c2c!=0.120._P:{recall}>=15.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<15_A:0xN08c7a76c_A:0xO08c7a76c_A:0xP08c7a76c_A:0xQ08c7a76c_A:0xR08c7a76c_A:0xS08c7a76c_A:0xT08c7a76c_A:0xM08c7a76d_A:0xN08c7a76d_A:0xO08c7a76d_A:0xP08c7a76d_A:0xQ08c7a76d_A:0xR08c7a76d_A:0xS08c7a76d_M:0xT08c7a76d>=15SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "진흙과 이끼와 보물",
+          "description": "19번도로, 20번도로, 포켓몬마을에 있는 아이템볼 15개 모두 줍기"
+        },
+        "zh-cn": {
+          "title": "泥泞、青苔与宝藏",
+          "description": "捡起19号、20号道路和宝可梦村里的全部15个道具球。"
+        },
+        "zh-hant": {
+          "title": "泥濘、青苔與寶藏",
+          "description": "撿起19號、20號道路和神奇寶貝村莊裡的全部15個道具球。"
+        }
+      }
+    },
+    {
+      "id": 63,
+      "title": "Steep Climb, Stiff Company",
+      "description": "Beat every Trainer waiting on Route 21, on Victory Road and below the waterfall on Route 22: 28 battles. Your neighbor does not count.",
+      "points": 10,
+      "trigger": "A:d0xM08c7a7be_A:d0xQ08c7a7be_A:d0xO08c7a7c4_A:d0xQ08c7a7c4_A:d0xQ08c7a7c6_A:d0xR08c7a799_A:d0xS08c7a799_A:d0xP08c7a7d3_A:d0xQ08c7a7d3_A:d0xR08c7a7d3_A:d0xS08c7a7d3_A:d0xT08c7a7d3_A:d0xM08c7a7d4_A:d0xN08c7a7d4_A:d0xO08c7a7d4_A:d0xP08c7a7d4_A:d0xQ08c7a7d4_A:d0xR08c7a7d4_A:d0xS08c7a7d4_A:d0xT08c7a7d4_A:d0xM08c7a7d5_A:d0xN08c7a7d5_A:d0xO08c7a7d5_A:d0xP08c7a7d5_A:d0xQ08c7a7d5_A:d0xR08c7a7d5_A:d0xS08c7a7d5_K:d0xT08c7a7d5_N:0xX08c79c2c!=0.120._P:{recall}>=28.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<28_A:0xM08c7a7be_A:0xQ08c7a7be_A:0xO08c7a7c4_A:0xQ08c7a7c4_A:0xQ08c7a7c6_A:0xR08c7a799_A:0xS08c7a799_A:0xP08c7a7d3_A:0xQ08c7a7d3_A:0xR08c7a7d3_A:0xS08c7a7d3_A:0xT08c7a7d3_A:0xM08c7a7d4_A:0xN08c7a7d4_A:0xO08c7a7d4_A:0xP08c7a7d4_A:0xQ08c7a7d4_A:0xR08c7a7d4_A:0xS08c7a7d4_A:0xT08c7a7d4_A:0xM08c7a7d5_A:0xN08c7a7d5_A:0xO08c7a7d5_A:0xP08c7a7d5_A:0xQ08c7a7d5_A:0xR08c7a7d5_A:0xS08c7a7d5_M:0xT08c7a7d5>=28SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "험한 길, 만만찮은 상대",
+          "description": "21번도로, 챔피언로드, 22번도로 폭포 아래에서 기다리는 모든 트레이너에게 승리: 배틀 28회. 이웃은 포함되지 않습니다."
+        },
+        "zh-cn": {
+          "title": "坡陡人更强",
+          "description": "击败在21号道路、冠军之路和22号道路瀑布下方等候的所有训练家，共28场对战。邻居不计入。"
+        },
+        "zh-hant": {
+          "title": "坡陡人更強",
+          "description": "擊敗在21號道路、冠軍之路和22號道路瀑布下方等候的所有訓練家，共28場對戰。鄰居不計入。"
+        }
+      }
+    },
+    {
+      "id": 79,
+      "title": "Heavy Bag, Long Hill",
+      "description": "Pick up all 16 item balls on Route 21 and on Victory Road.",
+      "points": 5,
+      "trigger": "A:d0xM08c7a76e_A:d0xN08c7a76e_A:d0xO08c7a76e_A:d0xP08c7a76e_A:d0xQ08c7a76e_A:d0xR08c7a76e_A:d0xS08c7a76e_A:d0xT08c7a76e_A:d0xM08c7a76f_A:d0xN08c7a76f_A:d0xO08c7a76f_A:d0xP08c7a76f_A:d0xQ08c7a76f_A:d0xR08c7a76f_A:d0xS08c7a76f_K:d0xM08c7a775_N:0xX08c79c2c!=0.120._P:{recall}>=16.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<16_A:0xM08c7a76e_A:0xN08c7a76e_A:0xO08c7a76e_A:0xP08c7a76e_A:0xQ08c7a76e_A:0xR08c7a76e_A:0xS08c7a76e_A:0xT08c7a76e_A:0xM08c7a76f_A:0xN08c7a76f_A:0xO08c7a76f_A:0xP08c7a76f_A:0xQ08c7a76f_A:0xR08c7a76f_A:0xS08c7a76f_M:0xM08c7a775>=16SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "무거운 가방, 기나긴 언덕",
+          "description": "21번도로와 챔피언로드에 있는 아이템볼 16개 모두 줍기"
+        },
+        "zh-cn": {
+          "title": "包重坡长",
+          "description": "捡起21号道路和冠军之路上的全部16个道具球。"
+        },
+        "zh-hant": {
+          "title": "包重坡長",
+          "description": "撿起21號道路和冠軍之路上的全部16個道具球。"
+        }
+      }
+    },
+    {
+      "id": 64,
+      "title": "Above It All",
+      "description": "Beat all 14 Sky Trainers.",
+      "points": 10,
+      "trigger": "A:d0xM08c7a794_A:d0xN08c7a7a0_A:d0xO08c7a7a0_A:d0xP08c7a7a0_A:d0xQ08c7a7a0_A:d0xM08c7a7c1_A:d0xN08c7a7c1_A:d0xO08c7a7c1_A:d0xP08c7a7c1_A:d0xQ08c7a7c1_A:d0xR08c7a7c1_A:d0xS08c7a7c1_A:d0xT08c7a7c1_K:d0xS08c7a7d2_N:0xX08c79c2c!=0.120._P:{recall}>=14.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<14_A:0xM08c7a794_A:0xN08c7a7a0_A:0xO08c7a7a0_A:0xP08c7a7a0_A:0xQ08c7a7a0_A:0xM08c7a7c1_A:0xN08c7a7c1_A:0xO08c7a7c1_A:0xP08c7a7c1_A:0xQ08c7a7c1_A:0xR08c7a7c1_A:0xS08c7a7c1_A:0xT08c7a7c1_M:0xS08c7a7d2>=14SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "하늘 위의 강자",
+          "description": "스카이 트레이너 14명 모두에게 승리"
+        },
+        "zh-cn": {
+          "title": "凌驾一切之上",
+          "description": "击败全部14位天空训练家。"
+        },
+        "zh-hant": {
+          "title": "凌駕一切之上",
+          "description": "擊敗全部14位天空訓練家。"
+        }
+      }
+    },
+    {
+      "id": 65,
+      "title": "Dinner for Seventeen",
+      "description": "Pick up all 17 Plates that lie around in Kalos.",
+      "points": 10,
+      "trigger": "A:d0xN08c7a75c_A:d0xM08c7a761_A:d0xQ08c7a762_A:d0xT08c7a763_A:d0xP08c7a764_A:d0xM08c7a767_A:d0xQ08c7a767_A:d0xN08c7a768_A:d0xR08c7a769_A:d0xQ08c7a76b_A:d0xR08c7a76c_A:d0xN08c7a76d_A:d0xS08c7a76d_A:d0xM08c7a76e_A:d0xR08c7a770_A:d0xN08c7a772_K:d0xS08c7a772_N:0xX08c79c2c!=0.120._P:{recall}>=17.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<17_A:0xN08c7a75c_A:0xM08c7a761_A:0xQ08c7a762_A:0xT08c7a763_A:0xP08c7a764_A:0xM08c7a767_A:0xQ08c7a767_A:0xN08c7a768_A:0xR08c7a769_A:0xQ08c7a76b_A:0xR08c7a76c_A:0xN08c7a76d_A:0xS08c7a76d_A:0xM08c7a76e_A:0xR08c7a770_A:0xN08c7a772_M:0xS08c7a772>=17SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "17인분 상차림",
+          "description": "칼로스 곳곳에 떨어져 있는 플레이트 17장 모두 줍기"
+        },
+        "zh-cn": {
+          "title": "十七人份石板烧",
+          "description": "捡起散落在卡洛斯各地的全部17块石板。"
+        },
+        "zh-hant": {
+          "title": "十七人份石板燒",
+          "description": "撿起散落在卡洛斯各地的全部17塊石板。"
+        }
+      }
+    },
+    {
+      "id": 66,
+      "title": "Same Street, Same Summit",
+      "description": "Beat your neighbor on Victory Road.",
+      "points": 5,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a57a>=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a57a<1_0x 08c7a57a>=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "같은 동네, 같은 정상",
+          "description": "챔피언로드에서 이웃에게 승리"
+        },
+        "zh-cn": {
+          "title": "同一条街，同一座顶峰",
+          "description": "在冠军之路击败邻居。"
+        },
+        "zh-hant": {
+          "title": "同一條街，同一座頂峰",
+          "description": "在冠軍之路擊敗鄰居。"
+        }
+      }
+    },
+    {
+      "id": 67,
+      "title": "Four Down",
+      "description": "Beat all of the Elite Four in one challenge.",
+      "points": 10,
+      "trigger": "A:d0xT08c7a6e6_A:d0xM08c7a6e7_A:d0xN08c7a6e7_K:d0xO08c7a6e7_N:0xX08c79c2c!=0.120._P:{recall}>=4.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<4_A:0xT08c7a6e6_A:0xM08c7a6e7_A:0xN08c7a6e7_M:0xO08c7a6e7>=4SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "넷 모두 격파",
+          "description": "한 번의 도전으로 사천왕 전원에게 승리"
+        },
+        "zh-cn": {
+          "title": "四战四捷",
+          "description": "在一次挑战中击败四天王全员。"
+        },
+        "zh-hant": {
+          "title": "四戰四捷",
+          "description": "在一次挑戰中擊敗四天王全員。"
+        }
+      }
+    },
+    {
+      "id": 21,
+      "title": "For the Record",
+      "description": "Enter the Hall of Fame.",
+      "points": 25,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0xM08c7a802=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xM08c7a802=0_0xM08c7a802=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "길이 남을 기록",
+          "description": "전당등록 달성"
+        },
+        "zh-cn": {
+          "title": "载入史册",
+          "description": "登入名人堂。"
+        },
+        "zh-hant": {
+          "title": "載入史冊",
+          "description": "登入名人堂。"
+        }
+      }
+    },
+    {
+      "id": 68,
+      "title": "Rematch by Rail",
+      "description": "After the Hall of Fame, beat your neighbor in Kiloude City.",
+      "points": 5,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a5b2>=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a5b2<1_0x 08c7a5b2>=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "기차 타고 재대결",
+          "description": "전당등록 후, 기남시티에서 이웃에게 승리"
+        },
+        "zh-cn": {
+          "title": "乘火车再战",
+          "description": "登入名人堂后，在奇楠市击败邻居。"
+        },
+        "zh-hant": {
+          "title": "搭火車再戰",
+          "description": "登入名人堂後，在奇楠市擊敗鄰居。"
+        }
+      }
+    },
+    {
+      "id": 69,
+      "title": "Night Shift",
+      "description": "Find all 11 Mega Stones that glow on the ground from 8 to 9 pm, once your Mega Ring has been made stronger.",
+      "points": 10,
+      "trigger": "A:d0xM08c7a6de_A:d0xO08c7a6de_A:d0xP08c7a6de_A:d0xQ08c7a6de_A:d0xR08c7a6de_A:d0xS08c7a6de_A:d0xT08c7a6de_A:d0xM08c7a6df_A:d0xN08c7a6df_A:d0xO08c7a6df_K:d0xP08c7a6df_N:0xX08c79c2c!=0.120._P:{recall}>=11.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<11_A:0xM08c7a6de_A:0xO08c7a6de_A:0xP08c7a6de_A:0xQ08c7a6de_A:0xR08c7a6de_A:0xS08c7a6de_A:0xT08c7a6de_A:0xM08c7a6df_A:0xN08c7a6df_A:0xO08c7a6df_M:0xP08c7a6df>=11SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "야간 근무",
+          "description": "메가링이 강화된 뒤, 오후 8시부터 9시까지 땅에서 빛나는 메가스톤 11개 모두 찾기"
+        },
+        "zh-cn": {
+          "title": "夜班",
+          "description": "超级环得到强化后，找齐晚上8点到9点在地上发光的全部11块超级石。"
+        },
+        "zh-hant": {
+          "title": "夜班",
+          "description": "超級環得到強化後，找齊晚上8點到9點在地上發光的全部11顆超級石。"
+        }
+      }
+    },
+    {
+      "id": 70,
+      "title": "The Last File",
+      "description": "After the Hall of Fame, solve all of Looker's cases in Lumiose City.",
+      "points": 10,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0xN08c7a6d1=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xN08c7a6d1=0_0xN08c7a6d1=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "마지막 사건 파일",
+          "description": "전당등록 후, 미르시티에서 핸섬이 의뢰하는 사건 모두 해결"
+        },
+        "zh-cn": {
+          "title": "最后的卷宗",
+          "description": "登入名人堂后，在密阿雷市解决帅哥的所有案件。"
+        },
+        "zh-hant": {
+          "title": "最後的卷宗",
+          "description": "登入名人堂後，在密阿雷市解決帥哥的所有案件。"
+        }
+      }
+    },
+    {
+      "id": 71,
+      "title": "Deep Below",
+      "description": "After the Hall of Fame, catch the Legendary Pokémon at the bottom of Terminus Cave.",
+      "points": 10,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0xO08c7a6d2=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xO08c7a6d2=0_0xO08c7a6d2=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "깊고 깊은 땅속",
+          "description": "전당등록 후, 끝의 동굴 가장 깊은 곳에 있는 전설의 포켓몬 잡기"
+        },
+        "zh-cn": {
+          "title": "地底深处",
+          "description": "登入名人堂后，捕捉终结洞窟最深处的传说的宝可梦。"
+        },
+        "zh-hant": {
+          "title": "地底深處",
+          "description": "登入名人堂後，捕捉終端洞窟最深處的傳說的寶可夢。"
+        }
+      }
+    },
+    {
+      "id": 80,
+      "title": "Lights Out, Lamp On",
+      "description": "After the Hall of Fame, pick up all 15 item balls in Terminus Cave.",
+      "points": 5,
+      "trigger": "A:d0xQ08c7a76a_A:d0xR08c7a76a_A:d0xS08c7a76a_A:d0xT08c7a76a_A:d0xM08c7a76b_A:d0xN08c7a76b_A:d0xO08c7a76b_A:d0xP08c7a76b_A:d0xQ08c7a76b_A:d0xR08c7a76b_A:d0xS08c7a76b_A:d0xT08c7a76b_A:d0xM08c7a76c_A:d0xO08c7a774_K:d0xP08c7a774_N:0xX08c79c2c!=0.120._P:{recall}>=15.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<15_A:0xQ08c7a76a_A:0xR08c7a76a_A:0xS08c7a76a_A:0xT08c7a76a_A:0xM08c7a76b_A:0xN08c7a76b_A:0xO08c7a76b_A:0xP08c7a76b_A:0xQ08c7a76b_A:0xR08c7a76b_A:0xS08c7a76b_A:0xT08c7a76b_A:0xM08c7a76c_A:0xO08c7a774_M:0xP08c7a774>=15SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "캄캄한 동굴, 환한 램프",
+          "description": "전당등록 후, 끝의 동굴에 있는 아이템볼 15개 모두 줍기"
+        },
+        "zh-cn": {
+          "title": "灯灭了，打开头灯",
+          "description": "登入名人堂后，捡起终结洞窟里的全部15个道具球。"
+        },
+        "zh-hant": {
+          "title": "燈滅了，打開頭燈",
+          "description": "登入名人堂後，撿起終端洞窟裡的全部15個道具球。"
+        }
+      }
+    },
+    {
+      "id": 22,
+      "title": "Nobody Else Made It This Far",
+      "description": "Catch Mewtwo.",
+      "points": 10,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0xP08c7a6d2=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xP08c7a6d2=0_0xP08c7a6d2=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "아무도 닿지 못한 곳",
+          "description": "뮤츠 잡기"
+        },
+        "zh-cn": {
+          "title": "无人至此",
+          "description": "捕捉超梦。"
+        },
+        "zh-hant": {
+          "title": "無人至此",
+          "description": "捕捉超夢。"
+        }
+      }
+    },
+    {
+      "id": 72,
+      "title": "Gone to Ground",
+      "description": "Find the roaming Legendary Pokémon where it comes to rest, in the Sea Spirit's Den.",
+      "points": 10,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a594>=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a594<1_0x 08c7a594>=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "방랑의 끝",
+          "description": "칼로스를 떠돌던 전설의 포켓몬을 그 안식처인 해신의 굴에서 찾아내기"
+        },
+        "zh-cn": {
+          "title": "落脚之处",
+          "description": "在海神之穴找到四处游走后在此歇息的传说的宝可梦。"
+        },
+        "zh-hant": {
+          "title": "落腳之處",
+          "description": "在海神之穴找到四處遊走後在此歇息的傳說的寶可夢。"
+        }
+      }
+    },
+    {
+      "id": 73,
+      "title": "Among Friends",
+      "description": "After the Hall of Fame, trade Pokémon with Shauna in Vaniville Town and with the film star in Café Soleil in Lumiose City.",
+      "points": 5,
+      "trigger": "A:d0xS08c7a6cf_K:d0xM08c7a6e0_N:0xX08c79c2c!=0.120._P:{recall}>=2.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<2_A:0xS08c7a6cf_M:0xM08c7a6e0>=2SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "친구 사이니까",
+          "description": "전당등록 후, 조아마을에서 사나와, 미르시티의 솔레유 카페에서 영화배우와 포켓몬 교환"
+        },
+        "zh-cn": {
+          "title": "好友之间",
+          "description": "登入名人堂后，与朝香镇的莎娜以及密阿雷市旭日咖啡馆的电影明星交换宝可梦。"
+        },
+        "zh-hant": {
+          "title": "好友之間",
+          "description": "登入名人堂後，與朝香鎮的莎娜以及密阿雷市旭日咖啡館的電影明星交換寶可夢。"
+        }
+      }
+    },
+    {
+      "id": 74,
+      "title": "Top of the Class",
+      "description": "After the Hall of Fame, reach Master Rank in a Battle Test at the Battle Institute in Lumiose City.",
+      "points": 25,
+      "trigger": "N:0xX08c79c2c!=0.120._P:d0xO08c7a6cb=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xO08c7a6cb=0_0xO08c7a6cb=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "translations": {
+        "ko": {
+          "title": "수석 졸업",
+          "description": "전당등록 후, 미르시티의 트라이얼하우스에서 치르는 배틀검정에서 마스터랭크 달성"
+        },
+        "zh-cn": {
+          "title": "名列前茅",
+          "description": "登入名人堂后，在密阿雷市试炼屋的对战测试中达到大师级。"
+        },
+        "zh-hant": {
+          "title": "名列前茅",
+          "description": "登入名人堂後，在密阿雷市試煉屋的對戰測試中達到大師級。"
+        }
+      }
+    }
+  ]
+}
