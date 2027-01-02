@@ -12,7 +12,7 @@ stay locked when it should not.
 | --- | --- | --- | --- |
 | `0004000000055E00.json` | Pokémon Y, version 1.0 | 80, for 445 points | [docs/games/pokemon-y.md](../docs/games/pokemon-y.md); ids 1 to 7 seen to unlock |
 | `000400000011C500.json` | Pokémon Alpha Sapphire, version 1.0 | 84, for 563 points | [docs/games/alpha-sapphire.md](../docs/games/alpha-sapphire.md); ids 1 to 5 seen to unlock |
-| `00040000001B5100.json` | Pokémon Ultra Moon, version 1.0 | 90, for 896 points | [docs/games/ultra-moon.md](../docs/games/ultra-moon.md); id 36 seen to unlock |
+| `00040000001B5100.json` | Pokémon Ultra Moon, version 1.0 | 89, for 891 points | [docs/games/ultra-moon.md](../docs/games/ultra-moon.md); id 36 seen to unlock |
 
 Version 1.0 is a cartridge or eShop copy with no update installed. An update of Pokémon Y or Alpha
 Sapphire moves every address, and the draft is expected to do nothing then. For Ultra Moon the

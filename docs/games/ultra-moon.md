@@ -2,7 +2,7 @@
 
 Title ID `00040000001B5100`. The cartridge the draft was made for has the product code
 `CTR-P-A2BA`. The draft is [`drafts/00040000001B5100.json`](../../drafts/00040000001B5100.json),
-revision 7: 90 achievements, 896 points, written by `tools/games/ultra_moon.py`.
+revision 8: 89 achievements, 891 points, written by `tools/games/ultra_moon.py`.
 
 **Played so far** (2027-01-02, version 1.0, a new game up to the second morning, in Azahar 2126.0):
 id 36 unlocked at the moment the Pokédex was handed over, and nothing unlocked that should not. The
@@ -21,8 +21,7 @@ of the battle won, an item ball when it is picked up.
 - **What can be missed:** nothing, as far as the scripts show. Item balls and the Trainers counted
   here stay, and the Tapu, Zygarde and Necrozma come back after the next win at the League if they
   were beaten and not caught. Not checked: that Po Town and the Shady House stay open (62).
-- **How many times to play:** once, from a new game with the set loaded. A save that is already
-  past something can not earn it.
+- **How many times to play:** once. What a save is past already is credited without a notice.
 - **Not possible alone, probably:** the five Pokédex stamps (9 to 13) very likely need species that
   only Ultra Sun has. 14 to 16 are three streaks of 50 wins. Both are against
   [our own rules](../set-design.md) and are older than those; what becomes of them is open.
@@ -111,14 +110,11 @@ use them before that is explained.
 
 Every trigger is an event behind a guard: the byte at `MyStatus + 0x04` is 33, the number of
 Ultra Moon in the save, and the trainer ID at `MyStatus` is not 0 and has been the same for 120
-frames. Loading a save that is already past something does not unlock it. How that works, what it
-costs and which two cases it does not catch is in
+frames. What a save is past already when it is loaded is credited without a notice. How that works,
+what it costs and which two cases it does not catch is in
 [the notes on Pokémon Y](pokemon-y.md#loading-a-save-is-not-an-event).
 
-Progress is shown only while the guard holds, and only for what is still ahead. An achievement
-that the save is already past stays locked and stays at 0 in the list: 0 of 32 Boxes, with all 32
-there. That is why the descriptions name the moment ("Reach", "Get") and not the state ("Hold",
-"Have").
+Progress is shown only while the guard holds, and only for what is still ahead.
 
 | Value | Where | Size | Source |
 | --- | --- | --- | --- |
@@ -148,7 +144,7 @@ and "name" that only the game's own name for the flag says so.
 | Id | What | Reads | Source |
 | --- | --- | --- | --- |
 | 1, 2 | Z-Moves, Mega Evolution | `MyStatus + 0x78` | See above |
-| 3 to 17 | Stamps | Stamp `id - 3`, table below | See above |
+| 4 to 17 | Stamps | Stamp `id - 3`, table below | See above |
 | 18, 19, 34 | 100,000, 1,000,000 and 9,999,999 Poké Dollars | Money | See above |
 | 20, 35 | 100 and 1,000 BP | BP | See above |
 | 21 to 24 | 1, 10, 18 and 25 Z-Crystals | Bag | See above |
@@ -200,6 +196,8 @@ Trainer `t` is flag `3036 + t`.
 
 **What is easy to get wrong here:**
 
+- Stamp 0, "Official Pokémon Trainer", is set before a new game even has a trainer ID. Up to revision
+  7 it was id 3, and nobody could have earned it.
 - The flags 4121 to 4125 are named after five trials, and no script sets them. Up to revision 4
   ids 39 to 43 read them and could never have unlocked. The script of each trial sets 132 to 136.
 - All nine plates count as found from the first minute. The third grand trial lays them out, and
@@ -265,19 +263,20 @@ Back up the save first. Steps 1 and 2 can be done on any save; 3 and 4 want a ne
 3. Done: in a new game 36 unlocks at the moment itself.
 4. On Route 1, beat the three Trainers and pick up an item ball, and see 49 and 50 count up. They
    show whether the flags of Trainers and item balls are where they should be.
-5. Go on to the first trial (38) and the first grand trial (45), and note which of 1, 3, 4, 21, 38
+5. Go on to the first trial (38) and the first grand trial (45), and note which of 1, 4, 21, 38
    and 45 unlock, and when. 45 and 4 should come in the same scene, and so on for each island.
 6. Save, and press L + R + Start. Watch the trainer ID and `0x330138CF` on the way to the title
    screen and back into the game. Nothing may unlock.
-7. Start the game again with a save that is far along, unlocks deleted. Nothing may unlock.
+7. Start the game again with a save that is far along, unlocks deleted. What it is past has to be
+   credited without a notice, and nothing else.
 8. At the Water trial, see that 39 unlocks: it stands for the change from 4121 to 132.
 9. Enter Heahea City (52). Arrival flags of smaller places were seen to change on entering.
 10. On Route 8, two Trainers stand side by side. See whether 83 counts both.
 11. 93: lose the battle in Ultra Megalopolis once. It may unlock only when it is won.
 12. After the third grand trial, see that 56 stays locked and the nine plates can be found.
 
-What happens in the first two seconds after a save or a savestate was loaded does not count, and
-that is no sign of a wrong address. See the notes on Pokémon Y.
+What happens in the first two seconds after a save or a savestate was loaded is credited without a
+notice, and that is no sign of a wrong address. See the notes on Pokémon Y.
 
 Memory is read with desktop Azahar, its RPC server turned on in the settings, and
 `tools/bench/bench.py` of this repository. The cheat files of the databases below can be put in
@@ -288,6 +287,7 @@ Azahar's `cheats/00040000001B5100.txt` to see whether a v1.0 code does what its 
 - **Mantine Surf scores** (`base + 0x3A1C` to `0x3A28`): a beach nobody has surfed may not hold 0.
   **Festival Plaza rank**: it may not be possible to raise it without going online. Ids 28, 29 and
   32 were theirs in revision 2 and stay unused.
+- **Id 3** was stamp 0 and stays unused; see above.
 - **Id 44** was flag 4126 and stays unused. Its name says Fairy, but the trial in the canyon sets it.
 - **"Your first Ultra Beast"**: catching Pheromosa sets no flag. So 91 names the four that have one.
 - **The Mimikyu in Pikachu Valley** (flag 646): it comes once in 10,000 tries.

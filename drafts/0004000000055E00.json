@@ -2,7 +2,7 @@
   "format": 1,
   "title_id": "0004000000055E00",
   "title": "Pokémon Y",
-  "revision": 4,
+  "revision": 5,
   "authors": [
     "ievy3"
   ],
@@ -13,6 +13,7 @@
       "description": "Receive the Pokédex.",
       "points": 1,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0xO08c7a802=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xO08c7a802=0_0xO08c7a802=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0xO08c7a802=1SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "첫 페이지",
@@ -34,6 +35,7 @@
       "description": "Finish your first Trainer battle, against Shauna in Aquacorde Town.",
       "points": 1,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a4b0>=3.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a4b0<3_0x 08c7a4b0>=3SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0x 08c7a4b0>=3SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "개막전",
@@ -55,6 +57,7 @@
       "description": "Take the Potion from the man in the apron who walks about outside the shop in Aquacorde Town.",
       "points": 1,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0xQ08c7a6cc=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xQ08c7a6cc=0_0xQ08c7a6cc=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0xQ08c7a6cc=1SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "공짜라서 더 좋은",
@@ -76,6 +79,7 @@
       "description": "See the lesson on catching Pokémon on Route 2 to its end.",
       "points": 1,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a4b2>=2.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a4b2<2_0x 08c7a4b2>=2SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0x 08c7a4b2>=2SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "수업 끝!",
@@ -97,6 +101,7 @@
       "description": "Catch up with your neighbor at the far end of Santalune Forest and take the free Poké Ball, before you leave for Route 3.",
       "points": 1,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0xT08c7a6d2=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xT08c7a6d2=0_0xT08c7a6d2=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0xT08c7a6d2=1SR:0xX08c79c2c!=d0xX08c79c2c",
       "missable": true,
       "translations": {
         "ko": {
@@ -119,6 +124,7 @@
       "description": "Get the Roller Skates in Santalune City.",
       "points": 2,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0xR08c7a802=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xR08c7a802=0_0xR08c7a802=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0xR08c7a802=1SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "발에 달린 바퀴",
@@ -140,6 +146,7 @@
       "description": "Trade a Bunnelby for a Farfetch'd in Santalune City.",
       "points": 3,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0xO08c7a6ed=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xO08c7a6ed=0_0xO08c7a6ed=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0xO08c7a6ed=1SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "손안의 새 한 마리",
@@ -161,6 +168,7 @@
       "description": "Walk into a clothes shop for the first time.",
       "points": 1,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0xO08c7a6e6=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xO08c7a6e6=0_0xO08c7a6e6=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0xO08c7a6e6=1SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "아이쇼핑",
@@ -182,6 +190,7 @@
       "description": "Beat every Trainer waiting on Routes 2, 3 and 22 and in Santalune Forest: 14 battles. The two below the waterfall on Route 22 do not count.",
       "points": 5,
       "trigger": "A:d0xN08c7a796_A:d0xR08c7a797_A:d0xM08c7a798_A:d0xP08c7a798_A:d0xR08c7a798_A:d0xO08c7a797_A:d0xP08c7a797_A:d0xS08c7a797_A:d0xN08c7a798_A:d0xT08c7a798_A:d0xN08c7a799_A:d0xT08c7a791_A:d0xM08c7a796_K:d0xN08c7a797_N:0xX08c79c2c!=0.120._P:{recall}>=14.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<14_A:0xN08c7a796_A:0xR08c7a797_A:0xM08c7a798_A:0xP08c7a798_A:0xR08c7a798_A:0xO08c7a797_A:0xP08c7a797_A:0xS08c7a797_A:0xN08c7a798_A:0xT08c7a798_A:0xN08c7a799_A:0xT08c7a791_A:0xM08c7a796_M:0xN08c7a797>=14SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_A:0xN08c7a796_A:0xR08c7a797_A:0xM08c7a798_A:0xP08c7a798_A:0xR08c7a798_A:0xO08c7a797_A:0xP08c7a797_A:0xS08c7a797_A:0xN08c7a798_A:0xT08c7a798_A:0xN08c7a799_A:0xT08c7a791_A:0xM08c7a796_0xN08c7a797>=14SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "새 풀숲, 새 얼굴",
@@ -203,6 +212,7 @@
       "description": "Earn your first Gym Badge.",
       "points": 5,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0xK08c6a6a0>=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xK08c6a6a0<1_0xK08c6a6a0>=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0xK08c6a6a0>=1SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "첫 번째 배지",
@@ -224,6 +234,7 @@
       "description": "Catch your 10th Pokémon.",
       "points": 2,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0xX08c82ab0>=10.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_d0xX08c82ab0<10_M:0xX08c82ab0>=10SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0xX08c82ab0>=10SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "순조로운 출발",
@@ -245,6 +256,7 @@
       "description": "Reach Lumiose City for the first time.",
       "points": 2,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a4fa>=2.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a4fa<2_0x 08c7a4fa>=2SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0x 08c7a4fa>=2SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "눈부신 대도시",
@@ -266,6 +278,7 @@
       "description": "Choose a second partner Pokémon from Professor Sycamore in Lumiose City.",
       "points": 3,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0xT08c7a6df=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xT08c7a6df=0_0xT08c7a6df=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0xT08c7a6df=1SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "또 하나의 파트너",
@@ -287,6 +300,7 @@
       "description": "Make your first PR video at the studio on South Boulevard in Lumiose City.",
       "points": 1,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a554>=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a554<1_0x 08c7a554>=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0x 08c7a554>=1SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "카메라 앞에서",
@@ -308,6 +322,7 @@
       "description": "Meet Mr. Bonding at the gate to Route 5 and get your first O-Powers.",
       "points": 1,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a56e>=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a56e<1_0x 08c7a56e>=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0x 08c7a56e>=1SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "악수로 맺은 유대",
@@ -329,6 +344,7 @@
       "description": "Meet the man who looks after everybody's Pokémon boxes, in Camphrier Town.",
       "points": 1,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0xO08c7a805=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xO08c7a805=0_0xO08c7a805=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0xO08c7a805=1SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "박스 뒤의 그 사람",
@@ -350,6 +366,7 @@
       "description": "Corner the runaway Furfrou in the gardens of Parfum Palace.",
       "points": 3,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a4c4>=5.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a4c4<5_0x 08c7a4c4>=5SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0x 08c7a4c4>=5SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "미로 정원의 술래잡기",
@@ -371,6 +388,7 @@
       "description": "Pick up all 7 item balls in Parfum Palace and its gardens.",
       "points": 3,
       "trigger": "A:d0xN08c7a763_A:d0xS08c7a771_A:d0xT08c7a771_A:d0xM08c7a772_A:d0xT08c7a772_A:d0xM08c7a773_K:d0xT08c7a774_N:0xX08c79c2c!=0.120._P:{recall}>=7.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<7_A:0xN08c7a763_A:0xS08c7a771_A:0xT08c7a771_A:0xM08c7a772_A:0xT08c7a772_A:0xM08c7a773_M:0xT08c7a774>=7SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_A:0xN08c7a763_A:0xS08c7a771_A:0xT08c7a771_A:0xM08c7a772_A:0xT08c7a772_A:0xM08c7a773_0xT08c7a774>=7SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "왕실의 분실물",
@@ -392,6 +410,7 @@
       "description": "Beat every Trainer waiting on Routes 4 and 5: 17 battles.",
       "points": 5,
       "trigger": "A:d0xQ08c7a798_A:d0xS08c7a798_A:d0xT08c7a799_A:d0xM08c7a79a_A:d0xO08c7a79a_A:d0xP08c7a79a_A:d0xQ08c7a79a_A:d0xT08c7a7ca_A:d0xM08c7a7cb_A:d0xR08c7a796_A:d0xS08c7a796_A:d0xM08c7a799_A:d0xN08c7a79c_A:d0xQ08c7a79c_A:d0xM08c7a7a6_A:d0xN08c7a7a6_K:d0xT08c7a7dc_N:0xX08c79c2c!=0.120._P:{recall}>=17.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<17_A:0xQ08c7a798_A:0xS08c7a798_A:0xT08c7a799_A:0xM08c7a79a_A:0xO08c7a79a_A:0xP08c7a79a_A:0xQ08c7a79a_A:0xT08c7a7ca_A:0xM08c7a7cb_A:0xR08c7a796_A:0xS08c7a796_A:0xM08c7a799_A:0xN08c7a79c_A:0xQ08c7a79c_A:0xM08c7a7a6_A:0xN08c7a7a6_M:0xT08c7a7dc>=17SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_A:0xQ08c7a798_A:0xS08c7a798_A:0xT08c7a799_A:0xM08c7a79a_A:0xO08c7a79a_A:0xP08c7a79a_A:0xQ08c7a79a_A:0xT08c7a7ca_A:0xM08c7a7cb_A:0xR08c7a796_A:0xS08c7a796_A:0xM08c7a799_A:0xN08c7a79c_A:0xQ08c7a79c_A:0xM08c7a7a6_A:0xN08c7a7a6_0xT08c7a7dc>=17SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "스케이터 주의",
@@ -413,6 +432,7 @@
       "description": "Read the sign at a photo spot, for example at Parfum Palace, once you have your first Gym Badge.",
       "points": 1,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0xT08c7a6e8=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xT08c7a6e8=0_0xT08c7a6e8=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0xT08c7a6e8=1SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "자, 웃으세요",
@@ -434,6 +454,7 @@
       "description": "Pick up all 21 item balls on Routes 4, 5 and 6.",
       "points": 5,
       "trigger": "A:d0xO08c7a75c_A:d0xP08c7a75c_A:d0xQ08c7a75c_A:d0xR08c7a75c_A:d0xS08c7a75c_A:d0xT08c7a75c_A:d0xM08c7a75d_A:d0xN08c7a75d_A:d0xO08c7a75d_A:d0xP08c7a75d_A:d0xQ08c7a75d_A:d0xR08c7a75d_A:d0xS08c7a75d_A:d0xT08c7a75d_A:d0xM08c7a75e_A:d0xN08c7a75e_A:d0xO08c7a75e_A:d0xP08c7a75e_A:d0xQ08c7a75e_A:d0xR08c7a75e_K:d0xS08c7a75e_N:0xX08c79c2c!=0.120._P:{recall}>=21.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<21_A:0xO08c7a75c_A:0xP08c7a75c_A:0xQ08c7a75c_A:0xR08c7a75c_A:0xS08c7a75c_A:0xT08c7a75c_A:0xM08c7a75d_A:0xN08c7a75d_A:0xO08c7a75d_A:0xP08c7a75d_A:0xQ08c7a75d_A:0xR08c7a75d_A:0xS08c7a75d_A:0xT08c7a75d_A:0xM08c7a75e_A:0xN08c7a75e_A:0xO08c7a75e_A:0xP08c7a75e_A:0xQ08c7a75e_A:0xR08c7a75e_M:0xS08c7a75e>=21SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_A:0xO08c7a75c_A:0xP08c7a75c_A:0xQ08c7a75c_A:0xR08c7a75c_A:0xS08c7a75c_A:0xT08c7a75c_A:0xM08c7a75d_A:0xN08c7a75d_A:0xO08c7a75d_A:0xP08c7a75d_A:0xQ08c7a75d_A:0xR08c7a75d_A:0xS08c7a75d_A:0xT08c7a75d_A:0xM08c7a75e_A:0xN08c7a75e_A:0xO08c7a75e_A:0xP08c7a75e_A:0xQ08c7a75e_A:0xR08c7a75e_0xS08c7a75e>=21SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "길을 벗어나면",
@@ -455,6 +476,7 @@
       "description": "Receive your first title at the Battle Chateau on Route 7.",
       "points": 2,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0xQ08c7a6d7=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xQ08c7a6d7=0_0xQ08c7a6d7=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0xQ08c7a6d7=1SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "이름에 붙은 품격",
@@ -476,6 +498,7 @@
       "description": "Catch the Snorlax on Route 7.",
       "points": 5,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0xN08c7a6e0=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xN08c7a6e0=0_0xN08c7a6e0=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0xN08c7a6e0=1SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "누가 업어 가도 몰라",
@@ -497,6 +520,7 @@
       "description": "Beat every Trainer waiting on Routes 6 and 7 and in Connecting Cave: 14 battles.",
       "points": 5,
       "trigger": "A:d0xT08c7a796_A:d0xM08c7a797_A:d0xN08c7a79a_A:d0xN08c7a79b_A:d0xO08c7a79b_A:d0xP08c7a79b_A:d0xQ08c7a79b_A:d0xO08c7a79c_A:d0xP08c7a79c_A:d0xR08c7a79c_A:d0xS08c7a79c_A:d0xT08c7a79c_A:d0xM08c7a79d_K:d0xP08c7a79d_N:0xX08c79c2c!=0.120._P:{recall}>=14.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<14_A:0xT08c7a796_A:0xM08c7a797_A:0xN08c7a79a_A:0xN08c7a79b_A:0xO08c7a79b_A:0xP08c7a79b_A:0xQ08c7a79b_A:0xO08c7a79c_A:0xP08c7a79c_A:0xR08c7a79c_A:0xS08c7a79c_A:0xT08c7a79c_A:0xM08c7a79d_M:0xP08c7a79d>=14SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_A:0xT08c7a796_A:0xM08c7a797_A:0xN08c7a79a_A:0xN08c7a79b_A:0xO08c7a79b_A:0xP08c7a79b_A:0xQ08c7a79b_A:0xO08c7a79c_A:0xP08c7a79c_A:0xR08c7a79c_A:0xS08c7a79c_A:0xT08c7a79c_A:0xM08c7a79d_0xP08c7a79d>=14SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "관광 시즌",
@@ -518,6 +542,7 @@
       "description": "Choose a fossil in Glittering Cave.",
       "points": 3,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a4d8>=5.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a4d8<5_0x 08c7a4d8>=5SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0x 08c7a4d8>=5SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "과거를 골라 봐",
@@ -539,6 +564,7 @@
       "description": "Get the Bicycle in Cyllage City.",
       "points": 2,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a4dc>=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a4dc<1_0x 08c7a4dc>=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0x 08c7a4dc>=1SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "두 바퀴로 씽씽",
@@ -560,6 +586,7 @@
       "description": "Trade a Luvdisc for a Steelix in Cyllage City.",
       "points": 3,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0xT08c7a6cf=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xT08c7a6cf=0_0xT08c7a6cf=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0xT08c7a6cf=1SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "하트가 강철로",
@@ -581,6 +608,7 @@
       "description": "Earn your second Gym Badge.",
       "points": 5,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0xK08c6a6a0>=2.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_d0xK08c6a6a0<2_M:0xK08c6a6a0>=2SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0xK08c6a6a0>=2SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "두 번째 배지",
@@ -602,6 +630,7 @@
       "description": "Win your first battle against Korrina, in Geosenge Town.",
       "points": 3,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a506>=4.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a506<4_0x 08c7a506>=4SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0x 08c7a506>=4SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "맛보기 한 판",
@@ -623,6 +652,7 @@
       "description": "Beat your neighbor at the Tower of Mastery in Shalour City.",
       "points": 3,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a504>=7.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a504<7_0x 08c7a504>=7SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0x 08c7a504>=7SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "이웃사촌 라이벌",
@@ -644,6 +674,7 @@
       "description": "Earn your third Gym Badge.",
       "points": 5,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0xK08c6a6a0>=3.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_d0xK08c6a6a0<3_M:0xK08c6a6a0>=3SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0xK08c6a6a0>=3SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "세 번째 배지",
@@ -665,6 +696,7 @@
       "description": "Pick up all 19 item balls on Routes 7, 8 and 9 and in Connecting Cave and Glittering Cave.",
       "points": 5,
       "trigger": "A:d0xT08c7a75e_A:d0xM08c7a75f_A:d0xN08c7a75f_A:d0xO08c7a75f_A:d0xQ08c7a771_A:d0xR08c7a774_A:d0xQ08c7a75f_A:d0xR08c7a75f_A:d0xS08c7a75f_A:d0xT08c7a75f_A:d0xM08c7a760_A:d0xN08c7a760_A:d0xO08c7a760_A:d0xP08c7a760_A:d0xQ08c7a760_A:d0xP08c7a75f_A:d0xR08c7a760_A:d0xS08c7a760_K:d0xS08c7a774_N:0xX08c79c2c!=0.120._P:{recall}>=19.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<19_A:0xT08c7a75e_A:0xM08c7a75f_A:0xN08c7a75f_A:0xO08c7a75f_A:0xQ08c7a771_A:0xR08c7a774_A:0xQ08c7a75f_A:0xR08c7a75f_A:0xS08c7a75f_A:0xT08c7a75f_A:0xM08c7a760_A:0xN08c7a760_A:0xO08c7a760_A:0xP08c7a760_A:0xQ08c7a760_A:0xP08c7a75f_A:0xR08c7a760_A:0xS08c7a760_M:0xS08c7a774>=19SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_A:0xT08c7a75e_A:0xM08c7a75f_A:0xN08c7a75f_A:0xO08c7a75f_A:0xQ08c7a771_A:0xR08c7a774_A:0xQ08c7a75f_A:0xR08c7a75f_A:0xS08c7a75f_A:0xT08c7a75f_A:0xM08c7a760_A:0xN08c7a760_A:0xO08c7a760_A:0xP08c7a760_A:0xQ08c7a760_A:0xP08c7a75f_A:0xR08c7a760_A:0xS08c7a760_0xS08c7a774>=19SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "절벽과 바닷가 사이",
@@ -686,6 +718,7 @@
       "description": "Receive the Lucario that has taken to you, at the top of the Tower of Mastery.",
       "points": 3,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0xQ08c7a6dd=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xQ08c7a6dd=0_0xQ08c7a6dd=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0xQ08c7a6dd=1SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "선택받은 트레이너",
@@ -707,6 +740,7 @@
       "description": "Beat every Trainer waiting on Routes 10 and 11 and in Reflection Cave: 17 battles. Team Flare and Sky Trainers do not count.",
       "points": 5,
       "trigger": "A:d0xR08c7a79b_A:d0xS08c7a79b_A:d0xR08c7a79f_A:d0xM08c7a7ce_A:d0xS08c7a79f_A:d0xT08c7a79f_A:d0xM08c7a7a0_A:d0xT08c7a794_A:d0xM08c7a7a3_A:d0xN08c7a7a3_A:d0xO08c7a7a3_A:d0xP08c7a7a3_A:d0xQ08c7a7a3_A:d0xR08c7a7a3_A:d0xR08c7a7a4_A:d0xS08c7a7a5_K:d0xT08c7a7a5_N:0xX08c79c2c!=0.120._P:{recall}>=17.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<17_A:0xR08c7a79b_A:0xS08c7a79b_A:0xR08c7a79f_A:0xM08c7a7ce_A:0xS08c7a79f_A:0xT08c7a79f_A:0xM08c7a7a0_A:0xT08c7a794_A:0xM08c7a7a3_A:0xN08c7a7a3_A:0xO08c7a7a3_A:0xP08c7a7a3_A:0xQ08c7a7a3_A:0xR08c7a7a3_A:0xR08c7a7a4_A:0xS08c7a7a5_M:0xT08c7a7a5>=17SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_A:0xR08c7a79b_A:0xS08c7a79b_A:0xR08c7a79f_A:0xM08c7a7ce_A:0xS08c7a79f_A:0xT08c7a79f_A:0xM08c7a7a0_A:0xT08c7a794_A:0xM08c7a7a3_A:0xN08c7a7a3_A:0xO08c7a7a3_A:0xP08c7a7a3_A:0xQ08c7a7a3_A:0xR08c7a7a3_A:0xR08c7a7a4_A:0xS08c7a7a5_0xT08c7a7a5>=17SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "벽 속의 시선",
@@ -728,6 +762,7 @@
       "description": "Pick up all 15 item balls on Routes 10 and 11 and in Reflection Cave.",
       "points": 5,
       "trigger": "A:d0xT08c7a760_A:d0xM08c7a761_A:d0xN08c7a761_A:d0xO08c7a761_A:d0xP08c7a761_A:d0xQ08c7a761_A:d0xR08c7a761_A:d0xS08c7a761_A:d0xT08c7a761_A:d0xM08c7a762_A:d0xN08c7a762_A:d0xO08c7a762_A:d0xP08c7a762_A:d0xQ08c7a762_K:d0xR08c7a762_N:0xX08c79c2c!=0.120._P:{recall}>=15.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<15_A:0xT08c7a760_A:0xM08c7a761_A:0xN08c7a761_A:0xO08c7a761_A:0xP08c7a761_A:0xQ08c7a761_A:0xR08c7a761_A:0xS08c7a761_A:0xT08c7a761_A:0xM08c7a762_A:0xN08c7a762_A:0xO08c7a762_A:0xP08c7a762_A:0xQ08c7a762_M:0xR08c7a762>=15SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_A:0xT08c7a760_A:0xM08c7a761_A:0xN08c7a761_A:0xO08c7a761_A:0xP08c7a761_A:0xQ08c7a761_A:0xR08c7a761_A:0xS08c7a761_A:0xT08c7a761_A:0xM08c7a762_A:0xN08c7a762_A:0xO08c7a762_A:0xP08c7a762_A:0xQ08c7a762_0xR08c7a762>=15SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "거울에 비친 영광",
@@ -749,6 +784,7 @@
       "description": "Accept the Lapras that is offered to you on Route 12.",
       "points": 2,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a560>=2.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a560<2_0x 08c7a560>=2SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0x 08c7a560>=2SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "한 자리 더 있어요",
@@ -770,6 +806,7 @@
       "description": "Beat every Trainer waiting on Routes 8 and 12 and at Azure Bay: 19 battles. Sky Trainers do not count.",
       "points": 5,
       "trigger": "A:d0xQ08c7a79d_A:d0xR08c7a79d_A:d0xT08c7a79d_A:d0xM08c7a79e_A:d0xN08c7a79e_A:d0xO08c7a79e_A:d0xQ08c7a79e_A:d0xQ08c7a7cd_A:d0xR08c7a7cd_A:d0xR08c7a791_A:d0xM08c7a7a4_A:d0xN08c7a7a4_A:d0xO08c7a7a4_A:d0xP08c7a7a4_A:d0xQ08c7a7a4_A:d0xS08c7a79d_A:d0xS08c7a7cd_A:d0xT08c7a7cd_K:d0xM08c7a7d3_N:0xX08c79c2c!=0.120._P:{recall}>=19.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<19_A:0xQ08c7a79d_A:0xR08c7a79d_A:0xT08c7a79d_A:0xM08c7a79e_A:0xN08c7a79e_A:0xO08c7a79e_A:0xQ08c7a79e_A:0xQ08c7a7cd_A:0xR08c7a7cd_A:0xR08c7a791_A:0xM08c7a7a4_A:0xN08c7a7a4_A:0xO08c7a7a4_A:0xP08c7a7a4_A:0xQ08c7a7a4_A:0xS08c7a79d_A:0xS08c7a7cd_A:0xT08c7a7cd_M:0xM08c7a7d3>=19SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_A:0xQ08c7a79d_A:0xR08c7a79d_A:0xT08c7a79d_A:0xM08c7a79e_A:0xN08c7a79e_A:0xO08c7a79e_A:0xQ08c7a79e_A:0xQ08c7a7cd_A:0xR08c7a7cd_A:0xR08c7a791_A:0xM08c7a7a4_A:0xN08c7a7a4_A:0xO08c7a7a4_A:0xP08c7a7a4_A:0xQ08c7a7a4_A:0xS08c7a79d_A:0xS08c7a7cd_A:0xT08c7a7cd_0xM08c7a7d3>=19SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "맑은 날의 승부사들",
@@ -791,6 +828,7 @@
       "description": "Earn your fourth Gym Badge.",
       "points": 5,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0xK08c6a6a0>=4.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_d0xK08c6a6a0<4_M:0xK08c6a6a0>=4SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0xK08c6a6a0>=4SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "네 번째 배지",
@@ -812,6 +850,7 @@
       "description": "Pick up all 16 item balls on Routes 12 and 13 and at Azure Bay.",
       "points": 5,
       "trigger": "A:d0xS08c7a762_A:d0xT08c7a762_A:d0xM08c7a763_A:d0xO08c7a763_A:d0xM08c7a764_A:d0xN08c7a764_A:d0xO08c7a764_A:d0xP08c7a764_A:d0xQ08c7a764_A:d0xR08c7a764_A:d0xP08c7a763_A:d0xQ08c7a763_A:d0xR08c7a763_A:d0xS08c7a763_A:d0xT08c7a763_K:d0xN08c7a774_N:0xX08c79c2c!=0.120._P:{recall}>=16.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<16_A:0xS08c7a762_A:0xT08c7a762_A:0xM08c7a763_A:0xO08c7a763_A:0xM08c7a764_A:0xN08c7a764_A:0xO08c7a764_A:0xP08c7a764_A:0xQ08c7a764_A:0xR08c7a764_A:0xP08c7a763_A:0xQ08c7a763_A:0xR08c7a763_A:0xS08c7a763_A:0xT08c7a763_M:0xN08c7a774>=16SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_A:0xS08c7a762_A:0xT08c7a762_A:0xM08c7a763_A:0xO08c7a763_A:0xM08c7a764_A:0xN08c7a764_A:0xO08c7a764_A:0xP08c7a764_A:0xQ08c7a764_A:0xR08c7a764_A:0xP08c7a763_A:0xQ08c7a763_A:0xR08c7a763_A:0xS08c7a763_A:0xT08c7a763_0xN08c7a774>=16SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "모래와 해초",
@@ -833,6 +872,7 @@
       "description": "Drive Team Flare out of the Kalos Power Plant.",
       "points": 5,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a4ea>=3.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a4ea<3_0x 08c7a4ea>=3SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0x 08c7a4ea>=3SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "다시 켜진 불",
@@ -854,6 +894,7 @@
       "description": "Earn your fifth Gym Badge.",
       "points": 10,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0xK08c6a6a0>=5.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_d0xK08c6a6a0<5_M:0xK08c6a6a0>=5SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0xK08c6a6a0>=5SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "다섯 번째 배지",
@@ -875,6 +916,7 @@
       "description": "Catch your 50th Pokémon.",
       "points": 5,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0xX08c82ab0>=50.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_d0xX08c82ab0<50_M:0xX08c82ab0>=50SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0xX08c82ab0>=50SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "능숙한 손놀림",
@@ -896,6 +938,7 @@
       "description": "Meet the strange visitor on the second floor of an office building on North Boulevard in Lumiose City.",
       "points": 2,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a590>=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a590<1_0x 08c7a590>=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0x 08c7a590>=1SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "2층의 오싹한 기운",
@@ -917,6 +960,7 @@
       "description": "Do a job at Hotel Richissime in Lumiose City perfectly.",
       "points": 3,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a65c>=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a65c<1_0x 08c7a65c>=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0x 08c7a65c>=1SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "오늘의 우수 사원",
@@ -938,6 +982,7 @@
       "description": "Finish a meal at Restaurant Le Nah in Lumiose City with every battle won in exactly the advised number of turns and nobody fainting.",
       "points": 10,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0xT08c7a6f4=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xT08c7a6f4=0_0xT08c7a6f4=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0xT08c7a6f4=1SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "딱 알맞은 굽기",
@@ -959,6 +1004,7 @@
       "description": "Earn your sixth Gym Badge.",
       "points": 10,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0xK08c6a6a0>=6.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_d0xK08c6a6a0<6_M:0xK08c6a6a0>=6SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0xK08c6a6a0>=6SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "여섯 번째 배지",
@@ -980,6 +1026,7 @@
       "description": "Reach 100,000 Poké Dollars.",
       "points": 5,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0xX08c6a69c>=100000.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_d0xX08c6a69c<100000_M:0xX08c6a69c>=100000SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0xX08c6a69c>=100000SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "두둑한 지갑",
@@ -1001,6 +1048,7 @@
       "description": "Free the Poké Ball Factory from Team Flare.",
       "points": 5,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a510>=2.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a510<2_0x 08c7a510>=2SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0x 08c7a510>=2SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "생산 재개",
@@ -1022,6 +1070,7 @@
       "description": "Learn the last Roller Skate trick from the boss in the Lost Hotel. He wants you to know all the others first.",
       "points": 5,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0xP08c7a806=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xP08c7a806=0_0xP08c7a806=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0xP08c7a806=1SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "묘기 대행진",
@@ -1043,6 +1092,7 @@
       "description": "Get all three fishing rods: in Ambrette Town, in Coumarine City and on Route 16.",
       "points": 3,
       "trigger": "A:d0xO08c7a6db_A:d0xO08c7a6ea_K:d0xO08c7a6f4_N:0xX08c79c2c!=0.120._P:{recall}>=3.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<3_A:0xO08c7a6db_A:0xO08c7a6ea_M:0xO08c7a6f4>=3SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_A:0xO08c7a6db_A:0xO08c7a6ea_0xO08c7a6f4>=3SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "강태공의 길",
@@ -1064,6 +1114,7 @@
       "description": "Beat every Trainer waiting on Routes 14, 15 and 16 and in the Lost Hotel: 29 battles. Sky Trainers do not count.",
       "points": 10,
       "trigger": "A:d0xM08c7a7a5_A:d0xN08c7a7a5_A:d0xO08c7a7a5_A:d0xQ08c7a7a5_A:d0xR08c7a7a5_A:d0xS08c7a7be_A:d0xT08c7a7be_A:d0xT08c7a7c3_A:d0xS08c7a7c4_A:d0xM08c7a7c7_A:d0xN08c7a7c7_A:d0xO08c7a7c7_A:d0xP08c7a7c7_A:d0xM08c7a7bf_A:d0xS08c7a7c2_A:d0xT08c7a7c2_A:d0xM08c7a7c3_A:d0xM08c7a7c4_A:d0xT08c7a7c4_A:d0xO08c7a7c6_A:d0xP08c7a7c6_A:d0xM08c7a7d6_A:d0xN08c7a7d6_A:d0xM08c7a7c2_A:d0xN08c7a7c2_A:d0xO08c7a7c2_A:d0xP08c7a7c2_A:d0xQ08c7a7c2_K:d0xT08c7a7c6_N:0xX08c79c2c!=0.120._P:{recall}>=29.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<29_A:0xM08c7a7a5_A:0xN08c7a7a5_A:0xO08c7a7a5_A:0xQ08c7a7a5_A:0xR08c7a7a5_A:0xS08c7a7be_A:0xT08c7a7be_A:0xT08c7a7c3_A:0xS08c7a7c4_A:0xM08c7a7c7_A:0xN08c7a7c7_A:0xO08c7a7c7_A:0xP08c7a7c7_A:0xM08c7a7bf_A:0xS08c7a7c2_A:0xT08c7a7c2_A:0xM08c7a7c3_A:0xM08c7a7c4_A:0xT08c7a7c4_A:0xO08c7a7c6_A:0xP08c7a7c6_A:0xM08c7a7d6_A:0xN08c7a7d6_A:0xM08c7a7c2_A:0xN08c7a7c2_A:0xO08c7a7c2_A:0xP08c7a7c2_A:0xQ08c7a7c2_M:0xT08c7a7c6>=29SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_A:0xM08c7a7a5_A:0xN08c7a7a5_A:0xO08c7a7a5_A:0xQ08c7a7a5_A:0xR08c7a7a5_A:0xS08c7a7be_A:0xT08c7a7be_A:0xT08c7a7c3_A:0xS08c7a7c4_A:0xM08c7a7c7_A:0xN08c7a7c7_A:0xO08c7a7c7_A:0xP08c7a7c7_A:0xM08c7a7bf_A:0xS08c7a7c2_A:0xT08c7a7c2_A:0xM08c7a7c3_A:0xM08c7a7c4_A:0xT08c7a7c4_A:0xO08c7a7c6_A:0xP08c7a7c6_A:0xM08c7a7d6_A:0xN08c7a7d6_A:0xM08c7a7c2_A:0xN08c7a7c2_A:0xO08c7a7c2_A:0xP08c7a7c2_A:0xQ08c7a7c2_0xT08c7a7c6>=29SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "기나긴 습지 산책",
@@ -1085,6 +1136,7 @@
       "description": "Pick up all 24 item balls on Routes 14, 15 and 16 and in the Lost Hotel. The Plate above the waterfall on Route 15 does not count.",
       "points": 10,
       "trigger": "A:d0xS08c7a764_A:d0xT08c7a764_A:d0xM08c7a765_A:d0xN08c7a765_A:d0xO08c7a765_A:d0xP08c7a765_A:d0xQ08c7a773_A:d0xN08c7a766_A:d0xO08c7a766_A:d0xP08c7a766_A:d0xQ08c7a766_A:d0xR08c7a766_A:d0xS08c7a766_A:d0xT08c7a766_A:d0xN08c7a767_A:d0xO08c7a767_A:d0xP08c7a767_A:d0xQ08c7a767_A:d0xR08c7a767_A:d0xS08c7a767_A:d0xT08c7a767_A:d0xM08c7a768_A:d0xN08c7a768_K:d0xO08c7a768_N:0xX08c79c2c!=0.120._P:{recall}>=24.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<24_A:0xS08c7a764_A:0xT08c7a764_A:0xM08c7a765_A:0xN08c7a765_A:0xO08c7a765_A:0xP08c7a765_A:0xQ08c7a773_A:0xN08c7a766_A:0xO08c7a766_A:0xP08c7a766_A:0xQ08c7a766_A:0xR08c7a766_A:0xS08c7a766_A:0xT08c7a766_A:0xN08c7a767_A:0xO08c7a767_A:0xP08c7a767_A:0xQ08c7a767_A:0xR08c7a767_A:0xS08c7a767_A:0xT08c7a767_A:0xM08c7a768_A:0xN08c7a768_M:0xO08c7a768>=24SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_A:0xS08c7a764_A:0xT08c7a764_A:0xM08c7a765_A:0xN08c7a765_A:0xO08c7a765_A:0xP08c7a765_A:0xQ08c7a773_A:0xN08c7a766_A:0xO08c7a766_A:0xP08c7a766_A:0xQ08c7a766_A:0xR08c7a766_A:0xS08c7a766_A:0xT08c7a766_A:0xN08c7a767_A:0xO08c7a767_A:0xP08c7a767_A:0xQ08c7a767_A:0xR08c7a767_A:0xS08c7a767_A:0xT08c7a767_A:0xM08c7a768_A:0xN08c7a768_0xO08c7a768>=24SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "양말이 젖어도 좋아",
@@ -1106,6 +1158,7 @@
       "description": "Beat Team Flare in Frost Cavern.",
       "points": 5,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a518>=3.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a518<3_0x 08c7a518>=3SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0x 08c7a518>=3SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "찬바람 맞은 악당들",
@@ -1127,6 +1180,7 @@
       "description": "Earn your seventh Gym Badge.",
       "points": 10,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0xK08c6a6a0>=7.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_d0xK08c6a6a0<7_M:0xK08c6a6a0>=7SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0xK08c6a6a0>=7SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "일곱 번째 배지",
@@ -1148,6 +1202,7 @@
       "description": "Catch the Legendary Pokémon that Team Flare is after.",
       "points": 5,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a55c>=6.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a55c<6_0x 08c7a55c>=6SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0x 08c7a55c>=6SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "전설과의 대면",
@@ -1169,6 +1224,7 @@
       "description": "Put an end to Team Flare's plans.",
       "points": 10,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a506>=8.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a506<8_0x 08c7a506>=8SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0x 08c7a506>=8SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "꺼져 버린 불꽃",
@@ -1190,6 +1246,7 @@
       "description": "Beat your three friends on Route 19, one after the other.",
       "points": 5,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a544>=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a544<1_0x 08c7a544>=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0x 08c7a544>=1SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "쉴 틈 없는 3연전",
@@ -1211,6 +1268,7 @@
       "description": "Beat every Trainer waiting in Frost Cavern and Terminus Cave and on Routes 18, 19 and 20: 39 battles. Team Flare and Sky Trainers do not count.",
       "points": 10,
       "trigger": "A:d0xR08c7a7bf_A:d0xR08c7a7c2_A:d0xP08c7a7c3_A:d0xR08c7a7c4_A:d0xT08c7a7c5_A:d0xR08c7a7be_A:d0xS08c7a7c3_A:d0xM08c7a7c5_A:d0xS08c7a7c6_A:d0xQ08c7a7c7_A:d0xR08c7a7c7_A:d0xS08c7a7c7_A:d0xS08c7a7d6_A:d0xT08c7a7d6_A:d0xM08c7a7d7_A:d0xN08c7a7d7_A:d0xO08c7a7d7_A:d0xR08c7a7bd_A:d0xN08c7a7be_A:d0xP08c7a7bf_A:d0xQ08c7a7bf_A:d0xM08c7a7c0_A:d0xT08c7a7c0_A:d0xN08c7a7c3_A:d0xO08c7a7c3_A:d0xN08c7a7c5_A:d0xO08c7a7c5_A:d0xP08c7a7c5_A:d0xQ08c7a7c5_A:d0xS08c7a7bf_A:d0xT08c7a7bf_A:d0xQ08c7a7c0_A:d0xR08c7a7c0_A:d0xS08c7a7c0_A:d0xQ08c7a7c3_A:d0xR08c7a7c3_A:d0xM08c7a7c6_A:d0xN08c7a7c6_K:d0xR08c7a7c6_N:0xX08c79c2c!=0.120._P:{recall}>=39.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<39_A:0xR08c7a7bf_A:0xR08c7a7c2_A:0xP08c7a7c3_A:0xR08c7a7c4_A:0xT08c7a7c5_A:0xR08c7a7be_A:0xS08c7a7c3_A:0xM08c7a7c5_A:0xS08c7a7c6_A:0xQ08c7a7c7_A:0xR08c7a7c7_A:0xS08c7a7c7_A:0xS08c7a7d6_A:0xT08c7a7d6_A:0xM08c7a7d7_A:0xN08c7a7d7_A:0xO08c7a7d7_A:0xR08c7a7bd_A:0xN08c7a7be_A:0xP08c7a7bf_A:0xQ08c7a7bf_A:0xM08c7a7c0_A:0xT08c7a7c0_A:0xN08c7a7c3_A:0xO08c7a7c3_A:0xN08c7a7c5_A:0xO08c7a7c5_A:0xP08c7a7c5_A:0xQ08c7a7c5_A:0xS08c7a7bf_A:0xT08c7a7bf_A:0xQ08c7a7c0_A:0xR08c7a7c0_A:0xS08c7a7c0_A:0xQ08c7a7c3_A:0xR08c7a7c3_A:0xM08c7a7c6_A:0xN08c7a7c6_M:0xR08c7a7c6>=39SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_A:0xR08c7a7bf_A:0xR08c7a7c2_A:0xP08c7a7c3_A:0xR08c7a7c4_A:0xT08c7a7c5_A:0xR08c7a7be_A:0xS08c7a7c3_A:0xM08c7a7c5_A:0xS08c7a7c6_A:0xQ08c7a7c7_A:0xR08c7a7c7_A:0xS08c7a7c7_A:0xS08c7a7d6_A:0xT08c7a7d6_A:0xM08c7a7d7_A:0xN08c7a7d7_A:0xO08c7a7d7_A:0xR08c7a7bd_A:0xN08c7a7be_A:0xP08c7a7bf_A:0xQ08c7a7bf_A:0xM08c7a7c0_A:0xT08c7a7c0_A:0xN08c7a7c3_A:0xO08c7a7c3_A:0xN08c7a7c5_A:0xO08c7a7c5_A:0xP08c7a7c5_A:0xQ08c7a7c5_A:0xS08c7a7bf_A:0xT08c7a7bf_A:0xQ08c7a7c0_A:0xR08c7a7c0_A:0xS08c7a7c0_A:0xQ08c7a7c3_A:0xR08c7a7c3_A:0xM08c7a7c6_A:0xN08c7a7c6_0xR08c7a7c6>=39SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "멀리 돌아가는 길",
@@ -1232,6 +1290,7 @@
       "description": "Trade a Jigglypuff for a Bisharp in Snowbelle City.",
       "points": 3,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0xN08c7a6cf=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xN08c7a6cf=0_0xN08c7a6cf=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0xN08c7a6cf=1SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "날 선 교환",
@@ -1253,6 +1312,7 @@
       "description": "Get the gifts for seeing 20 Pokémon of Central Kalos, 40 of Coastal Kalos and 70 of Mountain Kalos, in Lumiose City, Shalour City and Dendemille Town.",
       "points": 5,
       "trigger": "A:d0xS08c7a6ca_A:d0xT08c7a6ca_K:d0xN08c7a6ce_N:0xX08c79c2c!=0.120._P:{recall}>=3.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<3_A:0xS08c7a6ca_A:0xT08c7a6ca_M:0xN08c7a6ce>=3SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_A:0xS08c7a6ca_A:0xT08c7a6ca_0xN08c7a6ce>=3SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "참 잘했어요 세 번",
@@ -1274,6 +1334,7 @@
       "description": "Earn your eighth Gym Badge.",
       "points": 10,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0xK08c6a6a0>=8.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_d0xK08c6a6a0<8_M:0xK08c6a6a0>=8SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0xK08c6a6a0>=8SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "여덟 번째 배지",
@@ -1295,6 +1356,7 @@
       "description": "Pick up all 12 item balls in Santalune Forest and on Routes 3 and 22. The last ones need Surf, Strength and Waterfall.",
       "points": 5,
       "trigger": "A:d0xQ08c7a75b_A:d0xR08c7a75b_A:d0xS08c7a75b_A:d0xT08c7a75b_A:d0xM08c7a75c_A:d0xN08c7a75c_A:d0xT08c7a773_A:d0xO08c7a75b_A:d0xP08c7a75b_A:d0xN08c7a773_A:d0xR08c7a773_K:d0xS08c7a773_N:0xX08c79c2c!=0.120._P:{recall}>=12.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<12_A:0xQ08c7a75b_A:0xR08c7a75b_A:0xS08c7a75b_A:0xT08c7a75b_A:0xM08c7a75c_A:0xN08c7a75c_A:0xT08c7a773_A:0xO08c7a75b_A:0xP08c7a75b_A:0xN08c7a773_A:0xR08c7a773_M:0xS08c7a773>=12SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_A:0xQ08c7a75b_A:0xR08c7a75b_A:0xS08c7a75b_A:0xT08c7a75b_A:0xM08c7a75c_A:0xN08c7a75c_A:0xT08c7a773_A:0xO08c7a75b_A:0xP08c7a75b_A:0xN08c7a773_A:0xR08c7a773_0xS08c7a773>=12SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "덤불 밑까지 샅샅이",
@@ -1316,6 +1378,7 @@
       "description": "Pick up all 17 item balls in Frost Cavern and on Routes 17 and 18. Two of them lie behind a waterfall.",
       "points": 5,
       "trigger": "A:d0xR08c7a769_A:d0xS08c7a769_A:d0xT08c7a769_A:d0xM08c7a76a_A:d0xN08c7a76a_A:d0xO08c7a76a_A:d0xP08c7a76a_A:d0xP08c7a768_A:d0xQ08c7a768_A:d0xR08c7a768_A:d0xS08c7a768_A:d0xT08c7a768_A:d0xM08c7a769_A:d0xN08c7a769_A:d0xO08c7a769_A:d0xP08c7a769_K:d0xQ08c7a769_N:0xX08c79c2c!=0.120._P:{recall}>=17.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<17_A:0xR08c7a769_A:0xS08c7a769_A:0xT08c7a769_A:0xM08c7a76a_A:0xN08c7a76a_A:0xO08c7a76a_A:0xP08c7a76a_A:0xP08c7a768_A:0xQ08c7a768_A:0xR08c7a768_A:0xS08c7a768_A:0xT08c7a768_A:0xM08c7a769_A:0xN08c7a769_A:0xO08c7a769_A:0xP08c7a769_M:0xQ08c7a769>=17SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_A:0xR08c7a769_A:0xS08c7a769_A:0xT08c7a769_A:0xM08c7a76a_A:0xN08c7a76a_A:0xO08c7a76a_A:0xP08c7a76a_A:0xP08c7a768_A:0xQ08c7a768_A:0xR08c7a768_A:0xS08c7a768_A:0xT08c7a768_A:0xM08c7a769_A:0xN08c7a769_A:0xO08c7a769_A:0xP08c7a769_0xQ08c7a769>=17SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "손은 시려도 주머니는 가득",
@@ -1337,6 +1400,7 @@
       "description": "Pick up all 15 item balls on Routes 19 and 20 and in the Pokémon Village.",
       "points": 5,
       "trigger": "A:d0xN08c7a76c_A:d0xO08c7a76c_A:d0xP08c7a76c_A:d0xQ08c7a76c_A:d0xR08c7a76c_A:d0xS08c7a76c_A:d0xT08c7a76c_A:d0xM08c7a76d_A:d0xN08c7a76d_A:d0xO08c7a76d_A:d0xP08c7a76d_A:d0xQ08c7a76d_A:d0xR08c7a76d_A:d0xS08c7a76d_K:d0xT08c7a76d_N:0xX08c79c2c!=0.120._P:{recall}>=15.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<15_A:0xN08c7a76c_A:0xO08c7a76c_A:0xP08c7a76c_A:0xQ08c7a76c_A:0xR08c7a76c_A:0xS08c7a76c_A:0xT08c7a76c_A:0xM08c7a76d_A:0xN08c7a76d_A:0xO08c7a76d_A:0xP08c7a76d_A:0xQ08c7a76d_A:0xR08c7a76d_A:0xS08c7a76d_M:0xT08c7a76d>=15SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_A:0xN08c7a76c_A:0xO08c7a76c_A:0xP08c7a76c_A:0xQ08c7a76c_A:0xR08c7a76c_A:0xS08c7a76c_A:0xT08c7a76c_A:0xM08c7a76d_A:0xN08c7a76d_A:0xO08c7a76d_A:0xP08c7a76d_A:0xQ08c7a76d_A:0xR08c7a76d_A:0xS08c7a76d_0xT08c7a76d>=15SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "진흙과 이끼와 보물",
@@ -1358,6 +1422,7 @@
       "description": "Beat every Trainer waiting on Route 21, on Victory Road and below the waterfall on Route 22: 28 battles. Your neighbor does not count.",
       "points": 10,
       "trigger": "A:d0xM08c7a7be_A:d0xQ08c7a7be_A:d0xO08c7a7c4_A:d0xQ08c7a7c4_A:d0xQ08c7a7c6_A:d0xR08c7a799_A:d0xS08c7a799_A:d0xP08c7a7d3_A:d0xQ08c7a7d3_A:d0xR08c7a7d3_A:d0xS08c7a7d3_A:d0xT08c7a7d3_A:d0xM08c7a7d4_A:d0xN08c7a7d4_A:d0xO08c7a7d4_A:d0xP08c7a7d4_A:d0xQ08c7a7d4_A:d0xR08c7a7d4_A:d0xS08c7a7d4_A:d0xT08c7a7d4_A:d0xM08c7a7d5_A:d0xN08c7a7d5_A:d0xO08c7a7d5_A:d0xP08c7a7d5_A:d0xQ08c7a7d5_A:d0xR08c7a7d5_A:d0xS08c7a7d5_K:d0xT08c7a7d5_N:0xX08c79c2c!=0.120._P:{recall}>=28.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<28_A:0xM08c7a7be_A:0xQ08c7a7be_A:0xO08c7a7c4_A:0xQ08c7a7c4_A:0xQ08c7a7c6_A:0xR08c7a799_A:0xS08c7a799_A:0xP08c7a7d3_A:0xQ08c7a7d3_A:0xR08c7a7d3_A:0xS08c7a7d3_A:0xT08c7a7d3_A:0xM08c7a7d4_A:0xN08c7a7d4_A:0xO08c7a7d4_A:0xP08c7a7d4_A:0xQ08c7a7d4_A:0xR08c7a7d4_A:0xS08c7a7d4_A:0xT08c7a7d4_A:0xM08c7a7d5_A:0xN08c7a7d5_A:0xO08c7a7d5_A:0xP08c7a7d5_A:0xQ08c7a7d5_A:0xR08c7a7d5_A:0xS08c7a7d5_M:0xT08c7a7d5>=28SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_A:0xM08c7a7be_A:0xQ08c7a7be_A:0xO08c7a7c4_A:0xQ08c7a7c4_A:0xQ08c7a7c6_A:0xR08c7a799_A:0xS08c7a799_A:0xP08c7a7d3_A:0xQ08c7a7d3_A:0xR08c7a7d3_A:0xS08c7a7d3_A:0xT08c7a7d3_A:0xM08c7a7d4_A:0xN08c7a7d4_A:0xO08c7a7d4_A:0xP08c7a7d4_A:0xQ08c7a7d4_A:0xR08c7a7d4_A:0xS08c7a7d4_A:0xT08c7a7d4_A:0xM08c7a7d5_A:0xN08c7a7d5_A:0xO08c7a7d5_A:0xP08c7a7d5_A:0xQ08c7a7d5_A:0xR08c7a7d5_A:0xS08c7a7d5_0xT08c7a7d5>=28SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "험한 길, 만만찮은 상대",
@@ -1379,6 +1444,7 @@
       "description": "Pick up all 16 item balls on Route 21 and on Victory Road.",
       "points": 5,
       "trigger": "A:d0xM08c7a76e_A:d0xN08c7a76e_A:d0xO08c7a76e_A:d0xP08c7a76e_A:d0xQ08c7a76e_A:d0xR08c7a76e_A:d0xS08c7a76e_A:d0xT08c7a76e_A:d0xM08c7a76f_A:d0xN08c7a76f_A:d0xO08c7a76f_A:d0xP08c7a76f_A:d0xQ08c7a76f_A:d0xR08c7a76f_A:d0xS08c7a76f_K:d0xM08c7a775_N:0xX08c79c2c!=0.120._P:{recall}>=16.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<16_A:0xM08c7a76e_A:0xN08c7a76e_A:0xO08c7a76e_A:0xP08c7a76e_A:0xQ08c7a76e_A:0xR08c7a76e_A:0xS08c7a76e_A:0xT08c7a76e_A:0xM08c7a76f_A:0xN08c7a76f_A:0xO08c7a76f_A:0xP08c7a76f_A:0xQ08c7a76f_A:0xR08c7a76f_A:0xS08c7a76f_M:0xM08c7a775>=16SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_A:0xM08c7a76e_A:0xN08c7a76e_A:0xO08c7a76e_A:0xP08c7a76e_A:0xQ08c7a76e_A:0xR08c7a76e_A:0xS08c7a76e_A:0xT08c7a76e_A:0xM08c7a76f_A:0xN08c7a76f_A:0xO08c7a76f_A:0xP08c7a76f_A:0xQ08c7a76f_A:0xR08c7a76f_A:0xS08c7a76f_0xM08c7a775>=16SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "무거운 가방, 기나긴 언덕",
@@ -1400,6 +1466,7 @@
       "description": "Beat all 14 Sky Trainers.",
       "points": 10,
       "trigger": "A:d0xM08c7a794_A:d0xN08c7a7a0_A:d0xO08c7a7a0_A:d0xP08c7a7a0_A:d0xQ08c7a7a0_A:d0xM08c7a7c1_A:d0xN08c7a7c1_A:d0xO08c7a7c1_A:d0xP08c7a7c1_A:d0xQ08c7a7c1_A:d0xR08c7a7c1_A:d0xS08c7a7c1_A:d0xT08c7a7c1_K:d0xS08c7a7d2_N:0xX08c79c2c!=0.120._P:{recall}>=14.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<14_A:0xM08c7a794_A:0xN08c7a7a0_A:0xO08c7a7a0_A:0xP08c7a7a0_A:0xQ08c7a7a0_A:0xM08c7a7c1_A:0xN08c7a7c1_A:0xO08c7a7c1_A:0xP08c7a7c1_A:0xQ08c7a7c1_A:0xR08c7a7c1_A:0xS08c7a7c1_A:0xT08c7a7c1_M:0xS08c7a7d2>=14SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_A:0xM08c7a794_A:0xN08c7a7a0_A:0xO08c7a7a0_A:0xP08c7a7a0_A:0xQ08c7a7a0_A:0xM08c7a7c1_A:0xN08c7a7c1_A:0xO08c7a7c1_A:0xP08c7a7c1_A:0xQ08c7a7c1_A:0xR08c7a7c1_A:0xS08c7a7c1_A:0xT08c7a7c1_0xS08c7a7d2>=14SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "하늘 위의 강자",
@@ -1421,6 +1488,7 @@
       "description": "Pick up all 17 Plates that lie around in Kalos.",
       "points": 10,
       "trigger": "A:d0xN08c7a75c_A:d0xM08c7a761_A:d0xQ08c7a762_A:d0xT08c7a763_A:d0xP08c7a764_A:d0xM08c7a767_A:d0xQ08c7a767_A:d0xN08c7a768_A:d0xR08c7a769_A:d0xQ08c7a76b_A:d0xR08c7a76c_A:d0xN08c7a76d_A:d0xS08c7a76d_A:d0xM08c7a76e_A:d0xR08c7a770_A:d0xN08c7a772_K:d0xS08c7a772_N:0xX08c79c2c!=0.120._P:{recall}>=17.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<17_A:0xN08c7a75c_A:0xM08c7a761_A:0xQ08c7a762_A:0xT08c7a763_A:0xP08c7a764_A:0xM08c7a767_A:0xQ08c7a767_A:0xN08c7a768_A:0xR08c7a769_A:0xQ08c7a76b_A:0xR08c7a76c_A:0xN08c7a76d_A:0xS08c7a76d_A:0xM08c7a76e_A:0xR08c7a770_A:0xN08c7a772_M:0xS08c7a772>=17SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_A:0xN08c7a75c_A:0xM08c7a761_A:0xQ08c7a762_A:0xT08c7a763_A:0xP08c7a764_A:0xM08c7a767_A:0xQ08c7a767_A:0xN08c7a768_A:0xR08c7a769_A:0xQ08c7a76b_A:0xR08c7a76c_A:0xN08c7a76d_A:0xS08c7a76d_A:0xM08c7a76e_A:0xR08c7a770_A:0xN08c7a772_0xS08c7a772>=17SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "17인분 상차림",
@@ -1442,6 +1510,7 @@
       "description": "Beat your neighbor on Victory Road.",
       "points": 5,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a57a>=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a57a<1_0x 08c7a57a>=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0x 08c7a57a>=1SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "같은 동네, 같은 정상",
@@ -1463,6 +1532,7 @@
       "description": "Beat all of the Elite Four in one challenge.",
       "points": 10,
       "trigger": "A:d0xT08c7a6e6_A:d0xM08c7a6e7_A:d0xN08c7a6e7_K:d0xO08c7a6e7_N:0xX08c79c2c!=0.120._P:{recall}>=4.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<4_A:0xT08c7a6e6_A:0xM08c7a6e7_A:0xN08c7a6e7_M:0xO08c7a6e7>=4SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_A:0xT08c7a6e6_A:0xM08c7a6e7_A:0xN08c7a6e7_0xO08c7a6e7>=4SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "넷 모두 격파",
@@ -1484,6 +1554,7 @@
       "description": "Enter the Hall of Fame.",
       "points": 25,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0xM08c7a802=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xM08c7a802=0_0xM08c7a802=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0xM08c7a802=1SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "길이 남을 기록",
@@ -1505,6 +1576,7 @@
       "description": "After the Hall of Fame, beat your neighbor in Kiloude City.",
       "points": 5,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a5b2>=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a5b2<1_0x 08c7a5b2>=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0x 08c7a5b2>=1SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "기차 타고 재대결",
@@ -1526,6 +1598,7 @@
       "description": "Find all 11 Mega Stones that glow on the ground from 8 to 9 pm, once your Mega Ring has been made stronger.",
       "points": 10,
       "trigger": "A:d0xM08c7a6de_A:d0xO08c7a6de_A:d0xP08c7a6de_A:d0xQ08c7a6de_A:d0xR08c7a6de_A:d0xS08c7a6de_A:d0xT08c7a6de_A:d0xM08c7a6df_A:d0xN08c7a6df_A:d0xO08c7a6df_K:d0xP08c7a6df_N:0xX08c79c2c!=0.120._P:{recall}>=11.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<11_A:0xM08c7a6de_A:0xO08c7a6de_A:0xP08c7a6de_A:0xQ08c7a6de_A:0xR08c7a6de_A:0xS08c7a6de_A:0xT08c7a6de_A:0xM08c7a6df_A:0xN08c7a6df_A:0xO08c7a6df_M:0xP08c7a6df>=11SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_A:0xM08c7a6de_A:0xO08c7a6de_A:0xP08c7a6de_A:0xQ08c7a6de_A:0xR08c7a6de_A:0xS08c7a6de_A:0xT08c7a6de_A:0xM08c7a6df_A:0xN08c7a6df_A:0xO08c7a6df_0xP08c7a6df>=11SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "야간 근무",
@@ -1547,6 +1620,7 @@
       "description": "After the Hall of Fame, solve all of Looker's cases in Lumiose City.",
       "points": 10,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0xN08c7a6d1=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xN08c7a6d1=0_0xN08c7a6d1=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0xN08c7a6d1=1SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "마지막 사건 파일",
@@ -1568,6 +1642,7 @@
       "description": "After the Hall of Fame, catch the Legendary Pokémon at the bottom of Terminus Cave.",
       "points": 10,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0xO08c7a6d2=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xO08c7a6d2=0_0xO08c7a6d2=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0xO08c7a6d2=1SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "깊고 깊은 땅속",
@@ -1589,6 +1664,7 @@
       "description": "After the Hall of Fame, pick up all 15 item balls in Terminus Cave.",
       "points": 5,
       "trigger": "A:d0xQ08c7a76a_A:d0xR08c7a76a_A:d0xS08c7a76a_A:d0xT08c7a76a_A:d0xM08c7a76b_A:d0xN08c7a76b_A:d0xO08c7a76b_A:d0xP08c7a76b_A:d0xQ08c7a76b_A:d0xR08c7a76b_A:d0xS08c7a76b_A:d0xT08c7a76b_A:d0xM08c7a76c_A:d0xO08c7a774_K:d0xP08c7a774_N:0xX08c79c2c!=0.120._P:{recall}>=15.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<15_A:0xQ08c7a76a_A:0xR08c7a76a_A:0xS08c7a76a_A:0xT08c7a76a_A:0xM08c7a76b_A:0xN08c7a76b_A:0xO08c7a76b_A:0xP08c7a76b_A:0xQ08c7a76b_A:0xR08c7a76b_A:0xS08c7a76b_A:0xT08c7a76b_A:0xM08c7a76c_A:0xO08c7a774_M:0xP08c7a774>=15SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_A:0xQ08c7a76a_A:0xR08c7a76a_A:0xS08c7a76a_A:0xT08c7a76a_A:0xM08c7a76b_A:0xN08c7a76b_A:0xO08c7a76b_A:0xP08c7a76b_A:0xQ08c7a76b_A:0xR08c7a76b_A:0xS08c7a76b_A:0xT08c7a76b_A:0xM08c7a76c_A:0xO08c7a774_0xP08c7a774>=15SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "캄캄한 동굴, 환한 램프",
@@ -1610,6 +1686,7 @@
       "description": "Catch Mewtwo.",
       "points": 10,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0xP08c7a6d2=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xP08c7a6d2=0_0xP08c7a6d2=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0xP08c7a6d2=1SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "아무도 닿지 못한 곳",
@@ -1631,6 +1708,7 @@
       "description": "Find the roaming Legendary Pokémon where it comes to rest, in the Sea Spirit's Den.",
       "points": 10,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0x 08c7a594>=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0x 08c7a594<1_0x 08c7a594>=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0x 08c7a594>=1SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "방랑의 끝",
@@ -1652,6 +1730,7 @@
       "description": "After the Hall of Fame, trade Pokémon with Shauna in Vaniville Town and with the film star in Café Soleil in Lumiose City.",
       "points": 5,
       "trigger": "A:d0xS08c7a6cf_K:d0xM08c7a6e0_N:0xX08c79c2c!=0.120._P:{recall}>=2.1._Q:0xX08c79c2c!=0.120._Q:0xH08c79c30=25_{recall}<2_A:0xS08c7a6cf_M:0xM08c7a6e0>=2SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_A:0xS08c7a6cf_0xM08c7a6e0>=2SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "친구 사이니까",
@@ -1673,6 +1752,7 @@
       "description": "After the Hall of Fame, reach Master Rank in a Battle Test at the Battle Institute in Lumiose City.",
       "points": 25,
       "trigger": "N:0xX08c79c2c!=0.120._P:d0xO08c7a6cb=1.1._0xX08c79c2c!=0.120._0xH08c79c30=25_d0xO08c7a6cb=0_0xO08c7a6cb=1SR:0xX08c79c2c!=d0xX08c79c2c",
+      "past": "N:0xX08c79c2c!=0.120._0xH08c79c30=25_0xO08c7a6cb=1SR:0xX08c79c2c!=d0xX08c79c2c",
       "translations": {
         "ko": {
           "title": "수석 졸업",

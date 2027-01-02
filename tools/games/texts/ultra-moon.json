@@ -5,12 +5,6 @@
     "zh-cn": ["第一页", "获得宝可梦图鉴。"],
     "zh-hant": ["第一頁", "獲得寶可夢圖鑑。"]
   },
-  "3": {
-    "en": ["Official Pokémon Trainer", "Get the \"Official Pokémon Trainer\" stamp in your Trainer Passport."],
-    "ko": ["트레이너의 증표", "트레이너패스에 \"트레이너의 증표\" 스탬프 받기"],
-    "zh-cn": ["训练家之证", "取得训练家证上的“训练家之证”图章。"],
-    "zh-hant": ["訓練家之證", "取得訓練家證上的「訓練家之證」圖章。"]
-  },
   "1": {
     "en": ["Z-Power", "Become able to use Z-Moves."],
     "ko": ["Z파워", "Z기술을 쓸 수 있게 되기"],

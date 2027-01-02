@@ -208,10 +208,10 @@ MIRAGE_ITEMS = [1475, 1476, 1485, 1493, 1494, 1498, 1500, 1502, *span(1520, 1544
 LEGENDARY = [2729, *span(2907, 2910), *span(2912, 2915), *span(2917, 2923), 2925, 2927, 2928, 2929, 2932,
     2933, 2934, 2936, 2938]
 
-Y = Game("0004000000055E00", "Pokémon Y", 4, number=25,
+Y = Game("0004000000055E00", "Pokémon Y", 5, number=25,
          status=0x08C79C2C, misc=0x08C6A694, event_work=0x08C7A3C8, records=0x08C82A94,
          trainers=Y_TRAINERS, items=Y_ITEMS)
-ALPHA_SAPPHIRE = Game("000400000011C500", "Pokémon Alpha Sapphire", 4, number=26,
+ALPHA_SAPPHIRE = Game("000400000011C500", "Pokémon Alpha Sapphire", 5, number=26,
                       status=0x08C7D350, misc=0x08C6DDC8, event_work=0x08C7DAEC, records=0x08C87280,
                       trainers=AS_TRAINERS, items=AS_ITEMS)
 

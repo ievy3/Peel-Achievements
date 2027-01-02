@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Runs the drafts in the real engine on made-up memory.
 
-Usage: test_sets.py      (needs the library that tools/bench/build_engine.py builds)
+Usage: test_sets.py [TITLE_ID]      (needs the library that tools/bench/build_engine.py builds)
 
 For each achievement it checks that it stays locked just below its condition, unlocks on the
 event, and does not unlock when a save that is past it is loaded, in several ways of loading,
-when the save is of another game, or across a soft reset. The events are done twice: to the exact
+when the save is of another game, or across a soft reset. What a save is past has to be credited,
+without passing for an unlock, and nothing else, and nothing at all once the progress was reset. The events are done twice: to the exact
 value with nothing around it, and far past it with ones in every bit around it, so that a read of
 too few or too many bits is noticed too.
 
@@ -289,7 +290,7 @@ def moon_species(target):
 
 ULTRA_MOON = {
     1: Bits((0x33012890, 1)), 2: Bits((0x33012890, 0)),
-    **{3 + n: Bits((0x33015214 + (n + 4) // 8, (n + 4) % 8)) for n in range(15)},
+    **{3 + n: Bits((0x33015214 + (n + 4) // 8, (n + 4) % 8)) for n in range(1, 15)},
     18: Number(0x33015210, 4, 100000), 19: Number(0x33015210, 4, 1000000), 34: Number(0x33015210, 4, 9999999),
     20: Number(0x33015328, 4, 100), 35: Number(0x33015328, 4, 1000),
     21: pouch(0x330126A4, 35, 1), 22: pouch(0x330126A4, 35, 10), 23: pouch(0x330126A4, 35, 18),
@@ -371,21 +372,28 @@ class Case:
 
 
 class Run:
-    """A set in the engine, started with nothing unlocked."""
+    """A set in the engine, started with nothing unlocked.
 
-    def __init__(self, case, folder, ones=()):
+    Most checks are about the trigger, so they run as after the player has reset the progress: what
+    a save is past already is not credited. With `credit` it is, and `credited` holds the ids.
+    """
+
+    def __init__(self, case, folder, ones=(), credit=False):
         self.case, self.memory = case, Memory(ones)
         path, progress = folder / f"{case.data['title_id']}.json", folder / "progress.json"
         path.write_text(json.dumps(case.data, ensure_ascii=False), encoding="utf-8")
         progress.unlink(missing_ok=True)
         self.engine = Engine(path, progress, self.memory.read)
+        if not credit:
+            self.engine.reset_progress()
         self.unlocked = set()
+        self.credited = self.engine.from_save
 
     def frames(self, count):
-        """What unlocks in this many frames."""
+        """What unlocks in this many frames, without what was only credited."""
         for _ in range(count):
             self.engine.frame()
-        new = set(self.engine.unlocks())
+        new = set(self.engine.unlocks()) - self.engine.from_save
         self.unlocked |= new
         return new
 
@@ -438,8 +446,9 @@ def check_after_past(run, which):
     assert run.unlocked == set(case.events), case.name
 
 
-def check_loading(make_run):
-    """A save past everything, loaded in different ways, unlocks nothing."""
+def check_loading(make_run, credit):
+    """A save past everything, loaded in different ways, unlocks nothing. With `credit` all of it is
+    credited."""
     def at_once(run):
         run.case.past(run.memory)
 
@@ -479,13 +488,18 @@ def check_loading(make_run):
         run = make_run()
         run.nothing(200, "with no save loaded")
         way(run)
+        assert not run.credited, (run.case.name, way.__name__, run.credited)
+        run.nothing(UNSETTLED - 10 if credit else 0, "while the save settles")
+        assert not run.credited or way.__name__ == "in_pieces", (run.case.name, way.__name__, run.credited)
         run.nothing(4 * SETTLED, f"when a save past everything was loaded ({way.__name__})")
+        assert run.credited == (set(run.case.events) if credit else set()), (run.case.name, way.__name__)
         run.engine.close()
 
 
-def check_too_early(make_run):
+def check_too_early(make_run, credit):
     """What the guard costs, as docs/games/pokemon-y.md says: after a savestate and after a frame on
-    which memory could not be read, an event does not count for two seconds, and not later either."""
+    which memory could not be read, an event does not count for two seconds, and not later either.
+    With `credit` it is credited."""
     def savestate(run):
         run.engine.reset()
 
@@ -505,7 +519,26 @@ def check_too_early(make_run):
             new = run.frames(4 * SETTLED)
             assert new == (set(run.case.events) if unlocked else set()), \
                 f"{run.case.name}: {sorted(new)} unlocked {wait} frames after {start_over.__name__}"
+            assert run.credited == (set(run.case.events) - new if credit else set()), run.case.name
             run.engine.close()
+
+
+def check_credit(run):
+    """Saves that lack a few achievements each: they get the others, and can still earn those."""
+    case, memory = run.case, run.memory
+    case.fresh(memory)
+    run.nothing(2 * SETTLED, "in a new game")
+    assert not run.credited, (case.name, run.credited)
+    missing = case.rounds()[0]
+    run.other_save(case.past, 1, without=missing)
+    expected = case.met(memory)
+    run.nothing(2 * SETTLED, "when a save was loaded")
+    assert run.credited == expected and not expected & set(missing), case.name
+    run.unlocked |= run.credited
+    for number in case.order:
+        if number not in run.unlocked:      # those, and what shares a place with one of them
+            run.happens(number, "in a save that is past everything else")
+    assert run.unlocked == set(case.events) and run.credited == expected, case.name
 
 
 def check_other_game(run):
@@ -516,6 +549,8 @@ def check_other_game(run):
     for number in case.order:
         case.events[number].at(memory)
         run.nothing(2, "with a save of another game")
+    run.nothing(2 * SETTLED, "with a save of another game")
+    assert not run.credited, (case.name, run.credited)
 
 
 def check_soft_reset(run, keeps_mark):
@@ -565,7 +600,7 @@ def tool(path, *arguments):
 def check_text(data, notes):
     """What people read about a set fits it."""
     for achievement in data["achievements"]:
-        # A save that is past it does not earn it, so what it says has to be a moment and not a state.
+        # An unlock is a moment, so what it says has to be one too, and not a state.
         assert achievement["description"].split()[0] not in ("Have", "Hold", "Own", "Be"), achievement
     size = len(data["achievements"]), sum(a["points"] for a in data["achievements"])
     written = "%d achievements, %d points" % size
@@ -580,6 +615,9 @@ def check_validator(folder, data):
     for fields, answer in (
             ({"missable": True, "translations": good}, None),
             ({"missable": 1}, "missable"),
+            ({"past": "0xH08012340=1"}, None),
+            ({"past": ""}, "past"),
+            ({"past": "0xH08012340=1;"}, "past"),
             ({"translations": {}}, "at least one language"),
             ({"translations": {"kr": good["ko"]}}, "must be one of"),
             ({"translations": {"ko": {"title": "가"}}}, "nothing else"),
@@ -628,7 +666,7 @@ def check_files(folder):
         check_translations(data)
     check_validator(folder, made[0])
     numbers = {a["id"] for a in drafts[ultra_moon.TITLE_ID]["achievements"]}
-    assert not numbers & {28, 29, 32, 44}, "these ids were something else once"
+    assert not numbers & {3, 28, 29, 32, 44}, "these ids were something else once"
 
     listed = (ROOT / "drafts" / "README.md").read_text(encoding="utf-8")
     for data, notes in zip(made, ("pokemon-y.md", "alpha-sapphire.md", "ultra-moon.md")):
@@ -656,7 +694,7 @@ def cases():
     assert set(draft) == known, f"no events written down here for {sorted(set(draft) - known)}"
 
 
-def main():
+def main(only=None):
     sys.stdout.reconfigure(errors="replace")    # the names of games in any console
     with tempfile.TemporaryDirectory() as folder:
         check_files(Path(folder))
@@ -669,10 +707,15 @@ def main():
     with tempfile.TemporaryDirectory() as folder:
         folder = Path(folder)
         for case in cases():
+            if only and only != case.data["title_id"]:
+                continue
             assert set(case.events) == {a["id"] for a in case.data["achievements"]}, case.name
 
-            def start(ones=()):
-                return Run(case, folder, ones)
+            def start(ones=(), credit=False):
+                return Run(case, folder, ones, credit)
+
+            def start_credit():
+                return start(credit=True)
 
             for check in (check_each_event, check_other_game, check_progress,
                           lambda run: check_after_past(run, 0), lambda run: check_after_past(run, 1),
@@ -680,14 +723,19 @@ def main():
                 run = start()
                 check(run)
                 run.engine.close()
+            for check in check_each_event, check_credit, check_other_game:
+                run = start_credit()
+                check(run)
+                run.engine.close()
             run = start(case.around())
             check_each_event(run, far_past=True)
             run.engine.close()
-            check_loading(start)
-            check_too_early(start)
+            for make_run, credit in (start, False), (start_credit, True):
+                check_loading(make_run, credit)
+                check_too_early(make_run, credit)
             print(f"PASS {case.name}: {len(case.events)} achievement(s)")
     return 0
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(main(*sys.argv[1:2]))

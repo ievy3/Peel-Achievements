@@ -13,8 +13,8 @@ section and from the scripts in the game file, and have run only on made-up memo
 
 ## Before you play
 
-- **One playthrough is enough.** Begin with a new game: a save that is past something can not earn
-  it. Which partners and which fossil you choose does not matter. About a fifth of the points comes
+- **One playthrough is enough**, and it can be one that has begun: what a save is past already is
+  credited without a notice two seconds after it is loaded. Which partners and which fossil you choose does not matter. About a fifth of the points comes
   after the Hall of Fame.
 - **Only id 4 can be missed**, One to Spare. The neighbor walks ahead through Santalune Forest and
   can be talked to at the far end, in the big clearing in the north west. Leaving the forest for
@@ -171,6 +171,10 @@ trainer card lights the first n.
 
 ## Loading a save is not an event
 
+Every achievement has two conditions: `trigger` for the moment itself, which the player is told of,
+and `past` for a save that is past it already, which is credited without a word. This section is
+about the trigger, and the next one about `past`.
+
 Every trigger is a guard and a change, made by `Save` in `tools/games/common.py`; the example
 there explains each part. The guard wants the game number, and a trainer ID that is not 0 and
 has been the same for 120 frames. What was tried on made-up memory before settling on it:
@@ -196,17 +200,26 @@ Savestates in Peel unlocked nothing either.
 
 It has a price as well:
 
-- **An event in the first 120 frames, two seconds, does not count**, and a save made after it can
-  not earn it any more: from then on it looks like a save that was past it all along. The frames
+- **An event in the first 120 frames, two seconds, comes without a notice**: it looks like a save
+  that was past it all along, and is credited as one. The frames
   are counted from the moment a save is loaded, and again each time the engine starts over, which
-  it does when a savestate is loaded and when the memory could not be read for a frame. A save or
-  savestate from before the event can still earn it.
-- A save that is already past something can not earn it. The list shows it as locked, with no
-  progress. That is why the descriptions name the moment ("Reach", "Catch your 10th") and not
-  the state ("Hold", "Have").
-- Money can go down again. If a save with more than 100,000 Poké Dollars was loaded, falling
-  below that and getting there again is not enough: the game has to be started again from a save
-  that is below.
+  it does when a savestate is loaded and when the memory could not be read for a frame.
+- After the player has reset the progress nothing is credited any more, and a save that is past
+  something can not earn it: the list shows it as locked, with no progress. A save from before it, or
+  a new game, can.
+
+## What a save is past already
+
+`past` is the same guard and the state alone: the flag is set, the step or the number is at its
+target or beyond. Whoever gets such a save from somebody else gets its achievements too; that is the
+price. Two things would make it wrong:
+
+- **Something that is at its target in a new game.** It would be credited after two seconds. So new
+  games of Y, Alpha Sapphire and Ultra Moon were looked at change by change, and saves from different
+  points of them. In the two games here only what had been done was true, from the minute it was done.
+  In Ultra Moon one stamp was true before the game began, and is not in the set any more.
+- **Something that can go back.** Money that was spent, or an Egg that was taken, is not credited.
+  It can still be earned.
 
 ## Live checks still open
 
@@ -221,12 +234,13 @@ savestates.
 4. The Hall of Fame (21): whether flag 2640 is set before or after the ending.
 5. The glowing Mega Stones (69) with the emulator's clock at 8 pm.
 6. Master Rank (74): how the rank is worked out is not known, so 25 points is an estimate.
-7. Load a save that is far along, unlocks deleted. Nothing may unlock.
+7. Load a save that is far along, unlocks deleted. What it is past has to be credited without a notice,
+   and nothing else.
 8. Groups of item balls: where a move is needed was read from the map data, not walked.
 
 If something does not unlock, think of the two seconds first. Was it right after a savestate was
-loaded, or after `bench.py watch` had said that the game is gone? Then it did not count, and that
-says nothing about the address. Go back to a save from before it, wait, and do it again.
+loaded, or after `bench.py watch` had said that the game is gone? Then it was credited without a
+notice, and the bench says "the save is past".
 
 ## Sources
 

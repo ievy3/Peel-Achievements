@@ -22,7 +22,7 @@ from pathlib import Path
 from common import ROOT, Save, bit, bits_set, make_set, u8, u16, u32, write_set
 
 TITLE_ID = "00040000001B5100"
-REVISION = 7
+REVISION = 8
 
 BASE = 0x33011928           # where the save starts in memory
 MY_ITEM, MY_STATUS, EVENT_WORK = BASE + 0x000C, BASE + 0x0EF0, BASE + 0x15DC
@@ -33,8 +33,11 @@ CAUGHT = BASE + 0x23E0 + 0x88   # in ZukanData: species s is bit s - 1, in 101 b
 ULTRA_MOON = 33             # MyStatus + 0x04 says which game the save is of
 SAVE = Save.numbered(MY_STATUS, f"{u8(MY_STATUS + 0x04)}={ULTRA_MOON}")
 
-STAMPS = (  # Trainer Passport: stamp n is bit n + 4 of the 32 bits at Misc + 0x08
-    ("Official Pokémon Trainer", 5), ("Melemele Trial Completion", 10), ("Akala Trial Completion", 10),
+# Trainer Passport: stamp n is bit n + 4 of the 32 bits at Misc + 0x08. These are 1 to 14. Stamp 0,
+# "Official Pokémon Trainer", is there before a new game begins. It was id 3; do not give that
+# number to anything else.
+STAMPS = (
+    ("Melemele Trial Completion", 10), ("Akala Trial Completion", 10),
     ("Ula'ula Trial Completion", 10), ("Poni Trial Completion", 10), ("Island Challenge Completion", 25),
     ("Melemele Pokédex Completion", 25), ("Akala Pokédex Completion", 25), ("Ula'ula Pokédex Completion", 25),
     ("Poni Pokédex Completion", 25), ("Alola Pokédex Completion", 50), ("50 Consecutive Single Battle Wins", 25),
@@ -105,7 +108,7 @@ def count(pouch, slots, target):
 def rows():
     yield 1, "Z-Power", "Become able to use Z-Moves.", 5, gets(bit(MY_STATUS + 0x78, 1))
     yield 2, "Beyond Evolution", "Become able to use Mega Evolution.", 10, gets(bit(MY_STATUS + 0x78, 0))
-    for number, (name, points) in enumerate(STAMPS):
+    for number, (name, points) in enumerate(STAMPS, 1):
         yield (3 + number, name, f'Get the "{name}" stamp in your Trainer Passport.', points,
                gets(bit(MISC + 0x08, number + 4)))
     yield 18, "Pocket Money", "Reach 100,000 Poké Dollars.", 5, reach(MONEY, 100000)
@@ -217,7 +220,7 @@ def rows():
 
 # About the order in which a player meets them, which is how the list shows them.
 ORDER = (
-    36, 3, 1, 21, 49, 50, 38, 45, 4, 51, 69,                                            # Melemele Island
+    36, 1, 21, 49, 50, 38, 45, 4, 51, 69,                                            # Melemele Island
     52, 53, 33, 39, 41, 40, 54, 25, 22, 83, 55, 59, 46, 5, 70, 57, 18, 30, 87,          # Akala Island
     58, 42, 43, 60, 61, 62, 47, 6, 92, 56,                                               # Ula'ula Island
     63, 82, 64, 84, 80, 93, 65, 66, 81, 89, 48, 7, 90, 85, 86, 94, 8, 37,                 # Poni Island, the League

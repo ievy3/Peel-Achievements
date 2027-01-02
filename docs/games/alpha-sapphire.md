@@ -15,7 +15,8 @@ Y](pokemon-y.md#loading-a-save-is-not-an-event); it is the same here.
 
 ## Before you play
 
-- **One playthrough is enough**, with a second win at the League for id 73. Begin with a new game.
+- **One playthrough is enough**, with a second win at the League for id 73. What a save is past
+  already is credited without a notice.
 - **Only id 38 can be missed**, Seven Closed Doors, until Norman is beaten (fifth Badge). After that the
   Trainers in his rooms do not fight any more. The doors lead back, so all seven can be done first.
   A Legendary Pokémon that was beaten instead of caught comes back after the next win at the League.
@@ -184,8 +185,8 @@ unlocks nothing by itself.
 4. 69: how long after the catch the flag comes. 70: that step 205 gets to 10 at the end of the episode.
 5. 75: Dialga, Giratina, Thundurus and Landorus. The program sets their flags, not a script.
 6. 71: whether all five Trainers are there from the first visit, and when their flags go back.
-7. Save, press L + R + Start, and load again; then load a save that is far along, unlocks deleted. Nothing
-   may unlock. On Y both were fine.
+7. Save, press L + R + Start, and load again: nothing may unlock. Then load a save that is far along,
+   unlocks deleted: what it is past has to be credited without a notice, and nothing else.
 
 When things open (51, 52, 56, 57, 67, 73) is partly from guide pages and was not seen. If something does
 not unlock right after a savestate was loaded or the bench had lost the game, that is the guard and not

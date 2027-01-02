@@ -1,9 +1,10 @@
 """What the set generators in this folder share: reads, the guard, and writing a set file.
 
-Every achievement made with `Save.event` is an event, not a state. It unlocks on the frame on
-which something reaches a value, and only if the save was in memory and quiet before that. The
-trigger it writes has these parts, here for one flag, with the trainer ID as the value that
-says which save is loaded:
+Every achievement made with `Save.event` has two conditions. `trigger` is an event: it unlocks on
+the frame on which something reaches a value, and only if the save was in memory and quiet before
+that, and the player is told. `past` is the state: a save was loaded that is past it already, so
+it is credited without a word. The trigger has these parts, here for one flag, with the trainer
+ID as the value that says which save is loaded:
 
     N:0xX08c79c2c!=0.120._P:d0xO08c7a802=1.1.     already past it: stop
     _0xX08c79c2c!=0.120.                          a save has been there for 120 frames
@@ -11,7 +12,11 @@ says which save is loaded:
     _d0xO08c7a802=0_0xO08c7a802=1                 the change
     SR:0xX08c79c2c!=d0xX08c79c2c                  another save: count again from nothing
 
-The first line is what keeps a soft reset from looking like an event. If the game clears its
+and `past` is the guard and the state, with nothing about the frame before:
+
+    N:0xX08c79c2c!=0.120._0xH08c79c30=25_0xO08c7a802=1SR:0xX08c79c2c!=d0xX08c79c2c
+
+The first line of the trigger is what keeps a soft reset from looking like an event. If the game clears its
 flags and leaves the trainer ID, reading the save again changes every flag from 0 to 1. A flag
 that was already set while this save was loaded can not be news, so the achievement is shut
 until the trainer ID changes or the game is started again. A paused group does not look at its
@@ -20,22 +25,21 @@ change follows from the first one; it is there so that the trigger reads as what
 
 What this costs:
 
-- An event within SETTLE frames of a save being loaded does not count, and a save made after it
-  can not earn it any more. Nothing tells it from a save that is still arriving. The engine also
-  starts over when a savestate is loaded and when memory could not be read for a frame, and the
-  same goes for the time after that.
-- A save that is past something can not earn it, and the list shows no progress for it. So a
-  description names the moment ("Reach", "Get") and not the state ("Hold", "Have").
-- Something that can go down again (money, an Egg that is waiting) does not unlock on its second
-  time up if the save was past it when it was loaded. Starting the game again from a save that is
-  below it makes it possible again.
+- An event within SETTLE frames of a save being loaded comes without a notice: nothing tells it
+  from a save that is still arriving. The engine also starts over when a savestate is loaded and
+  when memory could not be read for a frame, and the same goes for the time after that.
+- Whatever a new game starts with is credited at once. So nothing may be read that is already at
+  its target then; look at a new game, and not only at the lists.
+- After the player has reset the progress the engine leaves `past` alone. Then a save that is
+  past something can not earn it, and the list shows no progress for it.
 
-Not caught: a game that puts the trainer ID in memory more than SETTLE frames before the rest of
+Not caught by the trigger: a game that puts the trainer ID in memory more than SETTLE frames before the rest of
 the save, and a soft reset within SETTLE frames of loading that leaves the trainer ID.
 """
 
 import json
 from pathlib import Path
+from typing import NamedTuple
 
 SETTLE = 120                # frames a save has to be there unchanged before anything counts
 BITS = "MNOPQRST"           # the letters rcheevos gives bits 0 to 7 of a byte
@@ -67,6 +71,11 @@ def bits_set(address):
     return f"0xK{address:08x}"
 
 
+class Event(NamedTuple):
+    trigger: str    # it happens now
+    past: str       # it had happened when the save was loaded
+
+
 class Save:
     """How to tell that a save of the right game is in memory.
 
@@ -85,7 +94,7 @@ class Save:
         return cls(f"{number}!=0", f"{number}!=d{number}", *checks)
 
     def event(self, *reads, target=1, progress=False):
-        """A trigger for: the sum of `reads` was below `target` and is not any more.
+        """The conditions for: the sum of `reads` was below `target` and is not any more.
 
         With `progress` the sum is shown to the player, and nothing is shown while the guard
         does not hold.
@@ -103,8 +112,9 @@ class Save:
         if_measured, measured = ("Q:", "M:") if progress else ("", "")
         conditions = [f"{if_measured}{condition}" for condition in (settled, *self.checks)]
         conditions += [f"{before}{below}", f"{now}{measured}{last}{above}"]
-        return (f"{remember}N:{settled}_P:{before}{above}.1._" + "_".join(conditions)
-                + f"SR:{self.changed}")
+        again = f"SR:{self.changed}"
+        return Event(f"{remember}N:{settled}_P:{before}{above}.1._" + "_".join(conditions) + again,
+                     "_".join((f"N:{settled}", *self.checks, f"{now}{last}{above}")) + again)
 
 
 def translations(name, rows):
@@ -125,13 +135,13 @@ def translations(name, rows):
 
 
 def make_set(title_id, title, revision, rows, texts=None, missable=()):
-    """A set from rows of (id, title, description, points, trigger).
+    """A set from rows of (id, title, description, points, event).
 
     `texts` names the file with the translations, `missable` the ids a player can come too late for.
     """
     rows = list(rows)
-    keys = ("id", "title", "description", "points", "trigger")
-    achievements = [dict(zip(keys, row)) for row in rows]
+    keys = ("id", "title", "description", "points")
+    achievements = [dict(zip(keys, row)) | row[4]._asdict() for row in rows]
     translated = translations(texts, rows) if texts else {}
     if set(missable) - {row[0] for row in rows}:
         raise ValueError(f"no such ids: {sorted(set(missable) - {row[0] for row in rows})}")
