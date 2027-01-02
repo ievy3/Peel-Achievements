@@ -1,0 +1,536 @@
+{
+  "36": {
+    "en": ["Page One", "Receive the Pokédex."],
+    "ko": ["첫 페이지", "포켓몬 도감 받기"],
+    "zh-cn": ["第一页", "获得宝可梦图鉴。"],
+    "zh-hant": ["第一頁", "獲得寶可夢圖鑑。"]
+  },
+  "1": {
+    "en": ["Z-Power", "Become able to use Z-Moves."],
+    "ko": ["Z파워", "Z기술을 쓸 수 있게 되기"],
+    "zh-cn": ["Z之力量", "获得使用Z招式的能力。"],
+    "zh-hant": ["Z之力量", "獲得使用Z招式的能力。"]
+  },
+  "21": {
+    "en": ["First Crystal", "Get your first Z-Crystal."],
+    "ko": ["첫 번째 크리스탈", "처음으로 Z크리스탈 획득"],
+    "zh-cn": ["首枚纯晶", "获得第一枚Z纯晶。"],
+    "zh-hant": ["首枚純晶", "獲得第一枚Z純晶。"]
+  },
+  "49": {
+    "en": ["Neighbors Who Battle", "Beat Jimmy, Oliver and Audrey on Route 1, and Madison and Kevin in the Hau'oli Outskirts."],
+    "ko": ["승부를 좋아하는 이웃들", "1번도로에서 건아, 수연, 유이에게, 하우올리시티 변두리에서 미호와 봉우에게 승리"],
+    "zh-cn": ["邻里切磋", "击败1号道路的华晖、景明和小唯，以及好奥乐市郊的美瑶和春晖。"],
+    "zh-hant": ["鄰里切磋", "擊敗1號道路的華暉、景明和小唯，以及好奧樂市郊的美瑤和春暉。"]
+  },
+  "50": {
+    "en": ["Home Turf Sweep", "Pick up all 17 item balls on Route 1, in the Hau'oli Outskirts, at the Trainers' School and in Hau'oli City."],
+    "ko": ["우리 동네 싹쓸이", "1번도로, 하우올리시티 변두리, 트레이너스쿨, 하우올리시티에 있는 아이템볼 17개 모두 줍기"],
+    "zh-cn": ["家门口大扫荡", "捡起1号道路、好奥乐市郊、训练家学校和好奥乐市的全部17个道具球。"],
+    "zh-hant": ["家門口大掃蕩", "撿起1號道路、好奧樂市郊、訓練家學校和好奧樂市的全部17個道具球。"]
+  },
+  "38": {
+    "en": ["Nothing Fancy", "Clear the Normal-type trial."],
+    "ko": ["평범한 게 최고", "노말타입 시련 클리어"],
+    "zh-cn": ["平平无奇", "完成一般属性的考验。"],
+    "zh-hant": ["平平無奇", "完成一般屬性的考驗。"]
+  },
+  "45": {
+    "en": ["First Kahuna", "Win your first grand trial."],
+    "ko": ["멜레멜레섬의 왕", "첫 번째 큰 시련에서 승리"],
+    "zh-cn": ["首座岛的王者", "赢得第一次大考验。"],
+    "zh-hant": ["首座島的王者", "贏得第一次大考驗。"]
+  },
+  "4": {
+    "en": ["Melemele Trial Completion", "Get the \"Melemele Trial Completion\" stamp in your Trainer Passport."],
+    "ko": ["멜레멜레의 시련 클리어", "트레이너패스에 \"멜레멜레의 시련 클리어 증표\" 스탬프 받기"],
+    "zh-cn": ["美乐美乐的考验", "取得训练家证上的“美乐美乐的考验”图章。"],
+    "zh-hant": ["美樂美樂的考驗", "取得訓練家證上的「美樂美樂的考驗」圖章。"]
+  },
+  "51": {
+    "en": ["Hold That Pose", "See the introduction at the Alola Photo Club to its end."],
+    "ko": ["그대로 멈춰라", "알로라포토클럽의 안내를 끝까지 보기"],
+    "zh-cn": ["保持这个姿势", "看完阿罗拉摄影俱乐部的介绍。"],
+    "zh-hant": ["保持這個姿勢", "看完阿羅拉攝影俱樂部的介紹。"]
+  },
+  "69": {
+    "en": ["School After Dark", "At night, solve all seven mysteries of the haunted Trainers' School."],
+    "ko": ["한밤의 학교", "밤에, 유령이 나오는 트레이너스쿨의 7대 불가사의 모두 해결"],
+    "zh-cn": ["入夜后的学校", "在夜晚解开闹鬼的训练家学校的全部七不思议。"],
+    "zh-hant": ["入夜後的學校", "在夜晚解開鬧鬼的訓練家學校的全部七不思議。"]
+  },
+  "52": {
+    "en": ["Next Island Over", "Reach Heahea City on Akala Island."],
+    "ko": ["이웃 섬으로", "아칼라섬의 환대시티에 도착"],
+    "zh-cn": ["下一座岛", "到达阿卡拉岛的慷待市。"],
+    "zh-hant": ["下一座島", "到達阿卡拉島的慷待市。"]
+  },
+  "53": {
+    "en": ["Country Walk", "Pick up all 16 item balls on Routes 4, 5 and 6, in Paniola Town and on Paniola Ranch."],
+    "ko": ["시골길 산책", "4번도로, 5번도로, 6번도로, 오하나마을, 오하나목장에 있는 아이템볼 16개 모두 줍기"],
+    "zh-cn": ["乡间漫步", "捡起4号、5号、6号道路、欧哈纳镇和欧哈纳牧场的全部16个道具球。"],
+    "zh-hant": ["鄉間漫步", "撿起4號、5號、6號道路、歐哈納鎮和歐哈納牧場的全部16個道具球。"]
+  },
+  "33": {
+    "en": ["An Egg!", "Leave two Pokémon at the Pokémon Nursery until they have an Egg."],
+    "ko": ["알이다!", "포켓몬맡기미집에 포켓몬 2마리를 맡겨 알이 생길 때까지 기다리기"],
+    "zh-cn": ["是蛋！", "将两只宝可梦寄放在宝可梦寄放屋，直到发现蛋。"],
+    "zh-hant": ["是蛋！", "將兩隻寶可夢寄放在寶可夢寄放屋，直到發現蛋。"]
+  },
+  "39": {
+    "en": ["Against the Current", "Clear the Water-type trial."],
+    "ko": ["물살을 거슬러", "물타입 시련 클리어"],
+    "zh-cn": ["逆流而上", "完成水属性的考验。"],
+    "zh-hant": ["逆流而上", "完成水屬性的考驗。"]
+  },
+  "41": {
+    "en": ["Hot Ground", "Clear the Fire-type trial."],
+    "ko": ["뜨거운 땅", "불꽃타입 시련 클리어"],
+    "zh-cn": ["脚下发烫", "完成火属性的考验。"],
+    "zh-hant": ["腳下發燙", "完成火屬性的考驗。"]
+  },
+  "40": {
+    "en": ["Tall Grass", "Clear the Grass-type trial."],
+    "ko": ["무성한 풀숲", "풀타입 시련 클리어"],
+    "zh-cn": ["草深之处", "完成草属性的考验。"],
+    "zh-hant": ["草深之處", "完成草屬性的考驗。"]
+  },
+  "54": {
+    "en": ["Steady Hand", "Register your 50th species as caught in the Pokédex."],
+    "ko": ["능숙한 손놀림", "포켓몬 도감의 \"잡은 포켓몬\"에 50번째 종류 등록"],
+    "zh-cn": ["手到擒来", "在图鉴中登记第50种捕捉到的宝可梦。"],
+    "zh-hant": ["手到擒來", "在圖鑑中登錄第50種捕捉到的寶可夢。"]
+  },
+  "25": {
+    "en": ["Technical", "Get your 25th different TM."],
+    "ko": ["기술자", "25번째 종류의 기술머신 획득"],
+    "zh-cn": ["技术流", "获得第25种不同的招式学习器。"],
+    "zh-hant": ["技術流", "獲得第25種不同的招式學習器。"]
+  },
+  "22": {
+    "en": ["Crystal Collector", "Get your 10th different Z-Crystal."],
+    "ko": ["크리스탈 수집가", "10번째 종류의 Z크리스탈 획득"],
+    "zh-cn": ["纯晶收藏家", "获得第10种不同的Z纯晶。"],
+    "zh-hant": ["純晶收藏家", "獲得第10種不同的Z純晶。"]
+  },
+  "83": {
+    "en": ["Surf, Then Turf", "Beat all 12 Trainers on Routes 7 and 8. The one who waits for the others to lose does not count."],
+    "ko": ["바다 찍고 육지", "7번도로와 8번도로의 트레이너 12명 모두에게 승리. 다른 트레이너들이 지기를 기다리는 트레이너는 포함되지 않습니다."],
+    "zh-cn": ["先下水，再上岸", "击败7号道路和8号道路的全部12名训练家。等待其他人落败的那名训练家不计入。"],
+    "zh-hant": ["先下水，再上岸", "擊敗7號道路和8號道路的全部12名訓練家。等待其他人落敗的那名訓練家不計入。"]
+  },
+  "55": {
+    "en": ["Last in Line", "Beat the Trainer who waits until all others there have lost: on Route 3, on Route 5 and on Route 8."],
+    "ko": ["맨 마지막 차례", "그곳의 다른 트레이너가 모두 질 때까지 기다리는 트레이너에게 승리: 3번도로, 5번도로, 8번도로에서 각각"],
+    "zh-cn": ["压轴登场", "分别在3号、5号和8号道路，击败等到当地其他训练家全部落败才应战的训练家。"],
+    "zh-hant": ["壓軸登場", "分別在3號、5號和8號道路，擊敗等到當地其他訓練家全部落敗才應戰的訓練家。"]
+  },
+  "59": {
+    "en": ["Full Marks", "Answer all five questions of the quiz in Pikachu Valley correctly."],
+    "ko": ["백점 만점", "피카츄 골짜기의 퀴즈 5문제 모두 맞히기"],
+    "zh-cn": ["满分答卷", "在皮卡丘山谷的问答中答对全部五道题。"],
+    "zh-hant": ["滿分答卷", "在皮卡丘山谷的問答中答對全部五道題。"]
+  },
+  "46": {
+    "en": ["Second Kahuna", "Win your second grand trial."],
+    "ko": ["아칼라섬의 여왕", "두 번째 큰 시련에서 승리"],
+    "zh-cn": ["第二座岛的王者", "赢得第二次大考验。"],
+    "zh-hant": ["第二座島的王者", "贏得第二次大考驗。"]
+  },
+  "5": {
+    "en": ["Akala Trial Completion", "Get the \"Akala Trial Completion\" stamp in your Trainer Passport."],
+    "ko": ["아칼라의 시련 클리어", "트레이너패스에 \"아칼라의 시련 클리어 증표\" 스탬프 받기"],
+    "zh-cn": ["阿卡拉的考验", "取得训练家证上的“阿卡拉的考验”图章。"],
+    "zh-hant": ["阿卡拉的考驗", "取得訓練家證上的「阿卡拉的考驗」圖章。"]
+  },
+  "70": {
+    "en": ["Five Wrong Faces", "On Route 9 and in Konikoni City, beat or catch the five Ditto that pose as people."],
+    "ko": ["다섯 명의 가짜 얼굴", "9번도로와 코니코니시티에서 사람 행세를 하는 메타몽 5마리를 쓰러뜨리거나 잡기"],
+    "zh-cn": ["五张假面孔", "在9号道路和可霓可市，击败或捕捉五只假扮成人的百变怪。"],
+    "zh-hant": ["五張假面孔", "在9號道路和可霓可市，擊敗或捕捉五隻假扮成人的百變怪。"]
+  },
+  "57": {
+    "en": ["Bigger Than Usual", "Collect 20 Totem Stickers and receive your first totem-sized Pokémon for them on Heahea Beach."],
+    "ko": ["평소보다 큰 녀석", "주인실 20장을 모아, 환대비치에서 주인 포켓몬처럼 큰 포켓몬을 처음으로 받기"],
+    "zh-cn": ["大了一号", "收集20张霸主贴纸，并在慷待海滩用贴纸换得第一只霸主大小的宝可梦。"],
+    "zh-hant": ["大了一號", "收集20張霸主貼紙，並在慷待海灘用貼紙換得第一隻霸主大小的寶可夢。"]
+  },
+  "18": {
+    "en": ["Pocket Money", "Reach 100,000 Poké Dollars."],
+    "ko": ["두둑한 용돈", "소지금 100,000원 달성"],
+    "zh-cn": ["零花钱", "持有金额达到100,000元。"],
+    "zh-hant": ["零花錢", "持有金額達到100,000元。"]
+  },
+  "30": {
+    "en": ["More Room", "Get 16 Boxes in the PC."],
+    "ko": ["더 넓은 공간", "PC의 박스를 16개로 늘리기"],
+    "zh-cn": ["多点空间", "电脑中的盒子增加到16个。"],
+    "zh-hant": ["多點空間", "電腦中的盒子增加到16個。"]
+  },
+  "87": {
+    "en": ["An Island Someone Built", "Reach Aether Paradise."],
+    "ko": ["누군가가 만든 섬", "에테르파라다이스에 도착"],
+    "zh-cn": ["人造之岛", "到达以太乐园。"],
+    "zh-hant": ["人造之島", "到達乙太樂園。"]
+  },
+  "58": {
+    "en": ["Far From Home", "Reach Malie City on Ula'ula Island."],
+    "ko": ["고향에서 멀리", "울라울라섬의 말리에시티에 도착"],
+    "zh-cn": ["离家千里", "到达乌拉乌拉岛的马利埃静市。"],
+    "zh-hant": ["離家千里", "到達烏拉烏拉島的馬利埃靜市。"]
+  },
+  "42": {
+    "en": ["High Voltage", "Clear the Electric-type trial."],
+    "ko": ["고전압", "전기타입 시련 클리어"],
+    "zh-cn": ["高压电", "完成电属性的考验。"],
+    "zh-hant": ["高壓電", "完成電屬性的考驗。"]
+  },
+  "43": {
+    "en": ["Lights Out", "Clear the Ghost-type trial."],
+    "ko": ["불이 꺼지면", "고스트타입 시련 클리어"],
+    "zh-cn": ["熄灯时间", "完成幽灵属性的考验。"],
+    "zh-hant": ["熄燈時間", "完成幽靈屬性的考驗。"]
+  },
+  "60": {
+    "en": ["Public Nuisance", "Beat the wild Bewear in Hau'oli City's Shopping District and the wild Frillish on Route 14."],
+    "ko": ["동네의 골칫거리", "하우올리시티 쇼핑에리어의 야생 이븐곰과 14번도로의 야생 탱그릴 쓰러뜨리기"],
+    "zh-cn": ["扰民分子", "击败好奥乐市商业区的野生穿着熊和14号道路的野生轻飘飘。"],
+    "zh-hant": ["擾民分子", "擊敗好奧樂市商業區的野生穿著熊和14號道路的野生輕飄飄。"]
+  },
+  "61": {
+    "en": ["Bad Neighborhood", "Reach Po Town."],
+    "ko": ["험한 동네", "포마을에 도착"],
+    "zh-cn": ["治安堪忧", "到达魄镇。"],
+    "zh-hant": ["治安堪憂", "到達魄鎮。"]
+  },
+  "62": {
+    "en": ["House Search", "Pick up all 16 item balls in Ula'ula Meadow, on Route 17, in Po Town and in the Shady House."],
+    "ko": ["가택 수색", "울라울라 화원, 17번도로, 포마을, 수상한 저택에 있는 아이템볼 16개 모두 줍기"],
+    "zh-cn": ["搜家行动", "捡起乌拉乌拉花园、17号道路、魄镇和可疑宅邸的全部16个道具球。"],
+    "zh-hant": ["搜家行動", "撿起烏拉烏拉花園、17號道路、魄鎮和可疑宅邸的全部16個道具球。"]
+  },
+  "47": {
+    "en": ["Third Kahuna", "Win your third grand trial."],
+    "ko": ["울라울라섬의 왕", "세 번째 큰 시련에서 승리"],
+    "zh-cn": ["第三座岛的王者", "赢得第三次大考验。"],
+    "zh-hant": ["第三座島的王者", "贏得第三次大考驗。"]
+  },
+  "6": {
+    "en": ["Ula'ula Trial Completion", "Get the \"Ula'ula Trial Completion\" stamp in your Trainer Passport."],
+    "ko": ["울라울라의 시련 클리어", "트레이너패스에 \"울라울라의 시련 클리어 증표\" 스탬프 받기"],
+    "zh-cn": ["乌拉乌拉的考验", "取得训练家证上的“乌拉乌拉的考验”图章。"],
+    "zh-hant": ["烏拉烏拉的考驗", "取得訓練家證上的「烏拉烏拉的考驗」圖章。"]
+  },
+  "92": {
+    "en": ["House Call", "See the rescue at Aether Paradise through to its end."],
+    "ko": ["구하러 왔습니다", "에테르파라다이스에서의 구출을 끝까지 지켜보기"],
+    "zh-cn": ["登门救人", "见证以太乐园的营救行动直到最后。"],
+    "zh-hant": ["登門救人", "見證乙太樂園的營救行動直到最後。"]
+  },
+  "56": {
+    "en": ["Set the Table", "After the third grand trial, find the nine plates hidden in Hau'oli City, its Outskirts, the Trainers' School and Hau'oli Cemetery."],
+    "ko": ["접시 대신 플레이트", "세 번째 큰 시련 후, 하우올리시티, 하우올리시티 변두리, 트레이너스쿨, 하우올리 묘원에 숨겨진 플레이트 9장 모두 찾기"],
+    "zh-cn": ["石板料理上桌", "在第三次大考验之后，找出藏在好奥乐市、好奥乐市郊、训练家学校和好奥乐墓园的九块石板。"],
+    "zh-hant": ["石板料理上桌", "在第三次大考驗之後，找出藏在好奧樂市、好奧樂市郊、訓練家學校和好奧樂墓園的九塊石板。"]
+  },
+  "63": {
+    "en": ["Houses That Float", "Reach Seafolk Village on Poni Island."],
+    "ko": ["물 위에 뜬 집", "포니섬의 바다민족의 마을에 도착"],
+    "zh-cn": ["漂在海上的家", "到达波尼岛的海洋居民之村。"],
+    "zh-hant": ["漂在海上的家", "到達波尼島的海洋居民之村。"]
+  },
+  "82": {
+    "en": ["Call a Ride", "Get the last of the seven Pokémon that the Ride Pager can call."],
+    "ko": ["부르면 달려온다", "라이드기어로 부를 수 있는 라이드포켓몬 7마리 중 마지막 1마리 얻기"],
+    "zh-cn": ["随叫随到", "骑行装置可呼叫的七种宝可梦，取得其中最后一种。"],
+    "zh-hant": ["隨叫隨到", "騎行裝置可呼叫的七種寶可夢，取得其中最後一種。"]
+  },
+  "64": {
+    "en": ["Around Every Bend", "Pick up all 22 item balls in the Poni Wilds and on Poni Beach, on Ancient Poni Path and Poni Breaker Coast, and in Vast Poni Canyon."],
+    "ko": ["굽이굽이 구석구석", "포니들판, 포니비치, 포니옛길, 포니의 거친 해안, 포니대협곡에 있는 아이템볼 22개 모두 줍기"],
+    "zh-cn": ["每个拐角", "捡起波尼原野、波尼海滩、波尼古道、波尼鼓浪岩岸和波尼大峡谷的全部22个道具球。"],
+    "zh-hant": ["每個拐角", "撿起波尼原野、波尼海灘、波尼古道、波尼鼓浪岩岸和波尼大峽谷的全部22個道具球。"]
+  },
+  "84": {
+    "en": ["No Shortcut Through", "Beat all 16 Trainers in Vast Poni Canyon. Team Skull does not count."],
+    "ko": ["지름길은 없다", "포니대협곡의 트레이너 16명 모두에게 승리. 스컬단은 포함되지 않습니다."],
+    "zh-cn": ["没有捷径", "击败波尼大峡谷的全部16名训练家。骷髅队不计入。"],
+    "zh-hant": ["沒有捷徑", "擊敗波尼大峽谷的全部16名訓練家。骷髏隊不計入。"]
+  },
+  "80": {
+    "en": ["Echoes in the Canyon", "Clear the Dragon-type trial."],
+    "ko": ["협곡의 메아리", "드래곤타입 시련 클리어"],
+    "zh-cn": ["峡谷回声", "完成龙属性的考验。"],
+    "zh-hant": ["峽谷回聲", "完成龍屬性的考驗。"]
+  },
+  "93": {
+    "en": ["Somebody Turn On the Light", "Win the battle at the top of Megalo Tower in Ultra Megalopolis."],
+    "ko": ["누가 불 좀 켜 줘", "울트라메가로폴리스의 메가로타워 꼭대기에서 벌어지는 배틀에서 승리"],
+    "zh-cn": ["谁来开个灯", "在究极大都会的究极大都会塔顶赢得对战。"],
+    "zh-hant": ["誰來開個燈", "在究極大都會的究極大都會塔頂贏得對戰。"]
+  },
+  "65": {
+    "en": ["No Road Signs", "Take your first ride through Ultra Space."],
+    "ko": ["표지판 없는 길", "처음으로 울트라스페이스를 비행"],
+    "zh-cn": ["没有路标", "第一次乘着宝可梦穿梭究极空间。"],
+    "zh-hant": ["沒有路標", "第一次乘著寶可夢穿梭究極空間。"]
+  },
+  "66": {
+    "en": ["Petal by Petal", "On Mina's trial, win a petal each from Ilima, Kiawe, Sophocles and Nanu."],
+    "ko": ["꽃잎 한 장 한 장", "말리화의 시련에서 일리마, 키아웨, 마마네, 나누에게 이겨 꽃잎을 1장씩 획득"],
+    "zh-cn": ["一瓣又一瓣", "在茉莉的考验中，从伊利马、卡奇、马玛内和默丹手中各赢得一片花瓣。"],
+    "zh-hant": ["一瓣又一瓣", "在茉莉的考驗中，從伊利馬、卡奇、馬瑪內和默丹手中各贏得一片花瓣。"]
+  },
+  "81": {
+    "en": ["Last Brushstroke", "Clear the Fairy-type trial."],
+    "ko": ["마지막 붓질", "페어리타입 시련 클리어"],
+    "zh-cn": ["最后一笔", "完成妖精属性的考验。"],
+    "zh-hant": ["最後一筆", "完成妖精屬性的考驗。"]
+  },
+  "89": {
+    "en": ["Back Where It Started", "After the battle in Ultra Megalopolis, go back to the Mahalo Trail and catch the Pokémon that waits there."],
+    "ko": ["모든 것이 시작된 곳", "울트라메가로폴리스에서의 배틀 후, 마할로 산길로 돌아가 그곳에서 기다리는 포켓몬 잡기"],
+    "zh-cn": ["回到原点", "在究极大都会的对战之后，回到马哈罗山路，捕捉在那里等待的宝可梦。"],
+    "zh-hant": ["回到原點", "在究極大都會的對戰之後，回到馬哈羅山路，捕捉在那裡等待的寶可夢。"]
+  },
+  "48": {
+    "en": ["Fourth Kahuna", "Win your fourth grand trial."],
+    "ko": ["포니섬의 여왕", "네 번째 큰 시련에서 승리"],
+    "zh-cn": ["第四座岛的王者", "赢得第四次大考验。"],
+    "zh-hant": ["第四座島的王者", "贏得第四次大考驗。"]
+  },
+  "7": {
+    "en": ["Poni Trial Completion", "Get the \"Poni Trial Completion\" stamp in your Trainer Passport."],
+    "ko": ["포니의 시련 클리어", "트레이너패스에 \"포니의 시련 클리어 증표\" 스탬프 받기"],
+    "zh-cn": ["波尼的考验", "取得训练家证上的“波尼的考验”图章。"],
+    "zh-hant": ["波尼的考驗", "取得訓練家證上的「波尼的考驗」圖章。"]
+  },
+  "90": {
+    "en": ["Light in the Snow", "Catch the legendary Pokémon that waits on Mount Lanakila."],
+    "ko": ["눈 속의 빛", "라나키라마운틴에서 기다리는 전설의 포켓몬 잡기"],
+    "zh-cn": ["雪中之光", "捕捉在拉纳基拉山等待的传说的宝可梦。"],
+    "zh-hant": ["雪中之光", "捕捉在拉納基拉山等待的傳說的寶可夢。"]
+  },
+  "85": {
+    "en": ["Cold Shoulders", "Beat all 15 Trainers who stand along the way up Mount Lanakila."],
+    "ko": ["차가운 시선", "라나키라마운틴을 오르는 길에 서 있는 트레이너 15명 모두에게 승리"],
+    "zh-cn": ["冷面相迎", "击败拉纳基拉山登山路上的全部15名训练家。"],
+    "zh-hant": ["冷面相迎", "擊敗拉納基拉山登山路上的全部15名訓練家。"]
+  },
+  "86": {
+    "en": ["Thin Air", "Reach the Pokémon League."],
+    "ko": ["희박한 공기", "포켓몬리그에 도착"],
+    "zh-cn": ["空气稀薄", "到达宝可梦联盟。"],
+    "zh-hant": ["空氣稀薄", "到達寶可夢聯盟。"]
+  },
+  "94": {
+    "en": ["Four Chairs", "Beat all of the Elite Four in one run at the Pokémon League."],
+    "ko": ["네 개의 의자", "포켓몬리그에서 한 번의 도전으로 사천왕 전원에게 승리"],
+    "zh-cn": ["四把椅子", "在宝可梦联盟的一次挑战中击败四天王全员。"],
+    "zh-hant": ["四把椅子", "在寶可夢聯盟的一次挑戰中擊敗四天王全員。"]
+  },
+  "8": {
+    "en": ["Island Challenge Completion", "Get the \"Island Challenge Completion\" stamp in your Trainer Passport."],
+    "ko": ["섬 순례 클리어", "트레이너패스에 \"섬 순례 클리어 증표\" 스탬프 받기"],
+    "zh-cn": ["诸岛巡礼", "取得训练家证上的“诸岛巡礼”图章。"],
+    "zh-hant": ["諸島巡禮", "取得訓練家證上的「諸島巡禮」圖章。"]
+  },
+  "37": {
+    "en": ["For the Record", "Become Champion of Alola."],
+    "ko": ["길이 남을 기록", "알로라의 챔피언 등극"],
+    "zh-cn": ["载入史册", "成为阿罗拉的冠军。"],
+    "zh-hant": ["載入史冊", "成為阿羅拉的冠軍。"]
+  },
+  "2": {
+    "en": ["Beyond Evolution", "Become able to use Mega Evolution."],
+    "ko": ["진화를 넘어서", "메가진화를 쓸 수 있게 되기"],
+    "zh-cn": ["超越进化", "获得使用超级进化的能力。"],
+    "zh-hant": ["超越進化", "獲得使用超級進化的能力。"]
+  },
+  "88": {
+    "en": ["A Hundred Strangers", "Register your 100th species as caught in the Pokédex."],
+    "ko": ["백 번의 첫 만남", "포켓몬 도감의 \"잡은 포켓몬\"에 100번째 종류 등록"],
+    "zh-cn": ["百位陌生客", "在图鉴中登记第100种捕捉到的宝可梦。"],
+    "zh-hant": ["百位陌生客", "在圖鑑中登錄第100種捕捉到的寶可夢。"]
+  },
+  "67": {
+    "en": ["Uninvited Guests", "After becoming Champion, see the new trouble at Aether Paradise through to its end."],
+    "ko": ["불청객", "챔피언이 된 후, 에테르파라다이스에서 새로 벌어진 소동을 끝까지 지켜보기"],
+    "zh-cn": ["不速之客", "成为冠军后，见证以太乐园的新风波直到最后。"],
+    "zh-hant": ["不速之客", "成為冠軍後，見證乙太樂園的新風波直到最後。"]
+  },
+  "68": {
+    "en": ["Meet the Makers", "After becoming Champion, beat Morimoto in the GAME FREAK office in Heahea City and receive the Oval Charm."],
+    "ko": ["만든 사람들과의 만남", "챔피언이 된 후, 환대시티의 게임프리크 사무실에서 모리모토에게 승리하고 둥근부적 받기"],
+    "zh-cn": ["拜见制作者", "成为冠军后，在慷待市的GAME FREAK办公室击败森本，并获得圆形护符。"],
+    "zh-hant": ["拜見製作者", "成為冠軍後，在慷待市的GAME FREAK辦公室擊敗森本，並獲得圓形護符。"]
+  },
+  "71": {
+    "en": ["Pikachu on a Board", "Take first place at all four Mantine Surf beaches and receive the Pikachu that can surf in Heahea City."],
+    "ko": ["파도 타는 피카츄", "만타인서핑을 할 수 있는 비치 4곳 모두에서 1위를 차지하고 환대시티에서 파도타기를 할 수 있는 피카츄 받기"],
+    "zh-cn": ["冲浪板上的皮卡丘", "在全部四处巨翅飞鱼冲浪海滩夺得第一名，并在慷待市获得会冲浪的皮卡丘。"],
+    "zh-hant": ["衝浪板上的皮卡丘", "在全部四處巨翅飛魚衝浪海灘奪得第一名，並在慷待市獲得會衝浪的皮卡丘。"]
+  },
+  "72": {
+    "en": ["Open Arms", "Receive five gifts from people: an Eevee Egg, a Porygon, an Aerodactyl, a Type: Null and a Poipole."],
+    "ko": ["두 팔 벌려 환영", "사람들에게 선물 5가지 받기: 이브이의 알, 폴리곤, 프테라, 타입:널, 베베놈"],
+    "zh-cn": ["来者不拒", "获赠五份礼物：伊布的蛋、多边兽、化石翼龙、属性：空和毒贝比。"],
+    "zh-hant": ["來者不拒", "獲贈五份禮物：伊布的蛋、多邊獸、化石翼龍、屬性：空和毒貝比。"]
+  },
+  "73": {
+    "en": ["Fair Trades", "Make the trades offered on Routes 2, 5 and 8, on Royal Avenue, in Tapu Village, in Seafolk Village and on Poni Gauntlet."],
+    "ko": ["공정한 교환", "2번도로, 5번도로, 8번도로, 로열 애버뉴, 카푸마을, 바다민족의 마을, 포니험로에서 제안받는 교환 모두 하기"],
+    "zh-cn": ["公平交易", "完成2号、5号、8号道路、皇家大道、卡璞村、海洋居民之村和波尼险路的宝可梦交换。"],
+    "zh-hant": ["公平交易", "完成2號、5號、8號道路、皇家大道、卡璞村、海洋居民之村和波尼險路的寶可夢交換。"]
+  },
+  "74": {
+    "en": ["Nobody Left Standing", "Beat the Trainer who waits until all others there have lost: on Route 12, Mount Hokulani, Ula'ula Meadow, the Poni Wilds and the Poni Plains."],
+    "ko": ["아무도 남지 않았다", "그곳의 다른 트레이너가 모두 질 때까지 기다리는 트레이너에게 승리: 12번도로, 호쿠라니큰산, 울라울라 화원, 포니들판, 포니광야에서 각각"],
+    "zh-cn": ["一个不剩", "分别在12号道路、辉克拉尼山、乌拉乌拉花园、波尼原野和波尼旷野，击败等到当地其他训练家全部落败才应战的训练家。"],
+    "zh-hant": ["一個不剩", "分別在12號道路、輝克拉尼山、烏拉烏拉花園、波尼原野和波尼曠野，擊敗等到當地其他訓練家全部落敗才應戰的訓練家。"]
+  },
+  "75": {
+    "en": ["Eight of a Kind", "After becoming Champion, talk to the megamart clerk on Royal Avenue and beat the eight Trainers who each use a different evolution of Eevee."],
+    "ko": ["여덟 빛깔 진화", "챔피언이 된 후, 로열 애버뉴의 슈퍼・메가싸네 점원에게 말을 걸고, 이브이의 서로 다른 진화형을 쓰는 트레이너 8명에게 승리"],
+    "zh-cn": ["一家八口", "成为冠军后，与皇家大道超值超市的店员交谈，并击败八名各使用一种不同伊布进化型的训练家。"],
+    "zh-hant": ["一家八口", "成為冠軍後，與皇家大道超值超市的店員交談，並擊敗八名各使用一種不同伊布進化型的訓練家。"]
+  },
+  "76": {
+    "en": ["Not From Around Here", "Catch your first legendary Pokémon in Ultra Space."],
+    "ko": ["이 세계 출신이 아닌", "울트라스페이스에서 처음으로 전설의 포켓몬 잡기"],
+    "zh-cn": ["外来之客", "在究极空间捕捉第一只传说的宝可梦。"],
+    "zh-hant": ["外來之客", "在究極空間捕捉第一隻傳說的寶可夢。"]
+  },
+  "91": {
+    "en": ["Stranger Than Most", "In Ultra Space, catch Nihilego, Xurkitree, Celesteela and Guzzlord."],
+    "ko": ["유난히 낯선 존재", "울트라스페이스에서 텅비드, 전수목, 철화구야, 악식킹 모두 잡기"],
+    "zh-cn": ["怪中之怪", "在究极空间捕捉虚吾伊德、电束木、铁火辉夜和恶食大王。"],
+    "zh-hant": ["怪中之怪", "在究極空間捕捉虛吾伊德、電束木、鐵火輝夜和惡食大王。"]
+  },
+  "77": {
+    "en": ["Four Guardians", "Catch Tapu Koko, Tapu Lele, Tapu Bulu and Tapu Fini."],
+    "ko": ["네 수호신", "카푸꼬꼬꼭, 카푸나비나, 카푸브루루, 카푸느지느 모두 잡기"],
+    "zh-cn": ["四位守护神", "捕捉卡璞・鸣鸣、卡璞・蝶蝶、卡璞・哞哞和卡璞・鳍鳍。"],
+    "zh-hant": ["四位守護神", "捕捉卡璞・鳴鳴、卡璞・蝶蝶、卡璞・哞哞和卡璞・鰭鰭。"]
+  },
+  "78": {
+    "en": ["Quiet Watcher", "Catch Zygarde in Resolution Cave."],
+    "ko": ["조용한 감시자", "엔드케이브에서 지가르데 잡기"],
+    "zh-cn": ["沉默的守望者", "在终结洞窟捕捉基格尔德。"],
+    "zh-hant": ["沉默的守望者", "在終結洞窟捕捉基格爾德。"]
+  },
+  "79": {
+    "en": ["All the Giants", "Find all 100 Totem Stickers and receive the last totem-sized Pokémon for them."],
+    "ko": ["거대한 녀석들 총집합", "주인실 100장을 모두 찾아, 주인 포켓몬처럼 큰 포켓몬 중 마지막 1마리 받기"],
+    "zh-cn": ["巨物大集合", "找齐全部100张霸主贴纸，并用贴纸换得最后一只霸主大小的宝可梦。"],
+    "zh-hant": ["巨物大集合", "找齊全部100張霸主貼紙，並用貼紙換得最後一隻霸主大小的寶可夢。"]
+  },
+  "17": {
+    "en": ["Poké Finder Pro", "Get the \"Poké Finder Pro\" stamp in your Trainer Passport."],
+    "ko": ["포켓파인더 마스터", "트레이너패스에 \"포켓파인더 마스터 인정\" 스탬프 받기"],
+    "zh-cn": ["宝可搜寻镜 大师认证", "取得训练家证上的“宝可搜寻镜 大师认证”图章。"],
+    "zh-hant": ["寶可搜尋鏡 大師認證", "取得訓練家證上的「寶可搜尋鏡 大師認證」圖章。"]
+  },
+  "26": {
+    "en": ["Well Taught", "Get your 50th different TM."],
+    "ko": ["잘 배운 제자", "50번째 종류의 기술머신 획득"],
+    "zh-cn": ["学有所成", "获得第50种不同的招式学习器。"],
+    "zh-hant": ["學有所成", "獲得第50種不同的招式學習器。"]
+  },
+  "23": {
+    "en": ["Eighteen Crystals", "Get your 18th different Z-Crystal."],
+    "ko": ["열여덟 개의 크리스탈", "18번째 종류의 Z크리스탈 획득"],
+    "zh-cn": ["十八枚纯晶", "获得第18种不同的Z纯晶。"],
+    "zh-hant": ["十八枚純晶", "獲得第18種不同的Z純晶。"]
+  },
+  "24": {
+    "en": ["Crystal Hoard", "Get your 25th different Z-Crystal."],
+    "ko": ["크리스탈 더미", "25번째 종류의 Z크리스탈 획득"],
+    "zh-cn": ["纯晶宝库", "获得第25种不同的Z纯晶。"],
+    "zh-hant": ["純晶寶庫", "獲得第25種不同的Z純晶。"]
+  },
+  "27": {
+    "en": ["Every Move", "Get the last of the 100 TMs."],
+    "ko": ["모든 기술", "기술머신 100종류 중 마지막 기술머신 획득"],
+    "zh-cn": ["招式大全", "获得全部100种招式学习器中的最后一种。"],
+    "zh-hant": ["招式大全", "獲得全部100種招式學習器中的最後一種。"]
+  },
+  "31": {
+    "en": ["All the Room", "Get all 32 Boxes in the PC."],
+    "ko": ["공간은 이걸로 전부", "PC의 박스 32개 모두 획득"],
+    "zh-cn": ["空间全开", "获得电脑中的全部32个盒子。"],
+    "zh-hant": ["空間全開", "獲得電腦中的全部32個盒子。"]
+  },
+  "19": {
+    "en": ["Millionaire", "Reach 1,000,000 Poké Dollars."],
+    "ko": ["백만장자", "소지금 1,000,000원 달성"],
+    "zh-cn": ["百万富翁", "持有金额达到1,000,000元。"],
+    "zh-hant": ["百萬富翁", "持有金額達到1,000,000元。"]
+  },
+  "34": {
+    "en": ["Rich", "Reach 9,999,999 Poké Dollars."],
+    "ko": ["대부호", "소지금 9,999,999원 달성"],
+    "zh-cn": ["富可敌国", "持有金额达到9,999,999元。"],
+    "zh-hant": ["富可敵國", "持有金額達到9,999,999元。"]
+  },
+  "20": {
+    "en": ["Battle Points", "Reach 100 BP."],
+    "ko": ["배틀포인트", "100BP 달성"],
+    "zh-cn": ["对战点数", "持有的BP达到100。"],
+    "zh-hant": ["對戰點數", "持有的BP達到100。"]
+  },
+  "35": {
+    "en": ["Battle Veteran", "Reach 1,000 BP."],
+    "ko": ["백전노장", "1,000BP 달성"],
+    "zh-cn": ["身经百战", "持有的BP达到1,000。"],
+    "zh-hant": ["身經百戰", "持有的BP達到1,000。"]
+  },
+  "9": {
+    "en": ["Melemele Pokédex Completion", "Get the \"Melemele Pokédex Completion\" stamp in your Trainer Passport."],
+    "ko": ["멜레멜레도감 컴플리트", "트레이너패스에 \"멜레멜레도감 컴플리트\" 스탬프 받기"],
+    "zh-cn": ["美乐美乐图鉴", "取得训练家证上的“美乐美乐图鉴”图章。"],
+    "zh-hant": ["美樂美樂圖鑑", "取得訓練家證上的「美樂美樂圖鑑」圖章。"]
+  },
+  "10": {
+    "en": ["Akala Pokédex Completion", "Get the \"Akala Pokédex Completion\" stamp in your Trainer Passport."],
+    "ko": ["아칼라도감 컴플리트", "트레이너패스에 \"아칼라도감 컴플리트\" 스탬프 받기"],
+    "zh-cn": ["阿卡拉图鉴", "取得训练家证上的“阿卡拉图鉴”图章。"],
+    "zh-hant": ["阿卡拉圖鑑", "取得訓練家證上的「阿卡拉圖鑑」圖章。"]
+  },
+  "11": {
+    "en": ["Ula'ula Pokédex Completion", "Get the \"Ula'ula Pokédex Completion\" stamp in your Trainer Passport."],
+    "ko": ["울라울라도감 컴플리트", "트레이너패스에 \"울라울라도감 컴플리트\" 스탬프 받기"],
+    "zh-cn": ["乌拉乌拉图鉴", "取得训练家证上的“乌拉乌拉图鉴”图章。"],
+    "zh-hant": ["烏拉烏拉圖鑑", "取得訓練家證上的「烏拉烏拉圖鑑」圖章。"]
+  },
+  "12": {
+    "en": ["Poni Pokédex Completion", "Get the \"Poni Pokédex Completion\" stamp in your Trainer Passport."],
+    "ko": ["포니도감 컴플리트", "트레이너패스에 \"포니도감 컴플리트\" 스탬프 받기"],
+    "zh-cn": ["波尼图鉴", "取得训练家证上的“波尼图鉴”图章。"],
+    "zh-hant": ["波尼圖鑑", "取得訓練家證上的「波尼圖鑑」圖章。"]
+  },
+  "13": {
+    "en": ["Alola Pokédex Completion", "Get the \"Alola Pokédex Completion\" stamp in your Trainer Passport."],
+    "ko": ["알로라도감 컴플리트", "트레이너패스에 \"알로라도감 컴플리트\" 스탬프 받기"],
+    "zh-cn": ["阿罗拉图鉴", "取得训练家证上的“阿罗拉图鉴”图章。"],
+    "zh-hant": ["阿羅拉圖鑑", "取得訓練家證上的「阿羅拉圖鑑」圖章。"]
+  },
+  "14": {
+    "en": ["50 Consecutive Single Battle Wins", "Get the \"50 Consecutive Single Battle Wins\" stamp in your Trainer Passport."],
+    "ko": ["50연승 싱글 달성", "트레이너패스에 \"50연승 싱글 달성\" 스탬프 받기"],
+    "zh-cn": ["单打对战50连胜", "取得训练家证上单打对战的“50连胜”图章。"],
+    "zh-hant": ["單打對戰50連勝", "取得訓練家證上單打對戰的「50連勝」圖章。"]
+  },
+  "15": {
+    "en": ["50 Consecutive Double Battle Wins", "Get the \"50 Consecutive Double Battle Wins\" stamp in your Trainer Passport."],
+    "ko": ["50연승 더블 달성", "트레이너패스에 \"50연승 더블 달성\" 스탬프 받기"],
+    "zh-cn": ["双打对战50连胜", "取得训练家证上双打对战的“50连胜”图章。"],
+    "zh-hant": ["雙打對戰50連勝", "取得訓練家證上雙打對戰的「50連勝」圖章。"]
+  },
+  "16": {
+    "en": ["50 Consecutive Multi Battle Wins", "Get the \"50 Consecutive Multi Battle Wins\" stamp in your Trainer Passport."],
+    "ko": ["50연승 멀티 달성", "트레이너패스에 \"50연승 멀티 달성\" 스탬프 받기"],
+    "zh-cn": ["多人对战50连胜", "取得训练家证上多人对战的“50连胜”图章。"],
+    "zh-hant": ["多人對戰50連勝", "取得訓練家證上多人對戰的「50連勝」圖章。"]
+  }
+}

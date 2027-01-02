@@ -44,6 +44,11 @@ jobs:
           shopt -s nullglob
           ./build/peel-ach-check examples/*.json sets/*.json drafts/*.json
 
+      - name: Play through the sets on made-up memory
+        run: |
+          python3 tools/bench/build_engine.py
+          python3 tools/tests/test_sets.py
+
       - name: Smoke set unlocks by itself
         run: |
           mkdir smoke

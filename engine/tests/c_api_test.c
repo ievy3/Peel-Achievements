@@ -1,6 +1,7 @@
 /* Exercises the C interface the way the Peel frontend uses it. Written in C so that the header
  * is known to compile as C. */
 
+#include <stddef.h>
 #include <stdio.h>
 #include <string.h>
 #include <sys/stat.h>
@@ -229,6 +230,85 @@ int main(int argc, char** argv) {
     CHECK(peel_ach_next_unlock(&unlock) == 1);
     peel_ach_close();
 
+    /* Texts in the language that was named before the set was opened, and the missable mark. */
+    write_text(missing, "{\"format\":1,\"title_id\":\"0004000000FFFF01\",\"title\":\"T\",\"achievements\":["
+                        "{\"id\":1,\"title\":\"Plain\",\"description\":\"d\",\"points\":1,\"missable\":true,"
+                        "\"translations\":{\"ko\":{\"title\":\"K\",\"description\":\"k\"}},"
+                        "\"trigger\":\"d0xH08012340=0_0xH08012340=1\"}]}");
+    remove(progress);
+    memset(memory, 0, sizeof memory);
+    peel_ach_language("ko");
+    CHECK(peel_ach_open(missing, progress, read_memory) == PEEL_ACH_OK);
+    CHECK(peel_ach_item(0, &item) == 1 && item.missable == 1);
+    CHECK(strcmp(item.title, "K") == 0 && strcmp(item.description, "k") == 0);
+    peel_ach_language(NULL); /* not before the next set */
+    peel_ach_frame();
+    memory[0x2340] = 1;
+    peel_ach_frame();
+    CHECK(peel_ach_next_unlock(&unlock) == 1 && strcmp(unlock.title, "K") == 0);
+    CHECK(peel_ach_open(missing, progress, read_memory) == PEEL_ACH_OK);
+    /* A caller that does not know of `missable` gets everything before it, and no byte more. */
+    memset(&item, 0xEE, sizeof item);
+    item.size = offsetof(struct peel_ach_item, missable);
+    CHECK(peel_ach_item(0, &item) == 1 && strcmp(item.title, "Plain") == 0);
+    CHECK(item.missable == 0xEEEEEEEEu);
+    item.size = sizeof item;
+    peel_ach_close();
+    remove(progress);
+
+    /* What a save is past already comes marked, and a reset forgets it for good. */
+    write_text(missing, "{\"format\":1,\"title_id\":\"0004000000FFFF01\",\"title\":\"T\",\"achievements\":["
+                        "{\"id\":1,\"title\":\"Old\",\"description\":\"d\",\"points\":1,"
+                        "\"trigger\":\"d0xH08012340=0_0xH08012340=1\",\"past\":\"0xH08012341=1_0xH08012340=1\"}]}");
+    {
+        char before[1100];
+        snprintf(before, sizeof before, "%s.before-reset", progress);
+        remove(before);
+        CHECK(peel_ach_reset_progress() == 0); /* nothing open */
+        memset(memory, 0, sizeof memory);
+        memory[0x2340] = 1;
+        CHECK(peel_ach_open(missing, progress, read_memory) == PEEL_ACH_OK);
+        peel_ach_frame();
+        memory[0x2341] = 1;
+        peel_ach_frame();
+        memset(&unlock, 0xEE, sizeof unlock);
+        unlock.size = sizeof unlock;
+        CHECK(peel_ach_next_unlock(&unlock) == 1 && unlock.id == 1 && unlock.from_save == 1);
+        CHECK(peel_ach_item(0, &item) == 1 && item.unlocked == 1 && item.unlock_time == 0);
+
+        CHECK(peel_ach_reset_progress() == 1);
+        CHECK(file_exists(before));
+        CHECK(peel_ach_item(0, &item) == 1 && item.unlocked == 0);
+        CHECK(peel_ach_reset_progress() == 1); /* leaves the file of before alone */
+        peel_ach_close();
+        CHECK(peel_ach_open(missing, before, read_memory) == PEEL_ACH_OK);
+        CHECK(peel_ach_item(0, &item) == 1 && item.unlocked == 1);
+        CHECK(peel_ach_open(missing, progress, read_memory) == PEEL_ACH_OK);
+        for (frame = 0; frame < 3; ++frame) {
+            peel_ach_frame();
+        }
+        CHECK(peel_ach_next_unlock(&unlock) == 0);
+        memory[0x2340] = 0;
+        peel_ach_frame();
+        memory[0x2340] = 1;
+        peel_ach_frame();
+        /* A caller that does not know of `from_save` gets everything before it. */
+        memset(&unlock, 0xEE, sizeof unlock);
+        unlock.size = offsetof(struct peel_ach_unlock, from_save);
+        CHECK(peel_ach_next_unlock(&unlock) == 1 && unlock.id == 1 && unlock.from_save == 0xEEEEEEEEu);
+        memset(&unlock, 0, sizeof unlock);
+        unlock.size = sizeof unlock;
+
+        /* If the unlocks of before can not be kept, nothing is forgotten. */
+        remove(before);
+        CHECK(mkdir(before, 0755) == 0);
+        CHECK(peel_ach_reset_progress() == 0);
+        CHECK(peel_ach_item(0, &item) == 1 && item.unlocked == 1);
+        CHECK(rmdir(before) == 0);
+        peel_ach_close();
+        remove(progress);
+    }
+
     /* A trigger with text after its end is refused, not cut short. */
     write_text(missing, "{\"format\":1,\"title_id\":\"0004000000FFFF01\",\"title\":\"T\",\"achievements\":["
                         "{\"id\":1,\"title\":\"Cut\",\"description\":\"d\",\"points\":1,"
@@ -267,8 +347,8 @@ int main(int argc, char** argv) {
         for (frame = 1; frame <= 1000; ++frame) {
             peel_ach_frame();
             while (peel_ach_next_unlock(&unlock)) {
-                CHECK(unlock.id >= 1 && unlock.id <= 3);
-                seen[unlock.id & 3] = frame;
+                CHECK(unlock.id >= 9001 && unlock.id <= 9003);
+                seen[(unlock.id - 9000) & 3] = frame;
             }
         }
         CHECK(seen[1] >= 300 && seen[1] <= 302);
@@ -284,7 +364,7 @@ int main(int argc, char** argv) {
         for (frame = 1; frame <= 1000; ++frame) {
             peel_ach_frame();
             while (peel_ach_next_unlock(&unlock)) {
-                seen[unlock.id & 3] = frame;
+                seen[(unlock.id - 9000) & 3] = frame;
             }
         }
         CHECK(seen[1] && !seen[2] && seen[3]);

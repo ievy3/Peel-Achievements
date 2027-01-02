@@ -456,10 +456,14 @@ def set_page(data):
         chips.append(f'<span class="chip">{both(f"제작 {names}", f"By {names}")}</span>')
     rows = []
     for item in items:
+        korean = item.get("translations", {}).get("ko", item)
+        name, text = (both(esc(korean[key]), esc(item[key])) for key in ("title", "description"))
+        if item.get("missable"):
+            text += f' <b>{both("놓칠 수 있습니다.", "Can be missed.")}</b>'
         rows.append(
             f'<li>{use(tier_of(item["points"]))}<div class="grow">'
-            f'<div class="head"><span class="name">{esc(item["title"])}</span>{pill(item["points"])}</div>'
-            f'<p class="desc">{esc(item["description"])}</p>'
+            f'<div class="head"><span class="name">{name}</span>{pill(item["points"])}</div>'
+            f'<p class="desc">{text}</p>'
             f'<details><summary>{both("조건식 보기", "Show trigger")}</summary><code>{esc(item["trigger"])}</code></details>'
             f'</div></li>'
         )

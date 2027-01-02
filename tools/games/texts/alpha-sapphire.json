@@ -1,0 +1,506 @@
+{
+  "1": {
+    "en": ["Help!", "Save Professor Birch on Route 101."],
+    "ko": ["사람 살려!", "101번도로에서 위기에 처한 털보박사 구하기"],
+    "zh-cn": ["救命啊！", "在101号道路救下小田卷博士。"],
+    "zh-hant": ["救命啊！", "在101號道路救下小田卷博士。"]
+  },
+  "2": {
+    "en": ["Next Town Over", "Reach Oldale Town."],
+    "ko": ["바로 옆 마을", "고도마을에 도착"],
+    "zh-cn": ["下一站", "到达古玫镇。"],
+    "zh-hant": ["下一站", "到達古玫鎮。"]
+  },
+  "3": {
+    "en": ["Page One", "Receive the Pokédex."],
+    "ko": ["첫 페이지", "포켓몬 도감 받기"],
+    "zh-cn": ["第一页", "获得宝可梦图鉴。"],
+    "zh-hant": ["第一頁", "獲得寶可夢圖鑑。"]
+  },
+  "4": {
+    "en": ["A Tail in the Grass", "Creep up on the Poochyena hiding in the grass on Route 101. It counts even if it runs away."],
+    "ko": ["풀숲 속의 꼬리", "101번도로 풀숲에 숨은 포챠나에게 살금살금 다가가기. 포챠나가 도망쳐도 인정됩니다."],
+    "zh-cn": ["草丛里的尾巴", "悄悄接近躲在101号道路草丛里的土狼犬。就算它逃走也算完成。"],
+    "zh-hant": ["草叢裡的尾巴", "悄悄接近躲在101號道路草叢裡的土狼犬。就算牠逃走也算完成。"]
+  },
+  "5": {
+    "en": ["Family Visit", "Reach Petalburg City."],
+    "ko": ["가족 상봉", "등화도시에 도착"],
+    "zh-cn": ["探亲", "到达橙华市。"],
+    "zh-hant": ["探親", "到達橙華市。"]
+  },
+  "6": {
+    "en": ["Built of Stone", "Reach Rustboro City."],
+    "ko": ["돌로 지은 도시", "금탄도시에 도착"],
+    "zh-cn": ["岩石之城", "到达卡那兹市。"],
+    "zh-hant": ["岩石之城", "到達卡那茲市。"]
+  },
+  "7": {
+    "en": ["First Badge", "Earn your first Gym Badge."],
+    "ko": ["첫 번째 배지", "첫 번째 체육관 배지 획득"],
+    "zh-cn": ["第一枚徽章", "获得第1枚道馆徽章。"],
+    "zh-hant": ["第一枚徽章", "獲得第1枚道館徽章。"]
+  },
+  "15": {
+    "en": ["Wide Awake", "Trade a Slakoth for a Makuhita in Rustboro City."],
+    "ko": ["잠이 확 깨네", "금탄도시에서 게을로를 마크탕과 교환"],
+    "zh-cn": ["睡意全消", "在卡那兹市用懒人獭换来幕下力士。"],
+    "zh-hant": ["睡意全消", "在卡那茲市用懶人獺換來幕下力士。"]
+  },
+  "16": {
+    "en": ["Good Start", "Catch your 10th Pokémon."],
+    "ko": ["순조로운 출발", "10번째 포켓몬 잡기"],
+    "zh-cn": ["好的开始", "捕捉到第10只宝可梦。"],
+    "zh-hant": ["好的開始", "捕捉到第10隻寶可夢。"]
+  },
+  "8": {
+    "en": ["Second Badge", "Earn your second Gym Badge."],
+    "ko": ["두 번째 배지", "두 번째 체육관 배지 획득"],
+    "zh-cn": ["第二枚徽章", "获得第2枚道馆徽章。"],
+    "zh-hant": ["第二枚徽章", "獲得第2枚道館徽章。"]
+  },
+  "24": {
+    "en": ["Six Bottles to Carry", "Beat everyone in the Seashore House on Route 109 and take the drinks you are given."],
+    "ko": ["양손 가득 여섯 병", "109번수로 바다의 집에 있는 모두에게 승리하고 음료수 받기"],
+    "zh-cn": ["六瓶汽水带着走", "击败109号水道海之家里的所有人，并收下赠送的饮料。"],
+    "zh-hant": ["六瓶汽水帶著走", "擊敗109號水道海之家裡的所有人，並收下贈送的飲料。"]
+  },
+  "19": {
+    "en": ["Under the Lights", "Win a Contest Spectacular at Normal Rank."],
+    "ko": ["조명 아래에서", "콘테스트 라이브 노말랭크에서 우승"],
+    "zh-cn": ["聚光灯下", "在普通级的华丽现场大赛中获胜。"],
+    "zh-hant": ["聚光燈下", "在普通級的華麗現場大賽中獲勝。"]
+  },
+  "25": {
+    "en": ["Wardrobe Included", "Get the Pikachu that loves costumes, after your first Contest Spectacular."],
+    "ko": ["의상 포함", "첫 콘테스트 라이브를 마친 뒤 옷 갈아입기를 좋아하는 피카츄 받기"],
+    "zh-cn": ["自带衣橱", "首次参加华丽现场大赛后，得到喜欢换装的皮卡丘。"],
+    "zh-hant": ["自備衣櫥", "首次參加華麗現場大賽後，得到喜歡換裝的皮卡丘。"]
+  },
+  "26": {
+    "en": ["Two Wheels", "Ride a bike for the first time."],
+    "ko": ["두 바퀴로 씽씽", "처음으로 자전거 타기"],
+    "zh-cn": ["两个轮子", "第一次骑上自行车。"],
+    "zh-hant": ["兩個輪子", "第一次騎上自行車。"]
+  },
+  "27": {
+    "en": ["Behind the First Curtain", "Solve the first puzzle of the Trick House on Route 110."],
+    "ko": ["첫 번째 장막 너머", "110번도로 미궁의 대저택에서 첫 번째 수수께끼 풀기"],
+    "zh-cn": ["第一道幕布之后", "解开110号道路戏法屋的第一个谜题。"],
+    "zh-hant": ["第一道布幕之後", "解開110號道路戲法屋的第一個謎題。"]
+  },
+  "28": {
+    "en": ["Around the Block", "Beat every Trainer waiting on Routes 102, 103 and 104 and in Petalburg Woods: 16 battles."],
+    "ko": ["동네 한 바퀴", "102번도로, 103번도로, 104번도로와 등화숲에서 기다리는 모든 트레이너에게 승리: 배틀 16회"],
+    "zh-cn": ["街坊切磋", "击败在102号、103号、104号道路和橙华森林等候的所有训练家，共16场对战。"],
+    "zh-hant": ["街坊切磋", "擊敗在102號、103號、104號道路和橙華森林等候的所有訓練家，共16場對戰。"]
+  },
+  "9": {
+    "en": ["Third Badge", "Earn your third Gym Badge."],
+    "ko": ["세 번째 배지", "세 번째 체육관 배지 획득"],
+    "zh-cn": ["第三枚徽章", "获得第3枚道馆徽章。"],
+    "zh-hant": ["第三枚徽章", "獲得第3枚道館徽章。"]
+  },
+  "29": {
+    "en": ["Four Against One", "Beat the whole Winstrate family on Route 111, one after the other."],
+    "ko": ["4 대 1", "111번도로의 연승가족 전원에게 연달아 승리"],
+    "zh-cn": ["以一敌四", "在111号道路接连击败连胜家族全员。"],
+    "zh-hant": ["以一敵四", "在111號道路接連擊敗連勝家族全員。"]
+  },
+  "30": {
+    "en": ["Bells and Schoolbags", "Beat every Trainer waiting on Routes 110, 116 and 117 and on the Seaside Cycling Road: 22 battles, without the Trick House."],
+    "ko": ["자전거 벨과 책가방", "110번도로, 116번도로, 117번도로와 시사이드 사이클링 로드에서 기다리는 모든 트레이너에게 승리: 배틀 22회. 미궁의 대저택은 포함되지 않습니다."],
+    "zh-cn": ["车铃与书包", "击败在110号、116号、117号道路和海边自行车道等候的所有训练家，共22场对战，不含戏法屋。"],
+    "zh-hant": ["車鈴與書包", "擊敗在110號、116號、117號道路和海邊自行車道等候的所有訓練家，共22場對戰，不含戲法屋。"]
+  },
+  "31": {
+    "en": ["Nobody Will Find You Here", "Learn from the expert on Route 111 how a Secret Base is made."],
+    "ko": ["여기라면 아무도 몰라", "111번도로의 비밀기지마스터에게 비밀기지 만드는 법 배우기"],
+    "zh-cn": ["谁也找不到你", "在111号道路向高手学会如何建造秘密基地。"],
+    "zh-hant": ["誰也找不到你", "在111號道路向高手學會如何建造秘密基地。"]
+  },
+  "32": {
+    "en": ["Live From the Roadside", "Beat Gabby and Ty, the TV reporters who stop Trainers on the road."],
+    "ko": ["길거리 생중계", "길에서 트레이너를 붙잡는 TV 인터뷰어 마리&다이에게 승리"],
+    "zh-cn": ["路边直播中", "击败在路上拦住训练家的电视台采访组玛莉和达伊。"],
+    "zh-hant": ["路邊直播中", "擊敗在路上攔住訓練家的電視台採訪組瑪莉和小戴。"]
+  },
+  "33": {
+    "en": ["Enough for a Flute", "Gather 250 grams of volcanic ash on Route 113, enough for your first glass flute."],
+    "ko": ["비드로 하나만큼", "113번도로에서 화산재 250그램 모으기. 첫 비드로를 만들 수 있는 양입니다."],
+    "zh-cn": ["够做一支哨子", "在113号道路收集250克火山灰，足够制作第一支玻璃哨。"],
+    "zh-hant": ["夠做一支哨子", "在113號道路收集250克火山灰，足夠製作第一支玻璃哨。"]
+  },
+  "34": {
+    "en": ["Ash on Your Shoes", "Reach the top of Mt. Chimney."],
+    "ko": ["신발에 쌓인 재", "굴뚝산 정상에 도착"],
+    "zh-cn": ["鞋上的火山灰", "到达烟囱山山顶。"],
+    "zh-hant": ["鞋上的火山灰", "到達煙囪山山頂。"]
+  },
+  "76": {
+    "en": ["Heat on the Summit", "Beat the leader of Team Aqua at the top of Mt. Chimney."],
+    "ko": ["정상의 열기", "굴뚝산 정상에서 아쿠아단리더에게 승리"],
+    "zh-cn": ["山顶热战", "在烟囱山山顶击败海洋队的老大。"],
+    "zh-hant": ["山頂熱戰", "在煙囪山山頂擊敗海洋隊的老大。"]
+  },
+  "10": {
+    "en": ["Fourth Badge", "Earn your fourth Gym Badge."],
+    "ko": ["네 번째 배지", "네 번째 체육관 배지 획득"],
+    "zh-cn": ["第四枚徽章", "获得第4枚道馆徽章。"],
+    "zh-hant": ["第四枚徽章", "獲得第4枚道館徽章。"]
+  },
+  "35": {
+    "en": ["Stone Pockets", "Pick up all 13 item balls in Granite Cave, in Rusturf Tunnel and on Route 116."],
+    "ko": ["주머니 속 돌멩이", "바위 동굴, 금잔터널, 116번도로에 있는 아이템볼 13개 모두 줍기"],
+    "zh-cn": ["石头口袋", "捡起石之洞窟、卡绿隧道和116号道路上的全部13个道具球。"],
+    "zh-hant": ["石頭口袋", "撿起石之洞窟、卡綠隧道和116號道路上的全部13個道具球。"]
+  },
+  "36": {
+    "en": ["A Few Million Years Later", "Bring a fossil back to life at the Devon Corporation in Rustboro City."],
+    "ko": ["수백만 년 뒤", "금탄도시의 데봉 코포레이션에서 화석을 포켓몬으로 부활시키기"],
+    "zh-cn": ["几百万年以后", "在卡那兹市的得文公司让化石复活。"],
+    "zh-hant": ["幾百萬年以後", "在卡那茲市的得文公司讓化石復活。"]
+  },
+  "37": {
+    "en": ["Hot Sand, Steep Path", "Beat every Trainer waiting on Routes 111 and 112, in the desert and on the Jagged Pass: 23 battles. The Winstrates and the TV reporters do not count."],
+    "ko": ["뜨거운 모래, 가파른 길", "111번도로, 112번도로, 사막, 울퉁불퉁 산길에서 기다리는 모든 트레이너에게 승리: 배틀 23회. 연승가족과 TV 인터뷰어는 포함되지 않습니다."],
+    "zh-cn": ["热沙与陡坡", "击败在111号、112号道路、沙漠和凹凸山道等候的所有训练家，共23场对战。连胜家族和电视台采访组不计入。"],
+    "zh-hant": ["熱沙與陡坡", "擊敗在111號、112號道路、沙漠和凹凸山道等候的所有訓練家，共23場對戰。連勝家族和電視台採訪組不計入。"]
+  },
+  "38": {
+    "en": ["Seven Closed Doors", "Beat all seven Trainers in the rooms of the Petalburg Gym before you face Norman."],
+    "ko": ["닫힌 문 일곱 개", "종길에게 도전하기 전에 등화체육관의 각 방에 있는 트레이너 7명 모두에게 승리"],
+    "zh-cn": ["七扇紧闭的门", "挑战千里之前，击败橙华道馆各房间里的全部7名训练家。"],
+    "zh-hant": ["七扇緊閉的門", "挑戰千里之前，擊敗橙華道館各房間裡的全部7名訓練家。"]
+  },
+  "11": {
+    "en": ["Fifth Badge", "Earn your fifth Gym Badge."],
+    "ko": ["다섯 번째 배지", "다섯 번째 체육관 배지 획득"],
+    "zh-cn": ["第五枚徽章", "获得第5枚道馆徽章。"],
+    "zh-hant": ["第五枚徽章", "獲得第5枚道館徽章。"]
+  },
+  "39": {
+    "en": ["Salt in Your Hair", "Beat 30 different Trainers on Routes 105 to 109. A pair counts as one."],
+    "ko": ["머리카락에 밴 소금기", "105~109번수로에서 서로 다른 트레이너 30명에게 승리. 2인조는 1명으로 셉니다."],
+    "zh-cn": ["发梢的海盐", "在105号至109号水道击败30名不同的训练家。双人组合算作1名。"],
+    "zh-hant": ["髮梢的海鹽", "在105號至109號水道擊敗30名不同的訓練家。雙人組合算作1名。"]
+  },
+  "77": {
+    "en": ["Back Where It Began", "Pick up all 10 item balls on Routes 102, 103 and 104 and in Petalburg Woods."],
+    "ko": ["모든 것이 시작된 곳", "102번도로, 103번도로, 104번도로와 등화숲에 있는 아이템볼 10개 모두 줍기"],
+    "zh-cn": ["回到起点", "捡起102号、103号、104号道路和橙华森林里的全部10个道具球。"],
+    "zh-hant": ["回到起點", "撿起102號、103號、104號道路和橙華森林裡的全部10個道具球。"]
+  },
+  "78": {
+    "en": ["Sand, Ash and Embers", "Pick up all 19 item balls on Routes 111, 112 and 113, on Mt. Chimney and the Jagged Pass and in the Fiery Path."],
+    "ko": ["모래와 재와 불씨", "111번도로, 112번도로, 113번도로, 굴뚝산, 울퉁불퉁 산길, 불꽃샛길에 있는 아이템볼 19개 모두 줍기"],
+    "zh-cn": ["沙、灰与余烬", "捡起111号、112号、113号道路、烟囱山、凹凸山道和烈焰小径里的全部19个道具球。"],
+    "zh-hant": ["沙、灰與餘燼", "撿起111號、112號、113號道路、煙囪山、凹凸山道和熱焰小徑裡的全部19個道具球。"]
+  },
+  "79": {
+    "en": ["One Button, Far Below", "Press the button on the computer at the very back of New Mauville."],
+    "ko": ["깊은 곳의 버튼 하나", "뉴보라 가장 안쪽에 있는 컴퓨터의 버튼 누르기"],
+    "zh-cn": ["地底深处的按钮", "按下新紫堇最深处电脑上的按钮。"],
+    "zh-hant": ["地底深處的按鈕", "按下新紫菫最深處電腦上的按鈕。"]
+  },
+  "40": {
+    "en": ["Cornered No More", "Help the Pokémon in danger on Southern Island and let it join you."],
+    "ko": ["이제 혼자가 아니야", "남쪽의 외딴섬에서 위험에 처한 포켓몬을 돕고 동료로 맞이하기"],
+    "zh-cn": ["不再走投无路", "在南方孤岛帮助陷入危险的宝可梦，并让它成为同伴。"],
+    "zh-hant": ["不再走投無路", "在南方孤島幫助陷入危險的寶可夢，並讓牠成為同伴。"]
+  },
+  "41": {
+    "en": ["Forecast: Clear", "Free the Weather Institute on Route 119 and receive a Castform."],
+    "ko": ["오늘의 날씨: 맑음", "119번도로의 날씨 연구소를 해방하고 캐스퐁 받기"],
+    "zh-cn": ["天气预报：晴", "解放119号道路的天气研究所，并得到飘浮泡泡。"],
+    "zh-hant": ["天氣預報：晴", "解放119號道路的天氣研究所，並得到飄浮泡泡。"]
+  },
+  "42": {
+    "en": ["Dizzy for a Kitten", "Trade a Spinda for a Skitty in Fortree City."],
+    "ko": ["어질어질, 그 끝에 아기고양이", "검방울시티에서 얼루기를 에나비와 교환"],
+    "zh-cn": ["为小猫晕头转向", "在茵郁市用晃晃斑换来向尾喵。"],
+    "zh-hant": ["為小貓暈頭轉向", "在茵鬱市用晃晃斑換來向尾喵。"]
+  },
+  "12": {
+    "en": ["Sixth Badge", "Earn your sixth Gym Badge."],
+    "ko": ["여섯 번째 배지", "여섯 번째 체육관 배지 획득"],
+    "zh-cn": ["第六枚徽章", "获得第6枚道馆徽章。"],
+    "zh-hant": ["第六枚徽章", "獲得第6枚道館徽章。"]
+  },
+  "43": {
+    "en": ["Not Just Thin Air", "Uncover the three invisible Kecleon on Routes 119 and 120 that the story does not lead you to."],
+    "ko": ["그냥 허공이 아니야", "119번도로와 120번도로에 숨은 보이지 않는 켈리몬 중, 스토리에서 만나지 않는 3마리의 모습을 드러내게 하기"],
+    "zh-cn": ["那可不是空气", "让119号和120号道路上3只隐形的变隐龙现身，剧情中会遇到的不计入。"],
+    "zh-hant": ["那可不是空氣", "讓119號和120號道路上3隻隱形的變隱龍現身，劇情中會遇到的不計入。"]
+  },
+  "44": {
+    "en": ["Every Kind of Rain", "Beat every Trainer waiting on Routes 118 and 119: 22 battles. Team Aqua and the TV reporters do not count."],
+    "ko": ["온갖 비를 맞으며", "118번도로, 119번도로에서 기다리는 모든 트레이너에게 승리: 배틀 22회. 아쿠아단과 TV 인터뷰어는 포함되지 않습니다."],
+    "zh-cn": ["各式各样的雨", "击败在118号和119号道路等候的所有训练家，共22场对战。海洋队和电视台采访组不计入。"],
+    "zh-hant": ["各式各樣的雨", "擊敗在118號和119號道路等候的所有訓練家，共22場對戰。海洋隊和電視台採訪組不計入。"]
+  },
+  "45": {
+    "en": ["Found in the Wet Grass", "Pick up all 16 item balls on Routes 119, 120 and 121."],
+    "ko": ["젖은 풀숲의 발견", "119번도로, 120번도로, 121번도로에 있는 아이템볼 16개 모두 줍기"],
+    "zh-cn": ["湿草丛里的收获", "捡起119号、120号和121号道路上的全部16个道具球。"],
+    "zh-hant": ["濕草叢裡的收穫", "撿起119號、120號和121號道路上的全部16個道具球。"]
+  },
+  "46": {
+    "en": ["Long Way to the Summit", "Beat every Trainer waiting on Routes 120, 121 and 123 and on Mt. Pyre: 39 battles. Team Aqua and the TV reporters do not count."],
+    "ko": ["정상까지 머나먼 길", "120번도로, 121번도로, 123번도로와 송화산에서 기다리는 모든 트레이너에게 승리: 배틀 39회. 아쿠아단과 TV 인터뷰어는 포함되지 않습니다."],
+    "zh-cn": ["漫漫登顶路", "击败在120号、121号、123号道路和送神山等候的所有训练家，共39场对战。海洋队和电视台采访组不计入。"],
+    "zh-hant": ["漫漫登頂路", "擊敗在120號、121號、123號道路和送火山等候的所有訓練家，共39場對戰。海洋隊和電視台採訪組不計入。"]
+  },
+  "80": {
+    "en": ["Incense and Old Paths", "Pick up all 12 item balls on Route 123 and on Mt. Pyre."],
+    "ko": ["향 내음과 옛길", "123번도로와 송화산에 있는 아이템볼 12개 모두 줍기"],
+    "zh-cn": ["线香与古道", "捡起123号道路和送神山里的全部12个道具球。"],
+    "zh-hant": ["線香與古道", "撿起123號道路和送火山裡的全部12個道具球。"]
+  },
+  "47": {
+    "en": ["Through Their Front Door", "Enter Team Aqua's hideout near Lilycove City."],
+    "ko": ["정문으로 당당하게", "해안시티 근처의 아쿠아단아지트에 들어가기"],
+    "zh-cn": ["从正门进去", "进入水静市附近的海洋队基地。"],
+    "zh-hant": ["從正門進去", "進入水靜市附近的海洋隊本部。"]
+  },
+  "48": {
+    "en": ["Patience in Three Sizes", "Get all three fishing rods: in Dewford Town, on Route 118 and in Mossdeep City."],
+    "ko": ["세 가지 크기의 인내심", "무로마을, 118번도로, 이끼시티에서 낚싯대 3종류 모두 받기"],
+    "zh-cn": ["三种尺寸的耐心", "集齐三种钓竿：分别在武斗镇、118号道路和绿岭市获得。"],
+    "zh-hant": ["三種尺寸的耐心", "集齊三種釣竿：分別在武鬥鎮、118號道路和綠嶺市獲得。"]
+  },
+  "13": {
+    "en": ["Seventh Badge", "Earn your seventh Gym Badge."],
+    "ko": ["일곱 번째 배지", "일곱 번째 체육관 배지 획득"],
+    "zh-cn": ["第七枚徽章", "获得第7枚道馆徽章。"],
+    "zh-hant": ["第七枚徽章", "獲得第7枚道館徽章。"]
+  },
+  "49": {
+    "en": ["From Garden to Reef", "Trade a Bellossom for a Corsola in Pacifidlog Town."],
+    "ko": ["꽃밭에서 산호초로", "황금마을에서 아르코를 코산호와 교환"],
+    "zh-cn": ["从花园到珊瑚礁", "在暮水镇用美丽花换来太阳珊瑚。"],
+    "zh-hant": ["從花園到珊瑚礁", "在暮水鎮用美麗花換來太陽珊瑚。"]
+  },
+  "81": {
+    "en": ["Down Where It Is Quiet", "Dive under the sea for the first time."],
+    "ko": ["고요한 바닷속으로", "처음으로 바닷속에 잠수"],
+    "zh-cn": ["寂静的海底", "第一次潜入海底。"],
+    "zh-hant": ["寂靜的海底", "第一次潛入海底。"]
+  },
+  "21": {
+    "en": ["Calm Water", "Win the story's battle against Primal Kyogre."],
+    "ko": ["잔잔해진 바다", "스토리에서 벌어지는 원시가이오가와의 배틀에서 승리"],
+    "zh-cn": ["风平浪静", "在剧情中战胜原始盖欧卡。"],
+    "zh-hant": ["風平浪靜", "在劇情中戰勝原始蓋歐卡。"]
+  },
+  "50": {
+    "en": ["Wind in Your Ears", "Soar over Hoenn for the first time."],
+    "ko": ["귓가를 스치는 바람", "처음으로 창공날기로 호연지방의 하늘 날기"],
+    "zh-cn": ["耳边的风", "第一次在丰缘的高空翱翔。"],
+    "zh-hant": ["耳邊的風", "第一次在豐緣的天空翱翔。"]
+  },
+  "14": {
+    "en": ["Eighth Badge", "Earn your eighth Gym Badge."],
+    "ko": ["여덟 번째 배지", "여덟 번째 체육관 배지 획득"],
+    "zh-cn": ["第八枚徽章", "获得第8枚道馆徽章。"],
+    "zh-hant": ["第八枚徽章", "獲得第8枚道館徽章。"]
+  },
+  "17": {
+    "en": ["Steady Hand", "Catch your 50th Pokémon."],
+    "ko": ["능숙한 손놀림", "50번째 포켓몬 잡기"],
+    "zh-cn": ["手到擒来", "捕捉到第50只宝可梦。"],
+    "zh-hant": ["手到擒來", "捕捉到第50隻寶可夢。"]
+  },
+  "18": {
+    "en": ["Well Off", "Reach 100,000 Poké Dollars."],
+    "ko": ["두둑한 지갑", "소지금 100,000원 달성"],
+    "zh-cn": ["手头宽裕", "持有金额达到100,000元。"],
+    "zh-hant": ["手頭寬裕", "持有金額達到100,000元。"]
+  },
+  "51": {
+    "en": ["Kept Warm by the Springs", "Get both Eggs from the old woman at the hot springs in Lavaridge Town. She has the second one only late in the story."],
+    "ko": ["온천의 온기를 품고", "용암마을 온천에 있는 할머니에게 알 2개 모두 받기. 두 번째 알은 스토리 후반에야 받을 수 있습니다."],
+    "zh-cn": ["温泉边的温暖", "从釜炎镇温泉的老婆婆那里得到两颗蛋。第二颗要到剧情后期才能拿到。"],
+    "zh-hant": ["溫泉邊的溫暖", "從釜炎鎮溫泉的老婆婆那裡得到兩顆蛋。第二顆要到劇情後期才能拿到。"]
+  },
+  "52": {
+    "en": ["Gone Tomorrow", "Soar to a Mirage spot and pick up the item ball that lies there."],
+    "ko": ["내일이면 사라질 곳", "창공날기로 환상의 장소에 가서 그곳에 놓인 아이템볼 줍기"],
+    "zh-cn": ["明天就消失", "翱翔前往梦幻般的地方，并捡起那里的道具球。"],
+    "zh-hant": ["明天就消失", "翱翔前往夢幻般的地方，並撿起那裡的道具球。"]
+  },
+  "53": {
+    "en": ["Ten Sparks", "Pick up ten of the Mega Stones that lie sparkling all over Hoenn."],
+    "ko": ["열 개의 반짝임", "호연지방 곳곳에서 반짝이는 메가스톤 중 10개 줍기"],
+    "zh-cn": ["十点闪光", "捡起10块散落在丰缘各地、闪闪发光的超级石。"],
+    "zh-hant": ["十點閃光", "撿起10顆散落在豐緣各地、閃閃發光的超級石。"]
+  },
+  "54": {
+    "en": ["Sixteen on the Seabed", "Find all 16 Plates hidden on the sea floor."],
+    "ko": ["해저의 열여섯 장", "바다 밑바닥에 숨겨진 플레이트 16장 모두 찾기"],
+    "zh-cn": ["海底的十六块", "找到藏在海底的全部16块石板。"],
+    "zh-hant": ["海底的十六塊", "找到藏在海底的全部16塊石板。"]
+  },
+  "55": {
+    "en": ["Salvage Rights", "Pick up all 21 item balls in Sea Mauville."],
+    "ko": ["인양한 사람이 임자", "씨보라에 있는 아이템볼 21개 모두 줍기"],
+    "zh-cn": ["打捞权", "捡起海紫堇里的全部21个道具球。"],
+    "zh-hant": ["打撈權", "撿起海紫菫裡的全部21個道具球。"]
+  },
+  "56": {
+    "en": ["It Was Behind You", "Catch the Spiritomb hidden in Sea Mauville."],
+    "ko": ["바로 네 뒤에", "씨보라에 숨은 화강돌 잡기"],
+    "zh-cn": ["它就在你身后", "捕捉藏在海紫堇里的花岩怪。"],
+    "zh-hant": ["牠就在你身後", "捕捉藏在海紫菫裡的花岩怪。"]
+  },
+  "57": {
+    "en": ["The Bell in the Wreck", "Catch Lugia in Sea Mauville."],
+    "ko": ["난파선의 방울", "씨보라에서 루기아 잡기"],
+    "zh-cn": ["沉船中的铃声", "在海紫堇捕捉洛奇亚。"],
+    "zh-hant": ["沉船中的鈴聲", "在海紫菫捕捉洛奇亞。"]
+  },
+  "58": {
+    "en": ["Six Dots at a Time", "Solve the last riddle of the Sealed Chamber and open the three ruins."],
+    "ko": ["한 칸에 여섯 점", "고시의 석실에 남은 마지막 수수께끼를 풀고 유적 세 곳 열기"],
+    "zh-cn": ["一次六个点", "解开布告石室的最后一道谜题，打开三处遗迹。"],
+    "zh-hant": ["一次六個點", "解開佈告石室的最後一道謎題，打開三處遺跡。"]
+  },
+  "59": {
+    "en": ["Three Silent Giants", "Catch Regirock, Regice and Registeel."],
+    "ko": ["말 없는 세 거인", "레지락, 레지아이스, 레지스틸 모두 잡기"],
+    "zh-cn": ["三尊沉默的巨人", "捕捉雷吉洛克、雷吉艾斯和雷吉斯奇鲁。"],
+    "zh-hant": ["三尊沉默的巨人", "捕捉雷吉洛克、雷吉艾斯和雷吉斯奇魯。"]
+  },
+  "60": {
+    "en": ["Crowded Horizon", "Beat 50 different Trainers on Routes 124 to 134. Those under water count too, and a pair counts as one."],
+    "ko": ["북적이는 수평선", "124~134번수로에서 서로 다른 트레이너 50명에게 승리. 물속의 트레이너도 포함되며, 2인조는 1명으로 셉니다."],
+    "zh-cn": ["拥挤的海平线", "在124号至134号水道击败50名不同的训练家。海底的也算，双人组合算作1名。"],
+    "zh-hant": ["擁擠的海平線", "在124號至134號水道擊敗50名不同的訓練家。海底的也算，雙人組合算作1名。"]
+  },
+  "61": {
+    "en": ["Under the Falling Ash", "Beat every Trainer waiting on Routes 113, 114 and 115 and in Meteor Falls: 24 battles."],
+    "ko": ["쏟아지는 재 아래", "113번도로, 114번도로, 115번도로와 유성의 폭포에서 기다리는 모든 트레이너에게 승리: 배틀 24회"],
+    "zh-cn": ["落灰之下", "击败在113号、114号、115号道路和流星瀑布等候的所有训练家，共24场对战。"],
+    "zh-hant": ["落灰之下", "擊敗在113號、114號、115號道路和流星瀑布等候的所有訓練家，共24場對戰。"]
+  },
+  "82": {
+    "en": ["High Ground, Deep Caves", "Pick up all 12 item balls on Routes 114 and 115 and in Meteor Falls. The last ones need Waterfall."],
+    "ko": ["높은 땅, 깊은 동굴", "114번도로, 115번도로와 유성의 폭포에 있는 아이템볼 12개 모두 줍기. 마지막 몇 개에는 폭포오르기가 필요합니다."],
+    "zh-cn": ["高地与深洞", "捡起114号、115号道路和流星瀑布里的全部12个道具球。最后几个需要用攀瀑才能拿到。"],
+    "zh-hant": ["高地與深洞", "撿起114號、115號道路和流星瀑布裡的全部12個道具球。最後幾個需要用攀瀑才能拿到。"]
+  },
+  "62": {
+    "en": ["Nobody Waves You Through", "Beat every Trainer waiting on Victory Road: 10 battles. The one at the exit does not count."],
+    "ko": ["그냥은 못 지나간다", "챔피언로드에서 기다리는 모든 트레이너에게 승리: 배틀 10회. 출구의 트레이너는 포함되지 않습니다."],
+    "zh-cn": ["没人会放你过去", "击败在冠军之路等候的所有训练家，共10场对战。出口处的那一位不计入。"],
+    "zh-hant": ["沒人會放你過去", "擊敗在冠軍之路等候的所有訓練家，共10場對戰。出口處的那一位不計入。"]
+  },
+  "83": {
+    "en": ["Last One Before the League", "Beat the Trainer who waits for you at the exit of Victory Road."],
+    "ko": ["리그 앞 마지막 상대", "챔피언로드 출구에서 기다리는 트레이너에게 승리"],
+    "zh-cn": ["联盟前的最后一人", "击败在冠军之路出口等着你的训练家。"],
+    "zh-hant": ["聯盟前的最後一人", "擊敗在冠軍之路出口等著你的訓練家。"]
+  },
+  "63": {
+    "en": ["One Last Staircase", "Reach the Pokémon League."],
+    "ko": ["마지막 계단", "포켓몬리그에 도착"],
+    "zh-cn": ["最后一段台阶", "到达宝可梦联盟。"],
+    "zh-hant": ["最後一段階梯", "到達寶可夢聯盟。"]
+  },
+  "84": {
+    "en": ["Four Rooms, Four Battles", "Beat all of the Elite Four in one challenge."],
+    "ko": ["네 개의 방, 네 번의 승부", "한 번의 도전으로 사천왕 전원에게 승리"],
+    "zh-cn": ["四个房间，四场对战", "在一次挑战中击败四天王全员。"],
+    "zh-hant": ["四個房間，四場對戰", "在一次挑戰中擊敗四天王全員。"]
+  },
+  "22": {
+    "en": ["For the Record", "Enter the Hall of Fame."],
+    "ko": ["길이 남을 기록", "전당등록 달성"],
+    "zh-cn": ["载入史册", "登入名人堂。"],
+    "zh-hant": ["載入史冊", "登入名人堂。"]
+  },
+  "64": {
+    "en": ["One More Partner", "After entering the Hall of Fame, choose a second partner Pokémon from Professor Birch."],
+    "ko": ["또 하나의 파트너", "전당등록 후 털보박사에게서 두 번째 파트너 포켓몬 고르기"],
+    "zh-cn": ["再添一位伙伴", "登入名人堂后，从小田卷博士那里选择第二只伙伴宝可梦。"],
+    "zh-hant": ["再添一位夥伴", "登入名人堂後，從小田卷博士那裡選擇第二隻夥伴寶可夢。"]
+  },
+  "20": {
+    "en": ["Nothing Left to Hide", "Solve all the puzzles of the Trick House."],
+    "ko": ["더는 숨길 게 없다", "미궁의 대저택에 있는 수수께끼 모두 풀기"],
+    "zh-cn": ["再无秘密", "解开戏法屋的所有谜题。"],
+    "zh-hant": ["再無秘密", "解開戲法屋的所有謎題。"]
+  },
+  "65": {
+    "en": ["Standing Room Only", "Win a Contest Spectacular at Master Rank."],
+    "ko": ["입석까지 매진", "콘테스트 라이브 마스터랭크에서 우승"],
+    "zh-cn": ["座无虚席", "在大师级的华丽现场大赛中获胜。"],
+    "zh-hant": ["座無虛席", "在大師級的華麗現場大賽中獲勝。"]
+  },
+  "66": {
+    "en": ["Brighter Than the Idol", "Beat Lisia in a contest, after winning at Master Rank in all five kinds."],
+    "ko": ["아이돌보다 눈부시게", "다섯 부문 모두 마스터랭크에서 우승한 뒤 콘테스트에서 루티아에게 승리"],
+    "zh-cn": ["比偶像更耀眼", "在全部五种大师级华丽现场大赛中获胜后，在大赛中击败琉琪亚。"],
+    "zh-hant": ["比偶像更耀眼", "在全部五種大師級華麗現場大賽中獲勝後，在大賽中擊敗琉琪亞。"]
+  },
+  "67": {
+    "en": ["Full Marks on the Test", "After the Hall of Fame, reach Master Rank in a Battle Test at the Battle Institute in Mauville City."],
+    "ko": ["시험 만점", "전당등록 후 보라시티 트라이얼하우스의 배틀검정에서 마스터랭크 달성"],
+    "zh-cn": ["满分答卷", "登入名人堂后，在紫堇市试炼屋的对战测试中达到大师级。"],
+    "zh-hant": ["滿分答卷", "登入名人堂後，在紫堇市試煉屋的對戰測試中達到大師級。"]
+  },
+  "68": {
+    "en": ["Stairs Into the Clouds", "Reach the Sky Pillar."],
+    "ko": ["구름 속으로 난 계단", "하늘기둥에 도착"],
+    "zh-cn": ["通往云端的阶梯", "到达天空之柱。"],
+    "zh-hant": ["通往雲端的階梯", "到達天空之柱。"]
+  },
+  "69": {
+    "en": ["Older Than the Tower", "Catch the legendary Pokémon at the top of the Sky Pillar."],
+    "ko": ["탑보다 오래된 존재", "하늘기둥 꼭대기에서 전설의 포켓몬 잡기"],
+    "zh-cn": ["比高塔更古老", "在天空之柱顶端捕捉传说的宝可梦。"],
+    "zh-hant": ["比高塔更古老", "在天空之柱頂端捕捉傳說的寶可夢。"]
+  },
+  "23": {
+    "en": ["Visitor From Above", "Catch what the meteoroid brought, when you first face it or later at the top of the Sky Pillar."],
+    "ko": ["하늘에서 온 손님", "운석과 함께 온 존재 잡기. 처음 맞섰을 때 잡아도, 나중에 하늘기둥 꼭대기에서 잡아도 됩니다."],
+    "zh-cn": ["天外来客", "捕捉陨石带来的宝可梦。初次对峙时，或之后在天空之柱顶端捕捉都可以。"],
+    "zh-hant": ["天外來客", "捕捉隕石帶來的寶可夢。初次對峙時，或之後在天空之柱頂端捕捉都可以。"]
+  },
+  "70": {
+    "en": ["Tomorrow Arrives on Time", "Finish the Delta Episode."],
+    "ko": ["내일은 제시간에 온다", "에피소드 델타 완료"],
+    "zh-cn": ["明天如约而至", "完成EpisodeΔ。"],
+    "zh-hant": ["明天如約而至", "完成EpisodeΔ。"]
+  },
+  "71": {
+    "en": ["One Type Only", "Beat all five Trainers at the Battle Resort who use a single type of Pokémon, on the same day."],
+    "ko": ["오직 한 타입", "배틀리조트에서 한 가지 타입의 포켓몬만 쓰는 트레이너 5명 모두에게 같은 날에 승리"],
+    "zh-cn": ["专精一种属性", "在同一天内，击败对战度假地中只使用单一属性宝可梦的全部5名训练家。"],
+    "zh-hant": ["專精一種屬性", "在同一天內，擊敗對戰名勝區中只使用單一屬性寶可夢的全部5名訓練家。"]
+  },
+  "72": {
+    "en": ["Compliments to the Kitchen", "Beat the Fare Prince in the Food Court of Mauville City."],
+    "ko": ["주방장에게 찬사를", "보라시티의 푸드코트 보라키친에서 푸드코트킹에게 승리"],
+    "zh-cn": ["向厨房致意", "在紫堇市的美食广场击败食阁王。"],
+    "zh-hant": ["向廚房致意", "在紫堇市的美食廣場擊敗食閣王。"]
+  },
+  "73": {
+    "en": ["He Never Learns", "Win at the Pokémon League once more and choose the last extra partner from Professor Birch."],
+    "ko": ["박사님은 못 말려", "포켓몬리그에서 한 번 더 우승하고 털보박사에게서 마지막 추가 파트너 고르기"],
+    "zh-cn": ["博士还是学不乖", "再次在宝可梦联盟获胜，并从小田卷博士那里选择最后一只额外的伙伴宝可梦。"],
+    "zh-hant": ["博士還是學不乖", "再次在寶可夢聯盟獲勝，並從小田卷博士那裡選擇最後一隻額外的夥伴寶可夢。"]
+  },
+  "74": {
+    "en": ["Every Last Spark", "Pick up all 26 Mega Stones that lie sparkling around Hoenn."],
+    "ko": ["마지막 반짝임까지", "호연지방 곳곳에서 반짝이는 메가스톤 26개 모두 줍기"],
+    "zh-cn": ["一点闪光也不漏", "捡起散落在丰缘各地、闪闪发光的全部26块超级石。"],
+    "zh-hant": ["一點閃光也不漏", "撿起散落在豐緣各地、閃閃發光的全部26顆超級石。"]
+  },
+  "75": {
+    "en": ["Ten Tall Tales", "Catch ten different legendary Pokémon. The one in the Delta Episode counts too, the ones from Southern Island do not."],
+    "ko": ["열 편의 전설", "서로 다른 전설의 포켓몬 10마리 잡기. 에피소드 델타의 포켓몬은 포함되지만, 남쪽의 외딴섬의 포켓몬은 포함되지 않습니다."],
+    "zh-cn": ["十段传说", "捕捉10只不同的传说的宝可梦。EpisodeΔ中的那只也算，南方孤岛的不计入。"],
+    "zh-hant": ["十段傳說", "捕捉10隻不同的傳說的寶可夢。EpisodeΔ中的那隻也算，南方孤島的不計入。"]
+  }
+}

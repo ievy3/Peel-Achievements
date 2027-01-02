@@ -38,20 +38,38 @@ its own file.
 
 ## Achievement fields
 
-All five are required.
+The first five are required.
 
 | Field | Meaning |
 | --- | --- |
 | `id` | Whole number of 1 or more, unique within the set. |
-| `title` | Up to 64 characters. |
-| `description` | What the player has to do, up to 255 characters. |
+| `title` | Up to 64 characters, and 127 bytes of UTF-8. |
+| `description` | What the player has to do, up to 255 characters, and 255 bytes of UTF-8. |
 | `points` | 0 to 100. |
 | `trigger` | The condition that unlocks it. See below. |
+| `past` | The condition for a save that is past it already. See [below](#saves-that-are-further-along). |
+| `missable` | `true` if the game stops offering it at some point. The player sees a mark while it is locked. |
+| `translations` | The same two texts in other languages. See below. |
 
 **An ID is permanent.** Players' unlocks are stored by ID, so never reuse the ID of a deleted
 achievement for a different one, and keep the ID when you only reword or fix an achievement.
 
 No other fields are allowed.
+
+### Translations
+
+`title` and `description` are in English. `translations` has both again for each language, under
+the names Peel gives its menu languages: `ko`, `zh-cn` (simplified) and `zh-hant` (traditional).
+
+```json
+"translations": {
+  "ko": { "title": "첫걸음", "description": "튜토리얼 마치기" }
+}
+```
+
+The limits are the same. A Korean or Chinese character takes three bytes, so a description has
+room for about 85 of them. An app shows the English text where a language is missing, and an
+app that is older than these two fields does so for the whole set.
 
 ## Triggers
 
@@ -77,6 +95,25 @@ Memory that is not mapped reads as zero.
 An achievement cannot unlock on the first frame it is checked: its trigger has to be false at
 least once first. This keeps a set from unlocking everything when it is loaded into a game
 that is already past those points.
+
+### Saves that are further along
+
+`trigger` is for the moment at which something happens, and the player is told. A player who was
+past that moment before the set was there would never get it. For them an achievement can have a
+second condition, `past`, in the same syntax. It says what is true from then on:
+
+```json
+"trigger": "d0xH08012340=0_0xH08012340=1",
+"past": "0xX08012300!=0.120._0xH08012340=1"
+```
+
+Here a save has been loaded for 120 frames (it has a number that is never 0), and the byte is 1. When
+`past` holds, the achievement counts as unlocked, the player is not told, and no time is kept. If
+both hold on the same frame it is an ordinary unlock.
+
+Use it only for something that stays in the save, and check that it does not hold in a new game:
+everything that a game starts with would be credited after two seconds. Without `past` only the
+trigger counts. An app that is older than this field ignores it.
 
 ## Checking a set
 
@@ -130,4 +167,7 @@ The app stores what a player unlocked next to its other per-game data, not in th
 }
 ```
 
-Keys are achievement IDs and values are unlock times in seconds since 1970 (UTC).
+Keys are achievement IDs and values are unlock times in seconds since 1970 (UTC), or 0 for one that
+was credited through `past`. After the player has reset the progress there is also
+`"credit_past": false`: then `past` is not looked at any more, because everything would be back at
+once. The file of before is kept beside it, with `.before-reset` at the end of its name.

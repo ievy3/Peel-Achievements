@@ -1,0 +1,12 @@
+; What the shared library offers on Windows: everything in engine/include/peel/achievements_c.h.
+EXPORTS
+  peel_ach_language
+  peel_ach_open
+  peel_ach_frame
+  peel_ach_next_unlock
+  peel_ach_count
+  peel_ach_item
+  peel_ach_reset
+  peel_ach_reset_progress
+  peel_ach_close
+  peel_ach_last_error

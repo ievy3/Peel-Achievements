@@ -18,7 +18,8 @@ HOSTILE = {
     "authors": ["a<b>", "c\"d"],
     "achievements": [
         {"id": 1, "title": "<img src=x onerror=alert(1)>", "description": "</p></li><script>alert(2)</script>",
-         "points": 5, "trigger": "0xH08012340<5_0xX08012344>=100"},
+         "points": 5, "trigger": "0xH08012340<5_0xX08012344>=100", "missable": True,
+         "translations": {"ko": {"title": "<script>alert(4)</script>", "description": "</span><img src=x onerror=alert(5)>"}}},
     ],
 }
 

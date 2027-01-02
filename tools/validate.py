@@ -27,7 +27,12 @@ TRIGGER_RE = re.compile(r"^[0-9A-Za-z_:=<>!+\-*/&^%~.,$\[\](){} ]+$")
 
 SET_KEYS = {"format", "title_id", "title", "revision", "authors", "achievements"}
 SET_REQUIRED = {"format", "title_id", "title", "achievements"}
-ACHIEVEMENT_KEYS = {"id", "title", "description", "points", "trigger"}
+ACHIEVEMENT_REQUIRED = {"id", "title", "description", "points", "trigger"}
+ACHIEVEMENT_KEYS = ACHIEVEMENT_REQUIRED | {"missable", "past", "translations"}
+LANGUAGES = {"ko", "zh-cn", "zh-hant"}      # what Peel's menus speak besides English
+# An app has room for this many bytes of UTF-8, and a Korean or Chinese character takes three.
+MAX_TITLE_BYTES = 127
+MAX_DESCRIPTION_BYTES = 255
 
 
 def is_int(value):
@@ -54,8 +59,10 @@ def text_problem(value, limit):
     return None if visible else "has nothing visible in it"
 
 
-def check_text(problems, where, name, value, limit):
+def check_text(problems, where, name, value, limit, most_bytes=None):
     problem = text_problem(value, limit)
+    if not problem and most_bytes and len(value.encode("utf-8")) > most_bytes:
+        problem = f"is longer than {most_bytes} bytes in UTF-8"
     if problem:
         problems.append(f"{where}: \"{name}\" {problem}")
 
@@ -76,7 +83,7 @@ def check_set(path):
     for key in sorted(data.keys() - SET_KEYS):
         problems.append(f"unknown key \"{key}\"")
 
-    if "format" in data and data["format"] != FORMAT_VERSION:
+    if "format" in data and (not is_int(data["format"]) or data["format"] != FORMAT_VERSION):
         problems.append(f"\"format\" must be {FORMAT_VERSION}")
 
     title_id = data.get("title_id")
@@ -121,7 +128,7 @@ def check_achievements(achievements):
             problems.append(f"{where}: must be an object")
             continue
 
-        for key in sorted(ACHIEVEMENT_KEYS - achievement.keys()):
+        for key in sorted(ACHIEVEMENT_REQUIRED - achievement.keys()):
             problems.append(f"{where}: missing \"{key}\"")
         for key in sorted(achievement.keys() - ACHIEVEMENT_KEYS):
             problems.append(f"{where}: unknown key \"{key}\"")
@@ -136,24 +143,48 @@ def check_achievements(achievements):
                 seen_ids.add(identifier)
 
         if "title" in achievement:
-            check_text(problems, where, "title", achievement["title"], MAX_TITLE)
+            check_text(problems, where, "title", achievement["title"], MAX_TITLE, MAX_TITLE_BYTES)
         if "description" in achievement:
             check_text(
-                problems, where, "description", achievement["description"], MAX_DESCRIPTION
+                problems, where, "description", achievement["description"], MAX_DESCRIPTION,
+                MAX_DESCRIPTION_BYTES
             )
+        if "missable" in achievement and not isinstance(achievement["missable"], bool):
+            problems.append(f"{where}: \"missable\" must be true or false")
+        if "translations" in achievement:
+            problems.extend(check_translations(where, achievement["translations"]))
 
         if "points" in achievement:
             points = achievement["points"]
             if not is_int(points) or not 0 <= points <= MAX_POINTS:
                 problems.append(f"{where}: \"points\" must be between 0 and {MAX_POINTS}")
 
-        if "trigger" in achievement:
-            trigger = achievement["trigger"]
+        for key in ("trigger", "past"):
+            if key not in achievement:
+                continue
+            trigger = achievement[key]
             if not isinstance(trigger, str) or not trigger:
-                problems.append(f"{where}: \"trigger\" must be a non-empty string")
+                problems.append(f"{where}: \"{key}\" must be a non-empty string")
             elif not TRIGGER_RE.fullmatch(trigger):
-                problems.append(f"{where}: \"trigger\" contains characters a trigger cannot have")
+                problems.append(f"{where}: \"{key}\" contains characters a trigger cannot have")
 
+    return problems
+
+
+def check_translations(where, translations):
+    if not isinstance(translations, dict) or not translations:
+        return [f"{where}: \"translations\" must be an object with at least one language"]
+    problems = []
+    for language, texts in translations.items():
+        place = f"{where}, {language}"
+        if language not in LANGUAGES:
+            problems.append(f"{place}: the language must be one of {', '.join(sorted(LANGUAGES))}")
+        elif not isinstance(texts, dict) or texts.keys() != {"title", "description"}:
+            problems.append(f"{place}: must have a \"title\" and a \"description\" and nothing else")
+        else:
+            check_text(problems, place, "title", texts["title"], MAX_TITLE, MAX_TITLE_BYTES)
+            check_text(problems, place, "description", texts["description"], MAX_DESCRIPTION,
+                       MAX_DESCRIPTION_BYTES)
     return problems
 
 
@@ -170,6 +201,9 @@ def collect(arguments):
 
 
 def main(arguments):
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(errors="replace")  # a set may hold what the console can not show
     files = collect(arguments)
     failed = 0
     for path in files:
