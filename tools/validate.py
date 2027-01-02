@@ -28,7 +28,7 @@ TRIGGER_RE = re.compile(r"^[0-9A-Za-z_:=<>!+\-*/&^%~.,$\[\](){} ]+$")
 SET_KEYS = {"format", "title_id", "title", "revision", "authors", "achievements"}
 SET_REQUIRED = {"format", "title_id", "title", "achievements"}
 ACHIEVEMENT_REQUIRED = {"id", "title", "description", "points", "trigger"}
-ACHIEVEMENT_KEYS = ACHIEVEMENT_REQUIRED | {"missable", "translations"}
+ACHIEVEMENT_KEYS = ACHIEVEMENT_REQUIRED | {"missable", "past", "translations"}
 LANGUAGES = {"ko", "zh-cn", "zh-hant"}      # what Peel's menus speak besides English
 # An app has room for this many bytes of UTF-8, and a Korean or Chinese character takes three.
 MAX_TITLE_BYTES = 127
@@ -159,12 +159,14 @@ def check_achievements(achievements):
             if not is_int(points) or not 0 <= points <= MAX_POINTS:
                 problems.append(f"{where}: \"points\" must be between 0 and {MAX_POINTS}")
 
-        if "trigger" in achievement:
-            trigger = achievement["trigger"]
+        for key in ("trigger", "past"):
+            if key not in achievement:
+                continue
+            trigger = achievement[key]
             if not isinstance(trigger, str) or not trigger:
-                problems.append(f"{where}: \"trigger\" must be a non-empty string")
+                problems.append(f"{where}: \"{key}\" must be a non-empty string")
             elif not TRIGGER_RE.fullmatch(trigger):
-                problems.append(f"{where}: \"trigger\" contains characters a trigger cannot have")
+                problems.append(f"{where}: \"{key}\" contains characters a trigger cannot have")
 
     return problems
 

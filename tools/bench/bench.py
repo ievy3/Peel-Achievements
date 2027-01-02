@@ -178,7 +178,8 @@ def judge_until_stopped(judge, seconds):
                     status = judge.memory.status
                     say(status)
                 for number in ids:
-                    say(f"unlocked {number}: {items[number]['title']} ({items[number]['points']} points)")
+                    how = "the save is past" if number in judge.engine.from_save else "unlocked"
+                    say(f"{how} {number}: {items[number]['title']} ({items[number]['points']} points)")
                 now = time.perf_counter()
                 if judge.memory.ready:
                     slowest = max(slowest, now - begun)

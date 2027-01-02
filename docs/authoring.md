@@ -50,6 +50,9 @@ Prefer conditions that describe an event over ones that describe a state:
 - `0xH08012340=1` unlocks whenever the flag *is* 1, including when the player loads a save
   made after that point.
 
+A player who is past that point already gets nothing from the first form. The second one, with a
+guard, can go in the field `past` beside it: see [the format](format.md#saves-that-are-further-along).
+
 Guard against values that are briefly wrong while the game loads, for example by also
 requiring an "in game" flag.
 

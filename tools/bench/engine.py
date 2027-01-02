@@ -27,7 +27,8 @@ READ = ctypes.CFUNCTYPE(ctypes.c_int, ctypes.c_uint32, ctypes.c_void_p, ctypes.c
 class Unlock(ctypes.Structure):
     _fields_ = [("size", ctypes.c_uint32), ("id", ctypes.c_uint32), ("points", ctypes.c_uint32),
                 ("unlocked_count", ctypes.c_uint32), ("total_count", ctypes.c_uint32),
-                ("title", ctypes.c_char * 128), ("description", ctypes.c_char * 256)]
+                ("title", ctypes.c_char * 128), ("description", ctypes.c_char * 256),
+                ("from_save", ctypes.c_uint32)]
 
 
 class Item(ctypes.Structure):
@@ -59,6 +60,7 @@ def load_library(path=None):
             ("count", ctypes.c_uint32),
             ("item", ctypes.c_int, ctypes.c_uint32, ctypes.POINTER(Item)),
             ("reset", None),
+            ("reset_progress", ctypes.c_int),
             ("close", None),
             ("last_error", ctypes.c_char_p)):
         function = getattr(library, f"peel_ach_{name}")
@@ -104,6 +106,7 @@ class Engine:
         self.library = load_library(library)
         self.read = read
         self.error = None
+        self.from_save = set()
         self.callback = READ(self.copy_memory)  # kept here because the library goes on using it
         if Engine.opened:
             Engine.opened.close()
@@ -143,12 +146,15 @@ class Engine:
             raise error
 
     def unlocks(self):
-        """The ids that unlocked since the last call, in the order they did."""
+        """The ids that unlocked since the last call, in the order they did. Those that a save was
+        past already are in `from_save` as well."""
         self.check()
         unlock = Unlock(size=ctypes.sizeof(Unlock))
         ids = []
         while self.library.peel_ach_next_unlock(ctypes.byref(unlock)):
             ids.append(unlock.id)
+            if unlock.from_save:
+                self.from_save.add(unlock.id)
         return ids
 
     def items(self):
@@ -169,6 +175,13 @@ class Engine:
         """As after a savestate was loaded: counts start over, unlocks are kept."""
         self.check()
         self.library.peel_ach_reset()
+
+    def reset_progress(self):
+        """Forgets every unlock, and from then on credits nothing that a save is past already."""
+        self.check()
+        if not self.library.peel_ach_reset_progress():
+            raise OSError("the progress could not be reset")
+        self.from_save.clear()
 
     def close(self):
         if Engine.opened is self:

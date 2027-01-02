@@ -7,6 +7,7 @@
 #include <map>
 #include <sstream>
 #include <string>
+#include <utility>
 #include <vector>
 
 #include "peel/achievements.h"
@@ -291,6 +292,98 @@ void TestLanguages() {
     CHECK(!engine.achievements()[1].missable);
 }
 
+/// `past` credits what a save is past already, without passing it off as news.
+void TestPast() {
+    const std::string set =
+        R"({"format":1,"title_id":"0004000000FFFF01","title":"T","achievements":[)"
+        R"({"id":1,"title":"A","description":"D","points":1,"trigger":"d0xH10=0_0xH10=1","past":"0xH01=1.3._0xH10=1"},)"
+        R"({"id":2,"title":"B","description":"D","points":1,"trigger":"d0xH11=0_0xH11=1","past":"0xH01=1.3._0xH11=1"},)"
+        R"({"id":3,"title":"C","description":"D","points":1,"trigger":"d0xH12=0_0xH12=1"}]})";
+    CHECK(peel::achievements::ValidateSet(set).empty());
+
+    FakeMemory memory;
+    const auto peek = [&memory](std::uint32_t address, std::uint32_t num_bytes) {
+        return memory.Peek(address, num_bytes);
+    };
+    std::vector<std::pair<std::uint32_t, bool>> told; // ID, and whether it is news
+    Engine engine;
+    const auto frames = [&](int count) {
+        told.clear();
+        while (count-- > 0) {
+            engine.DoFrame(peek);
+        }
+        return told;
+    };
+    using Told = std::vector<std::pair<std::uint32_t, bool>>;
+    const auto listen = [&told](const Achievement& achievement) {
+        told.emplace_back(achievement.id, achievement.unlock_time != 0);
+    };
+    engine.SetUnlockCallback(listen);
+    CHECK(engine.LoadSet(set));
+    for (const std::uint32_t address : {0x01U, 0x10U, 0x12U}) {
+        memory.Write8(address, 1);
+    }
+    CHECK(frames(2).empty());
+    CHECK((frames(5) == Told{{1, false}})); // 3 has no `past`
+    CHECK(ById(engine, 1).unlocked && ById(engine, 1).unlock_time == 0);
+    // On this frame both conditions of 2 are met. It is news, and comes once.
+    memory.Write8(0x11, 1);
+    CHECK((frames(3) == Told{{2, true}}));
+
+    // That 1 was only credited is still known later.
+    const std::string saved = engine.SaveProgress();
+    CHECK(saved.find("credit_past") == std::string::npos);
+    Engine later;
+    CHECK(later.LoadSet(set) && later.LoadProgress(saved));
+    CHECK(ById(later, 1).unlocked && ById(later, 1).unlock_time == 0 && ById(later, 2).unlock_time > 0);
+
+    // A reset forgets all of it, credits nothing again, and events still count.
+    engine.ResetProgress();
+    CHECK(engine.SaveProgress() == engine.EmptyProgress());
+    CHECK(engine.UnlockedPoints() == 0);
+    CHECK(frames(10).empty());
+    memory.Write8(0x10, 0);
+    CHECK(frames(2).empty());
+    memory.Write8(0x10, 1);
+    CHECK((frames(3) == Told{{1, true}}));
+    // The next session keeps to that.
+    const std::string after = engine.SaveProgress();
+    CHECK(engine.LoadSet(set) && engine.LoadProgress(after));
+    CHECK(frames(10).empty());
+    CHECK(engine.SaveProgress() == after);
+    // Another title starts with a clean slate.
+    CHECK(engine.LoadSet(set));
+    CHECK(frames(10).size() == 2);
+
+    // A callback that resets ends the frame: nothing of it comes after.
+    engine.SetUnlockCallback([&](const Achievement& achievement) {
+        listen(achievement);
+        engine.ResetProgress();
+    });
+    CHECK(engine.LoadSet(set));
+    CHECK((frames(10) == Told{{1, false}}));
+    CHECK(engine.SaveProgress() == engine.EmptyProgress());
+
+    // What was counted for a locked one is forgotten too.
+    Engine counting;
+    CHECK(counting.LoadSet(R"({"format":1,"title_id":"0004000000FFFF01","title":"T","achievements":[)"
+                           R"({"id":1,"title":"A","description":"D","points":1,"trigger":"M:0xH10=1.100."}]})"));
+    for (int i = 0; i < 61; ++i) {
+        counting.DoFrame(peek);
+    }
+    CHECK(ById(counting, 1).progress_value > 50);
+    counting.ResetProgress();
+    CHECK(ById(counting, 1).progress_value == 0);
+    counting.DoFrame(peek);
+    CHECK(ById(counting, 1).progress_value < 3);
+
+    for (const char* bad : {R"("")", "7", R"("no trigger")", R"("0xH10=1 _0xH11=1")"}) {
+        CHECK(!engine.LoadSet(R"({"format":1,"title_id":"0004000000FFFF01","title":"T","achievements":[)"
+                              R"({"id":1,"title":"A","description":"D","points":1,"trigger":"0xH10=1","past":)" +
+                              std::string{bad} + "}]}"));
+    }
+}
+
 } // Anonymous namespace
 
 int main(int argc, char** argv) {
@@ -308,6 +401,7 @@ int main(int argc, char** argv) {
     TestProgressRoundTrip(set_text);
     TestProgressRejected(set_text);
     TestReset(set_text);
+    TestPast();
     TestInvalidSets();
     TestLanguages();
 

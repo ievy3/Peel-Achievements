@@ -63,15 +63,15 @@ python tools/bench/bench.py watch drafts/00040000001B5100.json
 ```
 
 This judges the set about 60 times a second and prints each unlock with the time. Ctrl+C ends it
-and lists every achievement with its progress. Start it before you load your save: an achievement
-has to be false once before it can unlock.
+and lists every achievement with its progress. "The save is past" in place of "unlocked" means that
+it was credited and not seen to happen; a player gets no notice of that.
 
 - Every run starts with everything locked, because progress goes to a temporary file. To keep it
   between runs, name a file of your own with `--progress FILE`. Each game needs its own: the
   bench does not start with the file of another one.
 - If the game is closed, a savestate is loaded or Azahar stops answering, the bench waits for
   the game and the engine starts over. Counts begin again, and what is already true when the
-  game comes back does not unlock. Up to 2126.1.2 the server answers while a savestate is still
+  game comes back is credited at most. Up to 2126.1.2 the server answers while a savestate is still
   being loaded. Going by the source code that could crash Azahar, so save in the game before you
   load one.
 - The game is found by the title ID in the set. `--title TITLE_ID` takes another one, to try a
